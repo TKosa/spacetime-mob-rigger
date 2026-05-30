@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <!-- Wood Textures -->
+    <linearGradient id="board-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b5a2b"/>
+      <stop offset="0.5" stop-color="#5a3a1b"/>
+      <stop offset="1" stop-color="#3d2613"/>
+    </linearGradient>
+
+    <!-- Parchment Textures -->
+    <linearGradient id="paper-old" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff5e6"/>
+      <stop offset="0.7" stop-color="#e6d4ba"/>
+      <stop offset="1" stop-color="#b8a183"/>
+    </linearGradient>
+
+    <linearGradient id="paper-wanted" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fdf5e6"/>
+      <stop offset="0.8" stop-color="#dfcfb5"/>
+      <stop offset="1" stop-color="#8b0000"/> <!-- Blood stain/burn edge -->
+    </linearGradient>
+
+    <!-- Shadows -->
+    <filter id="shadow">
+      <feDropShadow dx="1" dy="1.5" stdDeviation="1" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+    
+    <filter id="paper-shadow">
+      <feDropShadow dx="0" dy="1" stdDeviation="0.5" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes flutter {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(2deg); }
+      75% { transform: rotate(-1deg); }
+    }
+    .flyer { animation: flutter 1.5s ease-in-out infinite; transform-box: fill-box; transform-origin: top center; }
+  </style>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="24" cy="42" rx="14" ry="4" fill="#000000" opacity="0.3"/>
+
+  <!-- Main Support Posts -->
+  <g filter="url(#shadow)">
+    <!-- Left Post -->
+    <path d="M 8 10 h 4 v 32 h -4 z" fill="url(#board-wood)"/>
+    <path d="M 8 10 h 1 v 32 h -1 z" fill="#a06b38" opacity="0.6"/> <!-- Edge Highlight -->
+    
+    <!-- Right Post -->
+    <path d="M 36 10 h 4 v 32 h -4 z" fill="url(#board-wood)"/>
+    <path d="M 36 10 h 1 v 32 h -1 z" fill="#a06b38" opacity="0.6"/> 
+    
+    <!-- Diagonal Base Supports -->
+    <path d="M 4 38 L 8 28 L 12 28 L 6 42 Z" fill="url(#board-wood)"/>
+    <path d="M 44 38 L 40 28 L 36 28 L 42 42 Z" fill="url(#board-wood)"/>
+  </g>
+
+  <!-- Main Wooden Board Panel -->
+  <g filter="url(#shadow)">
+    <rect x="6" y="8" width="36" height="18" rx="1" fill="url(#board-wood)"/>
+    <!-- Deep wood grain lines (hand-painted look) -->
+    <g fill="none" stroke="#2b1a0c" stroke-width="0.8" stroke-linecap="round">
+      <line x1="8" y1="11" x2="40" y2="11"/>
+      <line x1="12" y1="15" x2="36" y2="15"/>
+      <line x1="8" y1="20" x2="40" y2="20"/>
+      <line x1="10" y1="24" x2="38" y2="24"/>
+    </g>
+    <!-- Top edge highlight -->
+    <line x1="6" y1="8" x2="42" y2="8" stroke="#a06b38" stroke-width="1.5" opacity="0.7"/>
+    <!-- Overhanging wooden roof lip to protect papers from rain -->
+    <path d="M 4 8 h 40 l -2 -3 h -36 z" fill="#5a3a1b"/>
+    <path d="M 4 8 h 40" stroke="#b07d4b" stroke-width="0.8"/>
+  </g>
+
+  <!-- Overlapping Pinned Parchments / Quests -->
+
+  <!-- Back Left Standard Flyer -->
+  <g filter="url(#paper-shadow)" transform="rotate(-5 14 14)">
+    <polygon points="10,12 18,12 19,20 17,23 9,21" fill="url(#paper-old)"/>
+    <!-- Text / drawings -->
+    <g stroke="#3e2723" stroke-width="0.5">
+      <line x1="12" y1="14" x2="16" y2="14"/>
+      <line x1="12" y1="16" x2="15" y2="16"/>
+      <line x1="12" y1="18" x2="17" y2="18"/>
+    </g>
+    <circle cx="14" cy="13" r="1.5" fill="#546e7a"/> <!-- Pin -->
+    <circle cx="13.5" cy="12.5" r="0.5" fill="#fff"/> <!-- Pin Specular -->
+  </g>
+
+  <!-- Large "Wanted" Poster in Center -->
+  <g filter="url(#paper-shadow)" transform="rotate(2 24 16)">
+    <!-- Base parchment -->
+    <rect x="20" y="10" width="10" height="14" fill="url(#paper-wanted)"/>
+    <!-- Curled / torn bottom corner -->
+    <path d="M 27 24 l 3 -3 l 0 3 z" fill="#e6d4ba"/>
+    <!-- Wanted Poster Contents -->
+    <rect x="22" y="11" width="6" height="2" fill="#8b0000"/> <!-- Heavy Red Text Graphic -->
+    <rect x="23" y="15" width="4" height="4" fill="#3e2723"/> <!-- Portrait block -->
+    <circle cx="25" cy="16.5" r="1.5" fill="#d7ccc8"/> <!-- Portrait head -->
+    <line x1="22" y1="21" x2="28" y2="21" stroke="#3e2723" stroke-width="0.5"/>
+    <line x1="23" y1="22" x2="27" y2="22" stroke="#3e2723" stroke-width="0.5"/>
+    <circle cx="25" cy="10.5" r="1.5" fill="#b71c1c"/> <!-- Red Pin -->
+    <circle cx="24.5" cy="10" r="0.5" fill="#fff"/> 
+  </g>
+
+  <!-- Small Fluttering Note on the Right -->
+  <!-- Class "flyer" will animate the rotation around the pin coordinate -->
+  <g class="flyer" filter="url(#paper-shadow)">
+    <!-- Transform translates it to the right -->
+    <g transform="translate(32, 13)">
+      <polygon points="0,0 6,1 5,9 2,10 -1,7" fill="#f5f5f5"/>
+      <!-- Small text -->
+      <line x1="1" y1="3" x2="4" y2="3" stroke="#5c6bc0" stroke-width="0.8"/>
+      <line x1="0.5" y1="5" x2="4.5" y2="5" stroke="#5c6bc0" stroke-width="0.5"/>
+      <!-- Central Pin so animation works smoothly from center -->
+      <circle cx="3" cy="1.5" r="1.2" fill="#ffb300"/> 
+      <circle cx="2.5" cy="1" r="0.4" fill="#fff"/>
+    </g>
+  </g>
+
+  <!-- Fluff/Atmosphere details -->
+  <!-- Unused pins stuck into the board -->
+  <circle cx="12" cy="10" r="1" fill="#bdbdbd"/>
+  <circle cx="38" cy="22" r="1" fill="#bdbdbd"/>
+  <circle cx="37" cy="11" r="1" fill="#78909c"/>
+</svg>

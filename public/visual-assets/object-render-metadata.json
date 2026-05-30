@@ -1,0 +1,101 @@
+{
+  "schema": "mmo-object-render-metadata-v1",
+  "objects": {
+    "object.house": {
+      "drawScale": 1.68,
+      "yOffsetTiles": -0.38
+    },
+    "object.tree": {
+      "drawScale": 0.675,
+      "yOffsetTiles": -0.1
+    },
+    "object.rock": {
+      "drawScale": 0.8,
+      "yOffsetTiles": 0
+    },
+    "object.chest": {
+      "drawScale": 0.8,
+      "yOffsetTiles": 0
+    },
+    "object.campfire": {
+      "drawScale": 0.8,
+      "yOffsetTiles": 0
+    },
+    "object.signpost": {
+      "drawScale": 0.92,
+      "yOffsetTiles": -0.02
+    },
+    "object.statue": {
+      "drawScale": 2.048,
+      "yOffsetTiles": -0.16
+    },
+    "object.market_stall": {
+      "drawScale": 1.48,
+      "yOffsetTiles": -0.3
+    },
+    "object.blacksmith_forge": {
+      "drawScale": 0.88,
+      "yOffsetTiles": 0
+    },
+    "object.well": {
+      "drawScale": 0.88,
+      "yOffsetTiles": -0.05
+    },
+    "object.tent": {
+      "drawScale": 1.08,
+      "yOffsetTiles": -0.15
+    },
+    "object.bridge": {
+      "drawScale": 0.88,
+      "yOffsetTiles": 0
+    },
+    "object.cave": {
+      "drawScale": 1.24,
+      "yOffsetTiles": -0.2
+    },
+    "object.tower": {
+      "drawScale": 1.32,
+      "yOffsetTiles": -0.25
+    },
+    "object.boulder": {
+      "drawScale": 1,
+      "yOffsetTiles": -0.03
+    },
+    "object.bush": {
+      "drawScale": 0.8,
+      "yOffsetTiles": 0
+    },
+    "object.flower_patch": {
+      "drawScale": 0.8,
+      "yOffsetTiles": 0
+    },
+    "object.mushroom_cluster": {
+      "drawScale": 0.8,
+      "yOffsetTiles": 0
+    },
+    "object.barrel": {
+      "drawScale": 0.8,
+      "yOffsetTiles": 0
+    },
+    "object.crate": {
+      "drawScale": 0.8,
+      "yOffsetTiles": 0
+    },
+    "object.fence": {
+      "drawScale": 0.8,
+      "yOffsetTiles": 0
+    },
+    "object.lamp": {
+      "drawScale": 0.96,
+      "yOffsetTiles": -0.03
+    },
+    "object.totem_pole": {
+      "drawScale": 0.96,
+      "yOffsetTiles": -0.05
+    },
+    "object.workbench": {
+      "drawScale": 1,
+      "yOffsetTiles": -0.04
+    }
+  }
+}

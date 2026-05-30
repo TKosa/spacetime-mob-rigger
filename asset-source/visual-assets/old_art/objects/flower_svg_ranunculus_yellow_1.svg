@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="bloom" cx="0.35" cy="0.3" r="0.82">
+      <stop offset="0" stop-color="#fff8b9"/>
+      <stop offset="0.5" stop-color="#ffd64a"/>
+      <stop offset="1" stop-color="#e39616"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="32" cy="56" rx="14" ry="4" fill="#20261b" opacity="0.18"/>
+  <path d="M31 27c0 9 0 18-2 28h6c-1-10-1-19-1-28Z" fill="#418425"/>
+  <g fill="#4a912c">
+    <ellipse cx="24" cy="41" rx="9" ry="5" transform="rotate(-20 24 41)"/>
+    <ellipse cx="40" cy="42" rx="9" ry="5" transform="rotate(20 40 42)"/>
+  </g>
+  <g transform="translate(32 24)">
+    <circle r="16" fill="url(#bloom)"/>
+    <circle r="12.5" fill="#ffd94f"/>
+    <circle r="9.5" fill="#ffe772"/>
+    <circle r="6.5" fill="#ffcf3e"/>
+    <circle r="3.8" fill="#fff1a1"/>
+    <path d="M-10 -1c4-7 13-9 19-3-1 8-10 13-19 10-4-1-4-4 0-7Z" fill="#fff7bb" opacity="0.45"/>
+  </g>
+</svg>

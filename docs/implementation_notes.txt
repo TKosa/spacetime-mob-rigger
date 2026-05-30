@@ -1,0 +1,64 @@
+Implementation Notes & Gotchas
+==============================
+
+This file documents project-specific patterns, gotchas, and lessons learned.
+
+
+Map Transitions
+---------------
+- Map transitions are PORTAL-ONLY. There are no automatic edge-based transitions.
+- Players must walk onto a portal tile and press Space to trigger a transition.
+- Portal transitions use a fade-to-black animation (300ms out, 300ms in).
+
+
+Client-Server Position Synchronization
+--------------------------------------
+GOTCHA: During transitions, `gameState.applyAuthoritativePosition()` defers updates
+when `isTransitioning = true`. This means `gameState.getCharacterPosition()` can
+return stale data during a portal transition.
+
+FIX: When calling server reducers that depend on position (like `usePortal`), fetch
+the position directly from the SpacetimeDB client cache via `fetchPlayerSnapshot()`
+instead of relying on gameState.
+
+Example:
+  // DON'T do this during transitions:
+  const pos = gameState.getCharacterPosition();  // May be stale!
+
+  // DO this instead:
+  const snapshot = await spaceTimeClient.fetchPlayerSnapshot(playerId);
+  const pos = { x: snapshot.mapX, y: snapshot.mapY };
+
+
+SpacetimeDB Subscription Race Conditions
+----------------------------------------
+GOTCHA: SpacetimeDB table subscription callbacks can fire BEFORE reducer callbacks.
+When a reducer updates a table, the client may receive the table update before the
+reducer completion event.
+
+FIX: Add guard clauses to check if a portal transition is in progress before
+handling subscription updates that would trigger conflicting behavior.
+
+Example from main.ts:
+  if (thisPlayer.currentMapId !== currentMapId) {
+    // Skip automatic handling if portal transition is already managing this
+    if (renderer.isPortalTransitioning()) {
+      console.log('[MAP CHANGE] Skipping reload - portal transition in progress');
+    } else {
+      void reloadActiveMap();
+    }
+  }
+
+
+Portal Transition Flow
+----------------------
+1. Player walks onto portal tile (purple)
+2. Player presses Space key
+3. IntentController validates portal exists at position
+4. PORTAL_TRANSITION_EVENT is emitted
+5. Screen fades to black (300ms)
+6. Server validates and updates player position/map via `use_portal` reducer
+7. Client loads destination map from cache or server
+8. Client updates GameState and Renderer with new map
+9. Screen fades in (300ms)
+10. Player is on new map at spawn point

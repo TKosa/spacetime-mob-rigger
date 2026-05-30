@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" aria-label="Animated red fire">
+  <style> .fire{transform-box:fill-box;transform-origin:50% 86%;animation:sway 1.45s ease-in-out infinite alternate} .outer-flame{transform-box:fill-box;transform-origin:50% 86%;animation:stretchOuter 1.1s ease-in-out infinite alternate} .mid-flame{transform-box:fill-box;transform-origin:50% 87%;animation:stretchMid .92s ease-in-out infinite alternate} .core-flame{transform-box:fill-box;transform-origin:50% 88%;animation:stretchCore .8s ease-in-out infinite alternate} .inner-flicker{transform-box:fill-box;transform-origin:50% 88%;animation:flicker .42s ease-in-out infinite alternate} .base-glow{animation:glowPulse 1.05s ease-in-out infinite alternate;transform-origin:center;transform-box:fill-box} .spark{animation:sparkFly var(--dur) linear infinite;animation-delay:var(--delay);opacity:0} .spark-shape{animation:sparkTwinkle calc(var(--dur)*.42) ease-in-out infinite alternate} @keyframes sway{ 0%{transform:rotate(-6.4deg) translateX(-3px)} 50%{transform:rotate(0) translateX(0)} 100%{transform:rotate(6.2deg) translateX(3px)} } @keyframes stretchOuter{ 0%{transform:scaleX(.98) scaleY(.95)} 100%{transform:scaleX(1.03) scaleY(1.08)} } @keyframes stretchMid{ 0%{transform:scaleX(.97) scaleY(.96) translateY(1px)} 100%{transform:scaleX(1.04) scaleY(1.12) translateY(-3px)} } @keyframes stretchCore{ 0%{transform:scaleX(.95) scaleY(.94) translateY(2px)} 100%{transform:scaleX(1.06) scaleY(1.16) translateY(-5px)} } @keyframes flicker{ 0%{transform:scaleX(.9) scaleY(.9) translate(-1px,4px) rotate(-4deg);opacity:.72} 50%{transform:scaleX(1.06) scaleY(1.08) translate(1px,-2px) rotate(2deg);opacity:.96} 100%{transform:scaleX(.84) scaleY(1.2) translate(2px,-7px) rotate(6deg);opacity:.8} } @keyframes glowPulse{ 0%{transform:scale(.94);opacity:.62} 100%{transform:scale(1.08);opacity:.92} } @keyframes sparkFly{ 0%{transform:translate(0,0) scale(.55);opacity:0} 8%{opacity:1} 55%{opacity:.95} 100%{transform:translate(var(--x),var(--y)) scale(.14);opacity:0} } @keyframes sparkTwinkle{ 0%{opacity:.45} 100%{opacity:1} } </style>
+  <defs>
+    <linearGradient id="outerGrad" x1="210" y1="320" x2="210" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3a0000" />
+      <stop offset="45%" stop-color="#650000" />
+      <stop offset="78%" stop-color="#8b0000" />
+      <stop offset="100%" stop-color="#560000" />
+    </linearGradient>
+    <linearGradient id="midGrad" x1="210" y1="312" x2="210" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6c0000" />
+      <stop offset="38%" stop-color="#a40008" />
+      <stop offset="72%" stop-color="#ff3c3c" />
+      <stop offset="100%" stop-color="#b00f15" />
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="210" y1="304" x2="210" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff8a1a" />
+      <stop offset="20%" stop-color="#ffb22c" />
+      <stop offset="48%" stop-color="#ffd34d" />
+      <stop offset="100%" stop-color="#ff6a38" />
+    </linearGradient>
+    <linearGradient id="tongueGrad" x1="210" y1="286" x2="214" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff9d1f" />
+      <stop offset="35%" stop-color="#ffc233" />
+      <stop offset="100%" stop-color="#ff7043" />
+    </linearGradient>
+    <radialGradient id="baseAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff4747" stop-opacity=".75" />
+      <stop offset="45%" stop-color="#b30018" stop-opacity=".34" />
+      <stop offset="100%" stop-color="#6c0000" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="groundShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000" stop-opacity=".4" />
+      <stop offset="100%" stop-color="#000" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="sparkGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#ff5a5a" />
+      <stop offset="100%" stop-color="#ffd878" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="210" cy="330" rx="70" ry="18" fill="url(#groundShadow)" opacity=".8" />
+  <ellipse class="base-glow" cx="210" cy="294" rx="56" ry="26" fill="url(#baseAura)" />
+  <g class="fire">
+    <g class="outer-flame">
+      <path fill="url(#outerGrad)" d="M210 308C182 308 160 291 155 260C149 224 171 200 184 180C196 161 198 136 205 113C207 105 208 101 210 93C212 101 213 105 215 113C222 136 224 161 236 180C249 200 271 224 265 260C260 291 238 308 210 308Z" />
+    </g>
+    <g class="mid-flame">
+      <path fill="url(#midGrad)" d="M210 302C190 302 173 287 170 260C166 232 182 212 193 195C203 180 205 159 209 132C213 159 217 179 227 194C238 211 254 232 250 260C247 287 230 302 210 302Z" />
+    </g>
+    <g class="core-flame">
+      <path fill="url(#coreGrad)" d="M210 295C196 295 184 283 182 261C180 240 191 225 199 210C206 196 208 176 210 151C212 176 214 196 221 210C229 225 240 240 238 261C236 283 224 295 210 295Z" />
+    </g>
+    <g class="inner-flicker">
+      <path fill="url(#tongueGrad)" d="M209 284C200 284 194 275 195 262C196 247 205 237 208 225C210 217 210 206 211 191C213 205 214 214 217 223C221 236 228 247 229 261C230 275 221 284 209 284Z" />
+    </g>
+  </g>
+  <g id="sparks">
+    <g class="spark" style="--x:-20px;--y:-118px;--dur:.92s;--delay:-.16s;transform:translate(188px,288px)">
+      <ellipse class="spark-shape" cx="0" cy="0" rx="2.2" ry="4.8" fill="url(#sparkGrad)" />
+    </g>
+    <g class="spark" style="--x:22px;--y:-132px;--dur:.88s;--delay:-.52s;transform:translate(205px,278px)">
+      <ellipse class="spark-shape" cx="0" cy="0" rx="1.9" ry="4.2" fill="url(#sparkGrad)" />
+    </g>
+    <g class="spark" style="--x:36px;--y:-116px;--dur:1.02s;--delay:-.8s;transform:translate(221px,282px)">
+      <ellipse class="spark-shape" cx="0" cy="0" rx="2.1" ry="4.6" fill="url(#sparkGrad)" />
+    </g>
+    <g class="spark" style="--x:-42px;--y:-124px;--dur:1.1s;--delay:-.23s;transform:translate(201px,272px)">
+      <circle class="spark-shape" cx="0" cy="0" r="2.4" fill="url(#sparkGrad)" />
+    </g>
+    <g class="spark" style="--x:48px;--y:-146px;--dur:.98s;--delay:-.69s;transform:translate(210px,252px)">
+      <circle class="spark-shape" cx="0" cy="0" r="2.1" fill="url(#sparkGrad)" />
+    </g>
+    <g class="spark" style="--x:-34px;--y:-138px;--dur:.95s;--delay:-.44s;transform:translate(215px,246px)">
+      <ellipse class="spark-shape" cx="0" cy="0" rx="1.7" ry="3.8" fill="url(#sparkGrad)" />
+    </g>
+    <g class="spark" style="--x:14px;--y:-158px;--dur:.86s;--delay:-.35s;transform:translate(206px,238px)">
+      <ellipse class="spark-shape" cx="0" cy="0" rx="1.5" ry="3.4" fill="url(#sparkGrad)" />
+    </g>
+    <g class="spark" style="--x:-12px;--y:-150px;--dur:.9s;--delay:-.61s;transform:translate(225px,236px)">
+      <circle class="spark-shape" cx="0" cy="0" r="1.8" fill="url(#sparkGrad)" />
+    </g>
+    <g class="spark" style="--x:58px;--y:-110px;--dur:.84s;--delay:-.12s;transform:translate(180px,292px)">
+      <path class="spark-shape" d="M0 -4L2.4 0L0 4L-2.4 0Z" fill="url(#sparkGrad)" />
+    </g>
+    <g class="spark" style="--x:-56px;--y:-108px;--dur:.82s;--delay:-.72s;transform:translate(238px,294px)">
+      <path class="spark-shape" d="M0 -4L2.2 0L0 4L-2.2 0Z" fill="url(#sparkGrad)" />
+    </g>
+    <g class="spark" style="--x:30px;--y:-168px;--dur:1.06s;--delay:-.48s;transform:translate(196px,226px)">
+      <ellipse class="spark-shape" cx="0" cy="0" rx="1.4" ry="3" fill="url(#sparkGrad)" />
+    </g>
+    <g class="spark" style="--x:-28px;--y:-172px;--dur:1.08s;--delay:-.84s;transform:translate(221px,222px)">
+      <ellipse class="spark-shape" cx="0" cy="0" rx="1.2" ry="2.8" fill="url(#sparkGrad)" />
+    </g>
+    <g class="spark" style="--x:68px;--y:-134px;--dur:.94s;--delay:-.33s;transform:translate(194px,266px)">
+      <circle class="spark-shape" cx="0" cy="0" r="1.7" fill="url(#sparkGrad)" />
+    </g>
+    <g class="spark" style="--x:-66px;--y:-140px;--dur:1.12s;--delay:-.55s;transform:translate(228px,264px)">
+      <circle class="spark-shape" cx="0" cy="0" r="1.5" fill="url(#sparkGrad)" />
+    </g>
+    <g class="spark" style="--x:8px;--y:-184px;--dur:.9s;--delay:-.28s;transform:translate(210px,214px)">
+      <ellipse class="spark-shape" cx="0" cy="0" rx="1.1" ry="2.5" fill="url(#sparkGrad)" />
+    </g>
+    <g class="spark" style="--x:-8px;--y:-176px;--dur:.96s;--delay:-.76s;transform:translate(216px,216px)">
+      <ellipse class="spark-shape" cx="0" cy="0" rx="1.1" ry="2.4" fill="url(#sparkGrad)" />
+    </g>
+  </g>
+</svg>

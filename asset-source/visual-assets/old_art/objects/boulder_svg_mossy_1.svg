@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="boulderStone" cx="0.3" cy="0.3" r="0.7">
+      <stop offset="0" stop-color="#b4c2bd"/>
+      <stop offset="0.6" stop-color="#7a8a83"/>
+      <stop offset="1" stop-color="#46544e"/>
+    </radialGradient>
+    <linearGradient id="boulderMoss" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#6ebd4b"/>
+      <stop offset="0.7" stop-color="#448729"/>
+      <stop offset="1" stop-color="#24540d"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Shadow -->
+  <ellipse cx="32" cy="54" rx="26" ry="7" fill="#161c19" opacity="0.4"/>
+
+  <!-- Main Stone Body -->
+  <path d="M 28 10 C 45 5 55 20 52 38 C 48 55 18 58 10 45 C 2 30 8 15 28 10 Z" fill="url(#boulderStone)"/>
+
+  <!-- Secondary facets / planes -->
+  <path d="M 28 10 L 40 25 L 30 45 L 8 35 Z" fill="#93a39c" opacity="0.4"/>
+  <path d="M 40 25 L 52 38 L 45 50 L 30 45 Z" fill="#5b6e65" opacity="0.5"/>
+  <path d="M 10 45 L 30 45 L 25 54 Z" fill="#35403b" opacity="0.6"/>
+
+  <!-- Cracks / Geometrylines -->
+  <path d="M 15 25 L 25 35 L 30 45 L 25 54 M 25 35 L 45 42 M 40 25 L 30 35 M 40 25 L 48 30" fill="none" stroke="#25332c" stroke-width="1.5" opacity="0.7" stroke-linecap="round"/>
+
+  <!-- Moss Covering / Patches -->
+  <!-- Top moss drape -->
+  <path d="M 18 18 C 25 10 38 12 45 22 C 35 25 30 30 25 22 C 20 20 18 25 12 25 Z" fill="url(#boulderMoss)"/>
+  <!-- Front moss patch -->
+  <path d="M 12 35 C 20 30 25 38 32 35 C 38 32 40 40 35 48 C 25 52 15 45 12 35 Z" fill="url(#boulderMoss)"/>
+  
+  <!-- Moss Hanging/Dripping Details -->
+  <path d="M 20 22 Q 22 28 24 22 M 35 23 Q 36 30 38 23 M 15 45 Q 16 52 18 45 M 28 48 Q 29 55 31 48" fill="none" stroke="#448729" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Tiny rocks/pebbles at base -->
+  <path d="M 48 50 C 52 50 54 52 50 54 Z" fill="#5b6e65"/>
+  <path d="M 12 52 C 16 52 18 54 14 56 Z" fill="#5b6e65"/>
+
+  <!-- Grass Tufts -->
+  <path d="M 8 52 q 3 -6 6 0 M 20 56 q 2 -4 4 0 M 42 55 q -2 -5 -5 0 M 55 52 q -3 -6 -6 0" fill="none" stroke="#4c8230" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

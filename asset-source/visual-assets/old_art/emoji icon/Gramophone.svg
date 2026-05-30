@@ -1,0 +1,3 @@
+<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                    <polygon points="8,2 18,12 18,18 8,28" fill="#FBBF24"></polygon><ellipse cx="8" cy="15" rx="4" ry="13" fill="#F59E0B"></ellipse><path d="M18 15 C 26 15 26 24 22 24" fill="none" stroke="#D97706" stroke-width="2"></path><rect x="14" y="24" width="16" height="6" rx="1" fill="#78350F"></rect><ellipse cx="22" cy="24" rx="7" ry="2" fill="#18181b"></ellipse><circle cx="22" cy="24" r="1" fill="#EF4444"></circle>
+                </svg>

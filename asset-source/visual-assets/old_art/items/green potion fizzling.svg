@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -5 100 105" class="w-[90%] h-[90%] drop-shadow-[0_20px_20px_rgba(0,0,0,0.8)] transition-transform duration-700 ease-out group-hover:scale-110">
+  <defs>
+    <filter id="staminaGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <linearGradient id="stamWood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#451a03" />
+      <stop offset="50%" stop-color="#78350f" />
+      <stop offset="100%" stop-color="#1c0901" />
+    </linearGradient>
+    <linearGradient id="stamLiquid" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="50%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#064e3b" />
+    </linearGradient>
+  </defs>
+  <!-- Glowing Liquid Core -->
+  <polygon points="25,50 75,50 90,95 10,95" fill="#34d399" filter="url(#staminaGlow)" opacity="0.5" />
+  <!-- Main Liquid -->
+  <polygon points="27,52 73,52 88,93 12,93" fill="url(#stamLiquid)" />
+  <!-- Animated Surface Line -->
+  <ellipse cx="50" cy="52" rx="23" ry="5" fill="#6ee7b7" filter="url(#staminaGlow)">
+    <animate attributeName="rx" values="23;21;23" dur="2s" repeatCount="indefinite" />
+  </ellipse>
+  <!-- Rising Toxic Bubbles -->
+  <g fill="#a7f3d0" filter="url(#staminaGlow)">
+    <circle cx="30" cy="85" r="4">
+      <animate attributeName="cy" values="90;55" dur="1.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;0" dur="1.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="50" cy="75" r="3.5">
+      <animate attributeName="cy" values="90;55" dur="2.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;0" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="70" cy="80" r="5">
+      <animate attributeName="cy" values="90;55" dur="1.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;0" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="40" cy="65" r="2">
+      <animate attributeName="cy" values="75;55" dur="1s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;0" dur="1s" repeatCount="indefinite" />
+    </circle>
+  </g>
+  <!-- Outer Glass Flask -->
+  <polygon points="40,15 60,15 95,95 5,95" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.5)" stroke-width="2.5" stroke-linejoin="round" />
+  <!-- Huge Glass Specular Highlight -->
+  <polygon points="40,15 48,15 48,95 5,95" fill="rgba(255,255,255,0.15)" />
+  <line x1="20" y1="65" x2="12" y2="85" stroke="rgba(255,255,255,0.8)" stroke-width="4" stroke-linecap="round" filter="url(#staminaGlow)" />
+  <!-- Giant Cork -->
+  <polygon points="36,-2 64,-2 60,18 40,18" fill="url(#stamWood)" />
+  <!-- Intricate Leather Neck Wrap -->
+  <rect x="38" y="15" width="24" height="12" fill="#374151" />
+  <path d="M 38,18 L 62,24 M 38,24 L 62,18" stroke="#0f172a" stroke-width="2" />
+  <line x1="38" y1="15" x2="62" y2="15" stroke="#1e293b" stroke-width="3" />
+  <line x1="38" y1="27" x2="62" y2="27" stroke="#1e293b" stroke-width="3" />
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="itemPouchSvg1Body" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#d6a06f"/>
+      <stop offset="0.7" stop-color="#a06030"/>
+      <stop offset="1" stop-color="#693b1a"/>
+    </linearGradient>
+    <linearGradient id="itemPouchSvg1Gold" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffe67e"/>
+      <stop offset="1" stop-color="#c68a20"/>
+    </linearGradient>
+  </defs>
+  <!-- Shadow -->
+  <ellipse cx="32" cy="51" rx="14" ry="5" fill="#1a100a" opacity="0.3"/>
+  
+  <!-- Scattered Gold Coins -->
+  <g id="coins">
+    <ellipse cx="20" cy="49" rx="3.5" ry="2.5" fill="url(#itemPouchSvg1Gold)"/>
+    <ellipse cx="20" cy="48.5" rx="1.5" ry="1" fill="#fff" opacity="0.4"/>
+    
+    <ellipse cx="44" cy="51" rx="3" ry="2" fill="url(#itemPouchSvg1Gold)"/>
+    <ellipse cx="44" cy="50.5" rx="1" ry="0.8" fill="#fff" opacity="0.4"/>
+  </g>
+
+  <!-- Inside Neck -->
+  <ellipse cx="32" cy="18" rx="8" ry="3" fill="#381d0d"/>
+
+  <!-- Pouch Body -->
+  <path fill="url(#itemPouchSvg1Body)" d="M 25 24 c -10 6 -11 25 7 26 c 18 1 17 -18 7 -26 c -1 -4 0 -6 3 -8 l -2 -2 c -3 2 -6 3 -8 3 c -2 0 -5 -1 -8 -3 l -2 2 c 3 2 4 4 3 8 z"/>
+
+  <!-- Body Highlights (Left/Right Volume) -->
+  <path fill="#f2c497" opacity="0.25" d="M 27 28 c -4 5 -4 14 1 18 c 2 -4 4 -12 1 -18 z"/>
+  <path fill="#f2c497" opacity="0.12" d="M 37 31 c 2 4 2 9 -1 12 c 3 -3 4 -8 1 -12 z"/>
+
+  <!-- Folds/Creases -->
+  <path d="M 27 38 c 2 6 6 8 10 7" fill="none" stroke="#5a3014" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+  <path d="M 37 36 c -1 6 -3 9 -7 11" fill="none" stroke="#5a3014" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+  <path d="M 32 30 c 0 4 -1 8 -3 11" fill="none" stroke="#5a3014" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+
+  <!-- Neck Wrinkles -->
+  <path d="M 30 20 c 0 2 0 3 1 4 M 34 20 c 0 2 0 3 -1 4" fill="none" stroke="#5a3014" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Tie String Base -->
+  <path d="M 23 25 c 6 3 12 3 18 0" fill="none" stroke="#e8cfa1" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 23 25 c 6 3 12 3 18 0" fill="none" stroke="#876d49" stroke-width="1" stroke-linecap="round"/>
+  
+  <!-- String Knot Loops -->
+  <path d="M 32 26 c -4 2 -7 7 -2 9 c 2 -3 4 -6 2 -9" fill="#e8cfa1" stroke="#876d49" stroke-width="1"/>
+  <path d="M 32 26 c 4 2 7 7 2 9 c -2 -3 -4 -6 -2 -9" fill="#e8cfa1" stroke="#876d49" stroke-width="1"/>
+
+  <!-- String Ends Hanging -->
+  <path d="M 30 27 c -2 5 -4 9 -3 13" fill="none" stroke="#e8cfa1" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M 34 27 c 2 6 5 11 3 14" fill="none" stroke="#e8cfa1" stroke-width="1.5" stroke-linecap="round"/>
+  
+  <!-- Center Knot / Badge -->
+  <circle cx="32" cy="27" r="2.5" fill="url(#itemPouchSvg1Gold)"/>
+  <circle cx="32" cy="27" r="1.5" fill="#f8d664"/>
+</svg>

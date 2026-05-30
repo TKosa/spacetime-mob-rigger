@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="602" height="646" viewBox="0 0 602 646">
+  <defs>
+    <linearGradient id="stone" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#8a745a"/>
+      <stop offset="1" stop-color="#5a4736"/>
+    </linearGradient>
+    <linearGradient id="stoneFace" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#80684f"/>
+      <stop offset="1" stop-color="#4f3d30"/>
+    </linearGradient>
+    <radialGradient id="moss" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#b1d95f"/>
+      <stop offset="1" stop-color="#5c7e21"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="286" cy="600" rx="180" ry="38" fill="#1c130d" opacity="0.28"/>
+  <g fill="#a26e3a">
+    <path d="M 80 503 C 110 488 143 490 169 513 C 139 523 114 526 86 519 Z"/>
+    <path d="M 448 518 C 474 500 506 496 534 513 C 505 528 477 531 448 523 Z"/>
+    <path d="M 187 544 C 223 529 262 531 296 551 C 260 564 221 567 188 557 Z"/>
+    <path d="M 303 548 C 340 532 381 534 415 556 C 378 568 339 571 303 560 Z"/>
+  </g>
+  <g fill="#83a846" opacity="0.7">
+    <path d="M 48 518 C 61 474 76 437 99 421 C 89 463 96 500 123 539 C 95 537 69 531 48 518 Z"/>
+    <path d="M 132 525 C 145 468 163 430 188 411 C 180 458 185 498 205 542 C 179 541 153 534 132 525 Z"/>
+    <path d="M 443 520 C 462 468 484 439 514 425 C 505 467 509 505 526 546 C 498 542 469 533 443 520 Z"/>
+    <path d="M 503 527 C 514 489 527 457 551 440 C 548 480 555 512 570 546 C 547 543 524 535 503 527 Z"/>
+  </g>
+  <g fill="#c47a2a" opacity="0.95">
+    <path d="M 138 500 L 170 492 L 159 522 Z"/>
+    <path d="M 242 519 L 280 508 L 266 539 Z"/>
+    <path d="M 372 503 L 410 493 L 397 524 Z"/>
+    <path d="M 511 517 L 539 511 L 527 542 Z"/>
+  </g>
+  <g fill="#8b6a44">
+    <path d="M 100 531 L 162 510 L 233 515 L 281 530 L 337 525 L 399 540 L 461 522 L 511 543 L 545 536 L 525 587 L 90 590 Z"/>
+    <path d="M 105 534 C 127 428 164 364 228 315 C 286 271 367 273 426 321 C 485 369 515 441 521 535 C 455 563 396 574 329 581 C 231 587 161 574 105 534 Z" fill="url(#stone)" stroke="#3f3127" stroke-width="4"/>
+    <path d="M 123 538 C 145 449 178 389 235 346 C 283 309 352 311 403 351 C 454 391 481 454 487 539 C 426 559 376 567 324 572 C 235 579 173 568 123 538 Z" fill="url(#stoneFace)" stroke="#44372b" stroke-width="3"/>
+  </g>
+  <g fill="none" stroke="#2d221a" stroke-width="5" stroke-linecap="round" opacity="0.9">
+    <path d="M 147 362 L 134 470"/>
+    <path d="M 198 327 L 179 483"/>
+    <path d="M 264 301 L 250 490"/>
+    <path d="M 344 302 L 340 493"/>
+    <path d="M 418 333 L 435 494"/>
+    <path d="M 474 383 L 471 478"/>
+    <path d="M 413 352 L 315 387"/>
+    <path d="M 225 396 L 348 431"/>
+    <path d="M 171 450 L 277 478"/>
+    <path d="M 380 455 L 452 450"/>
+  </g>
+  <g fill="#4f3d2f" opacity="0.7">
+    <path d="M 242 160 C 279 132 338 133 372 160 C 356 184 350 211 352 252 C 318 266 287 266 255 252 C 254 211 248 184 242 160 Z"/>
+  </g>
+  <g fill="#5d4a38" opacity="0.9">
+    <path d="M 258 163 C 285 143 326 144 347 164 C 337 185 333 202 335 231 C 315 240 292 240 270 231 C 270 202 264 184 258 163 Z"/>
+    <path d="M 301 101 C 313 113 323 122 332 137 C 319 136 309 136 300 137 C 292 122 291 113 301 101 Z"/>
+  </g>
+  <path d="M 305 95 C 297 121 293 150 295 188" fill="none" stroke="#2d241c" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 302 101 C 286 126 274 154 272 188" fill="none" stroke="#6a8250" stroke-width="16" stroke-linecap="round" opacity="0.6"/>
+  <g fill="#759036" opacity="0.7">
+    <ellipse cx="134" cy="367" rx="28" ry="16"/>
+    <ellipse cx="171" cy="336" rx="22" ry="11"/>
+    <ellipse cx="411" cy="328" rx="24" ry="13"/>
+    <ellipse cx="470" cy="373" rx="26" ry="14"/>
+    <ellipse cx="146" cy="545" rx="32" ry="16"/>
+    <ellipse cx="452" cy="553" rx="30" ry="16"/>
+  </g>
+  <g fill="none" stroke="#88aa44" stroke-width="10" stroke-linecap="round" opacity="0.95">
+    <path d="M 126 409 L 96 362"/>
+    <path d="M 130 410 L 154 360"/>
+    <path d="M 146 426 L 111 436"/>
+    <path d="M 452 427 L 488 374"/>
+    <path d="M 456 427 L 414 391"/>
+    <path d="M 448 447 L 496 451"/>
+  </g>
+  <g fill="#aa6f32" opacity="0.7">
+    <path d="M 92 550 L 120 548 L 111 565 Z"/>
+    <path d="M 255 556 L 275 555 L 266 571 Z"/>
+    <path d="M 388 560 L 408 558 L 399 575 Z"/>
+    <path d="M 498 547 L 521 545 L 512 562 Z"/>
+  </g>
+</svg>

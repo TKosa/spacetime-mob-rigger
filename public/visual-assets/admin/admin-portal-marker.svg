@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <radialGradient id="portalCore" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(64 64) rotate(90) scale(42)">
+      <stop offset="0" stop-color="#dffbff"/>
+      <stop offset="0.55" stop-color="#5be7ff"/>
+      <stop offset="1" stop-color="#0d4bb0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="39" fill="url(#portalCore)"/>
+  <circle cx="64" cy="64" r="45" stroke="#f7d149" stroke-width="6"/>
+  <circle cx="64" cy="64" r="32" stroke="#8ceaff" stroke-width="4" stroke-dasharray="8 7"/>
+  <path d="M64 18l8 12 14 2-10 10 2 14-14-7-14 7 2-14-10-10 14-2 8-12z" fill="#f7d149" opacity="0.9"/>
+</svg>

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250">
+  <style>
+    /* Cosmos Specific Keyframes */
+    @keyframes magic-twinkle {
+      0%, 100% { opacity: 0.2; transform: scale(0.7) rotate(0deg); }
+      50% { opacity: 1; transform: scale(1.2) rotate(15deg); }
+    }
+    @keyframes magic-swirl {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      50% { transform: rotate(3deg) scale(1.03); }
+    }
+    @keyframes magic-pulse {
+      0%, 100% { opacity: 0.1; transform: scale(0.5); }
+      50% { opacity: 1; transform: scale(1.3); }
+    }
+
+    /* Animation Classes */
+    .asset-shadow { filter: drop-shadow(0 15px 10px rgba(0,0,0,0.4)); }
+    .anim-swirl { animation: magic-swirl 8s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+    .anim-swirl-rev { animation: magic-swirl 10s ease-in-out infinite reverse; transform-origin: center; transform-box: fill-box; }
+    
+    .anim-twinkle-1 { animation: magic-twinkle 3s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+    .anim-twinkle-2 { animation: magic-twinkle 4s ease-in-out infinite 1.5s; transform-origin: center; transform-box: fill-box; }
+    .anim-twinkle-3 { animation: magic-twinkle 2.5s ease-in-out infinite 0.7s; transform-origin: center; transform-box: fill-box; }
+    
+    .anim-pulse-1 { animation: magic-pulse 2s ease-in-out infinite 0.2s; transform-origin: center; transform-box: fill-box; }
+    .anim-pulse-2 { animation: magic-pulse 3.5s ease-in-out infinite 1s; transform-origin: center; transform-box: fill-box; }
+    .anim-pulse-3 { animation: magic-pulse 1.8s ease-in-out infinite 0.8s; transform-origin: center; transform-box: fill-box; }
+  </style>
+  <defs>
+    <radialGradient id="crystal-glass" cx="40%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.3" />
+      <stop offset="25%" stop-color="#1e1b4b" stop-opacity="0.7" />
+      <stop offset="60%" stop-color="#020617" stop-opacity="0.98" />
+      <stop offset="85%" stop-color="#1e1b4b" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.9" />
+    </radialGradient>
+    <linearGradient id="stand-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350f" />
+      <stop offset="25%" stop-color="#d97706" />
+      <stop offset="50%" stop-color="#fef08a" />
+      <stop offset="75%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#78350f" />
+    </linearGradient>
+    <linearGradient id="stand-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#451a03" />
+      <stop offset="50%" stop-color="#92400e" />
+      <stop offset="100%" stop-color="#451a03" />
+    </linearGradient>
+  </defs>
+  <g class="asset-shadow">
+    <!-- Stand Base Elements -->
+    <path d="M 50 220 C 50 200 150 200 150 220 L 140 240 C 140 250 60 250 60 240 Z" fill="url(#stand-dark)" />
+    <ellipse cx="100" cy="220" rx="50" ry="10" fill="url(#stand-gold)" />
+    <path d="M 65 190 C 65 180 135 180 135 190 L 125 220 C 125 230 75 230 75 220 Z" fill="url(#stand-dark)" />
+    <ellipse cx="100" cy="190" rx="35" ry="8" fill="url(#stand-gold)" />
+    <!-- Stand Claws holding the ball (Back) -->
+    <path d="M 75 190 C 60 160 50 140 60 120 C 65 130 70 140 85 160 Z" fill="url(#stand-gold)" />
+    <path d="M 125 190 C 140 160 150 140 140 120 C 135 130 130 140 115 160 Z" fill="url(#stand-gold)" />
+    <!-- The Crystal Orb -->
+    <circle cx="100" cy="100" r="65" fill="url(#crystal-glass)" />
+    <!-- Night Sky Starfield (Distant Stars) -->
+    <g class="anim-swirl" style="animation-duration: 25s;">
+      <circle cx="70" cy="80" r="0.8" fill="#ffffff" opacity="0.6" />
+      <circle cx="120" cy="60" r="1.2" fill="#ffffff" opacity="0.8" />
+      <circle cx="130" cy="110" r="0.6" fill="#ffffff" opacity="0.4" />
+      <circle cx="80" cy="130" r="1.5" fill="#ffffff" opacity="0.7" />
+      <circle cx="90" cy="70" r="0.8" fill="#ffffff" opacity="0.5" />
+      <circle cx="110" cy="130" r="0.7" fill="#ffffff" opacity="0.9" />
+      <circle cx="60" cy="100" r="1.2" fill="#ffffff" opacity="0.3" />
+      <circle cx="140" cy="90" r="0.9" fill="#ffffff" opacity="0.6" />
+      <circle cx="100" cy="50" r="1" fill="#ffffff" opacity="0.5" />
+      <circle cx="50" cy="115" r="0.8" fill="#ffffff" opacity="0.4" />
+    </g>
+    <!-- Swirling Mystic Nebula inside the ball -->
+    <path class="anim-swirl" d="M 50 100 C 60 60 110 50 130 80 C 150 110 110 150 70 130 C 50 120 40 110 50 100 Z" fill="#8b5cf6" opacity="0.25" />
+    <path class="anim-swirl-rev" d="M 60 110 C 70 80 120 70 140 100 C 160 130 120 160 80 140 C 60 130 50 120 60 110 Z" fill="#0ea5e9" opacity="0.2" />
+    <path class="anim-swirl" style="animation-delay: -3s;" d="M 70 90 C 90 60 130 80 110 120 C 90 160 50 120 70 90 Z" fill="#ec4899" opacity="0.15" />
+    <!-- Animated Sparkles & Lens Flares -->
+    <g class="anim-twinkle-1">
+      <path d="M 75 40 L 77 65 L 102 67 L 77 69 L 75 94 L 73 69 L 48 67 L 73 65 Z" fill="#ffffff" opacity="0.4" />
+      <path d="M 75 52 L 76 66 L 90 67 L 76 68 L 75 82 L 74 68 L 60 67 L 74 66 Z" fill="#ffffff" opacity="0.9" />
+      <circle cx="75" cy="67" r="2" fill="#ffffff" />
+    </g>
+    <g class="anim-twinkle-2">
+      <path d="M 130 80 L 131 100 L 151 101 L 131 102 L 130 122 L 129 102 L 109 101 L 129 100 Z" fill="#ffffff" opacity="0.3" />
+      <path d="M 130 90 L 130.5 100.5 L 141 101 L 130.5 101.5 L 130 112 L 129.5 101.5 L 119 101 L 129.5 100.5 Z" fill="#ffffff" opacity="0.8" />
+      <circle cx="130" cy="101" r="1.5" fill="#ffffff" />
+    </g>
+    <g class="anim-twinkle-3">
+      <path d="M 100 135 L 101 145 L 111 146 L 101 147 L 100 157 L 99 147 L 89 146 L 99 145 Z" fill="#ffffff" opacity="0.5" />
+      <path d="M 100 140 L 100.5 145.5 L 106 146 L 100.5 146.5 L 100 152 L 99.5 146.5 L 94 146 L 99.5 145.5 Z" fill="#ffffff" opacity="0.9" />
+    </g>
+    <!-- Tiny Glints -->
+    <circle class="anim-pulse-1" cx="65" cy="90" r="1.5" fill="#ffffff" />
+    <circle class="anim-pulse-2" cx="115" cy="60" r="1" fill="#ffffff" />
+    <circle class="anim-pulse-3" cx="85" cy="130" r="2" fill="#ffffff" />
+    <circle class="anim-pulse-1" cx="140" cy="70" r="1" fill="#ffffff" />
+    <circle class="anim-pulse-2" cx="95" cy="115" r="1.5" fill="#ffffff" />
+    <circle class="anim-pulse-3" cx="110" cy="140" r="1" fill="#ffffff" />
+    <circle class="anim-pulse-1" cx="70" cy="125" r="1.2" fill="#ffffff" />
+    <!-- Reflection Highlights -->
+    <path d="M 55 70 A 55 55 0 0 1 110 40 A 45 45 0 0 0 70 85 Z" fill="#ffffff" opacity="0.7" />
+    <path d="M 130 150 A 55 55 0 0 1 80 160 A 45 45 0 0 0 140 140 Z" fill="#ffffff" opacity="0.3" />
+    <!-- Stand Claw (Front overlap) -->
+    <path d="M 100 190 C 95 160 90 140 100 115 C 105 140 105 160 100 190 Z" fill="url(#stand-gold)" />
+  </g>
+</svg>

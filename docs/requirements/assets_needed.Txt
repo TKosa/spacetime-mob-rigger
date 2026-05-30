@@ -1,0 +1,18 @@
+Renderer Asset Needs
+
+1. Tile Sprite Sheet
+- 32 px square base floor tile with subtle variation for pathing clarity.
+- Alternate wall/obstacle tiles to replace temporary solid-color fill.
+- Optional glowing tile overlay for interactables.
+
+2. Character Token
+- 32 px (or scalable) circular or capsule sprite with idle animation frames.
+- Separate highlight/selection ring so we can reuse for parties.
+
+3. Intent Highlight
+- Small directional arrow or pulse that can sit on the target tile until the tick resolves.
+
+4. UI Glyphs (Nice-to-have)
+- Icons for blocked tile, movement cooldown, and AOEs for quick debugger HUD overlays.
+
+All assets should export through the planned TexturePacker JSON so the Pixi loader can swap them in place of the current procedural graphics.

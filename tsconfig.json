@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "allowJs": true,
+    "resolveJsonModule": true,
+    "types": [
+      "vite/client",
+      "node",
+      "vitest/globals"
+    ],
+    "jsx": "react-jsx",
+    "baseUrl": "./src"
+  },
+  "include": [
+    "src",
+    "tests"
+  ],
+  "references": []
+}

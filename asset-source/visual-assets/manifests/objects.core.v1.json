@@ -1,0 +1,129 @@
+{
+  "schema": "mmo-visual-atlas-v1",
+  "id": "objects.core.v1",
+  "category": "object",
+  "publicPath": "/visual-assets/atlases/objects.core.v1.png",
+  "width": 1024,
+  "height": 1024,
+  "assets": [
+    {
+      "id": "object.house",
+      "x": 2,
+      "y": 2,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "object.market_stall",
+      "x": 260,
+      "y": 2,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "object.cave",
+      "x": 518,
+      "y": 2,
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "object.statue",
+      "x": 776,
+      "y": 2,
+      "width": 154,
+      "height": 205
+    },
+    {
+      "id": "object.tree",
+      "x": 2,
+      "y": 260,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "id": "object.workbench",
+      "x": 132,
+      "y": 260,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "id": "object.boulder",
+      "x": 262,
+      "y": 260,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "id": "object.rock",
+      "x": 392,
+      "y": 260,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "object.chest",
+      "x": 458,
+      "y": 260,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "object.campfire",
+      "x": 524,
+      "y": 260,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "object.signpost",
+      "x": 590,
+      "y": 260,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "object.bush",
+      "x": 656,
+      "y": 260,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "object.flower_patch",
+      "x": 722,
+      "y": 260,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "object.mushroom_cluster",
+      "x": 788,
+      "y": 260,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "object.barrel",
+      "x": 854,
+      "y": 260,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "object.fence",
+      "x": 920,
+      "y": 260,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "object.lamp",
+      "x": 2,
+      "y": 390,
+      "width": 64,
+      "height": 64
+    }
+  ]
+}

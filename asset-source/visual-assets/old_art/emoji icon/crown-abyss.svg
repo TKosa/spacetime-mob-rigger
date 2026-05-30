@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+                  <defs>
+                    <linearGradient id="coaMetal" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#334155"/><stop offset="50%" stop-color="#0f172a"/><stop offset="100%" stop-color="#000000"/></linearGradient>
+                    <linearGradient id="coaGold" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#ca8a04"/><stop offset="50%" stop-color="#fef08a"/><stop offset="100%" stop-color="#854d0e"/></linearGradient>
+                    <filter id="coaGlow"><feGaussianBlur stdDeviation="2.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+                  </defs>
+                  <!-- Spikes -->
+                  <path d="M10 60 L 20 20 L 30 55 L 50 10 L 70 55 L 80 20 L 90 60 Z" fill="url(#coaMetal)" stroke="url(#coaGold)" stroke-width="2"/>
+                  <path d="M10 60 L 20 20 L 30 55 L 50 10 L 70 55 L 80 20 L 90 60 Z" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.3"/>
+                  <!-- Base Ring -->
+                  <path d="M10 60 C 10 80, 90 80, 90 60 L 90 70 C 90 90, 10 90, 10 70 Z" fill="url(#coaGold)" stroke="#422006" stroke-width="2"/>
+                  <path d="M10 65 C 10 85, 90 85, 90 65" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.5"/>
+                  <!-- Jewels -->
+                  <path d="M50 45 L 40 60 L 50 75 L 60 60 Z" fill="#d946ef" filter="url(#coaGlow)"/>
+                  <path d="M50 50 L 45 60 L 50 70 L 55 60 Z" fill="#fdf4ff"/>
+                  <circle cx="25" cy="65" r="4" fill="#ef4444" filter="url(#coaGlow)"/><circle cx="75" cy="65" r="4" fill="#ef4444" filter="url(#coaGlow)"/>
+                  <circle cx="50" cy="10" r="3" fill="#a855f7" filter="url(#coaGlow)"/>
+                </svg>

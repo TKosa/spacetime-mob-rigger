@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="caveRockBase" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#697682"/>
+      <stop offset="0.6" stop-color="#495561"/>
+      <stop offset="1" stop-color="#2a333b"/>
+    </linearGradient>
+    <linearGradient id="caveRockDark" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#4e5b66"/>
+      <stop offset="1" stop-color="#1f262b"/>
+    </linearGradient>
+    <linearGradient id="caveInterior" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#13191c"/>
+      <stop offset="1" stop-color="#05080a"/>
+    </linearGradient>
+    <linearGradient id="blueGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6eeeff"/>
+      <stop offset="1" stop-color="#1c7e8f"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Ground Shadow -->
+  <ellipse cx="96" cy="176" rx="85" ry="14" fill="#0d1114" opacity="0.6"/>
+
+  <!-- Back Mound / Structure Base -->
+  <path d="M 20 180 c -10 -80 30 -140 76 -140 c 46 0 86 60 76 140 z" fill="url(#caveRockBase)"/>
+  
+  <!-- Deep Cave Interior / Hole M 40 178 c 0 -80 30 -110 56 -110 c 26 0 56 30 56 110 z -->
+  <path d="M 45 180 c 0 -70 25 -100 51 -100 c 26 0 51 30 51 100 z" fill="url(#caveInterior)"/>
+
+  <!-- Stalactites hanging from interior ceiling -->
+  <path d="M 60 85 l 4 30 l 4 -30 z M 75 80 l 5 45 l 3 -45 z M 92 80 l 6 55 l 5 -55 z M 115 88 l 4 35 l 3 -35 z" fill="#1b2126"/>
+  <!-- Stalactites highlights -->
+  <path d="M 60 85 l 4 30 v -30 z M 75 80 l 5 45 v -45 z M 92 80 l 6 55 v -55 z" fill="#293238" opacity="0.5"/>
+
+  <!-- Left Side Jagged Rocks -->
+  <path d="M 15 180 c -5 -30 5 -60 25 -80 l 15 20 c -5 20 -5 40 10 60 l -20 5 z" fill="url(#caveRockDark)"/>
+  <path d="M 25 100 l 15 -10 l -5 20 z M 30 150 l 20 -20 l 5 30 z" fill="#758391" opacity="0.3"/>
+  <path d="M 18 178 l 10 -40 l 15 10 l -5 35 z" fill="url(#caveRockDark)"/>
+
+  <!-- Right Side Jagged Rocks -->
+  <path d="M 175 180 c 5 -30 -5 -60 -25 -80 l -15 20 c 5 20 5 40 -10 60 l 20 5 z" fill="url(#caveRockDark)"/>
+  <path d="M 165 100 l -15 -10 l 5 20 z M 160 150 l -20 -20 l -5 30 z" fill="#758391" opacity="0.3"/>
+  <path d="M 172 178 l -10 -40 l -15 10 l 5 35 z" fill="url(#caveRockDark)"/>
+
+  <!-- Roof Arch Rocks overlapping the hole -->
+  <path d="M 40 90 c 20 -30 50 -45 80 -25 l 10 30 c -30 -15 -60 0 -75 25 z" fill="url(#caveRockBase)"/>
+  <path d="M 75 60 c 15 -10 35 -10 45 5 l -10 15 c -10 -5 -20 -5 -30 0 z" fill="#8897a6" opacity="0.4"/>
+
+  <!-- Bioluminescent Crystals/Mushrooms -->
+  <!-- Left Cluster -->
+  <circle cx="50" cy="165" r="12" fill="url(#blueGlow)" opacity="0.15"/>
+  <path d="M 48 170 l 2 -10 l 2 10 z M 45 168 l 3 -7 l 1 7 z M 53 169 l -2 -6 l -1 6 z" fill="url(#blueGlow)"/>
+  <!-- Right Cluster -->
+  <circle cx="140" cy="160" r="18" fill="url(#blueGlow)" opacity="0.15"/>
+  <path d="M 135 165 l 4 -14 l 3 14 z M 143 162 l -2 -10 l -2 10 z M 130 164 l 2 -8 l 2 8 z" fill="url(#blueGlow)"/>
+  <!-- Deep interior faint glow -->
+  <ellipse cx="96" cy="165" rx="30" ry="8" fill="#4287f5" opacity="0.1"/>
+
+  <!-- Moss / Vines dripping over entrance -->
+  <path d="M 45 85 q 5 20 10 0 q 5 15 10 0 q 10 30 15 0 q 5 10 10 0 M 110 75 q 10 30 15 0 q 5 10 10 0" fill="none" stroke="#4a633a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 50 85 l 5 15 l 5 -15 M 70 75 l 7 25 l 8 -25" fill="#364d27"/>
+  
+  <!-- Base Ground Rocks -->
+  <ellipse cx="30" cy="180" rx="15" ry="6" fill="#3f4b57"/>
+  <ellipse cx="160" cy="182" rx="20" ry="7" fill="#3f4b57"/>
+  <ellipse cx="150" cy="186" rx="10" ry="4" fill="#2a333b"/>
+
+  <!-- Foreground Tufts -->
+  <path d="M 35 184 q 3 -5 6 0 M 150 188 q -4 -6 -8 0 M 20 180 q -2 -3 -4 0" fill="none" stroke="#25361a" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

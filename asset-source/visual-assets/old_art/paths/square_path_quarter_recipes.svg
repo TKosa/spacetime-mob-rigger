@@ -1,0 +1,646 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="936" viewBox="0 0 168 936">
+  <!-- Generated from squarePathSvgGeometry.ts. Edit the generator, not this asset. -->
+  <desc>All 64 transformed square quarter recipes used by the square path renderer. Each cell includes outer + inner paths for the configured border widths.</desc>
+  <rect width="168" height="936" fill="#ffffff" />
+  <g data-index="0" data-quadrant="northWest" data-mask="0" data-archetype="0" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(8 8)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 32 17 A 15 15 0 0 0 17 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 32 18 A 14 14 0 0 0 18 32 L 32 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m0 northWest</text>
+  </g>
+  <g data-index="1" data-quadrant="northWest" data-mask="1" data-archetype="0" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(48 8)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 32 17 A 15 15 0 0 0 17 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 32 18 A 14 14 0 0 0 18 32 L 32 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m1 northWest</text>
+  </g>
+  <g data-index="2" data-quadrant="northWest" data-mask="2" data-archetype="1" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(88 8)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m2 northWest</text>
+  </g>
+  <g data-index="3" data-quadrant="northWest" data-mask="3" data-archetype="1" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(128 8)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m3 northWest</text>
+  </g>
+  <g data-index="4" data-quadrant="northWest" data-mask="4" data-archetype="1" data-rotation-quarter-turns="1" data-flip-horizontal="false" transform="translate(8 66)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(90) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m4 northWest</text>
+  </g>
+  <g data-index="5" data-quadrant="northWest" data-mask="5" data-archetype="2" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(48 66)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 0 16 L 0 32 L 32 32 L 32 16 A 16 16 0 0 0 0 16 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 0 16 L 0 32 L 32 32 L 32 16 A 16 16 0 0 0 0 16 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 0 17.5 L 0 32 L 32 32 L 32 17.5 A 16 16 0 0 0 0 17.5 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 0 19 L 0 32 L 32 32 L 32 19 A 16 16 0 0 0 0 19 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m5 northWest</text>
+  </g>
+  <g data-index="6" data-quadrant="northWest" data-mask="6" data-archetype="3" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(88 66)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 0 32 L 0 16 A 16 16 0 0 0 16 0 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 0 32 L 0 16 A 16 16 0 0 0 16 0 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 0 32 L 0 17 A 17 17 0 0 0 17 0 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 0 32 L 0 18 A 18 18 0 0 0 18 0 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m6 northWest</text>
+  </g>
+  <g data-index="7" data-quadrant="northWest" data-mask="7" data-archetype="4" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(128 66)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m7 northWest</text>
+  </g>
+  <g data-index="8" data-quadrant="northWest" data-mask="8" data-archetype="0" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(8 124)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 32 17 A 15 15 0 0 0 17 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 32 18 A 14 14 0 0 0 18 32 L 32 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m8 northWest</text>
+  </g>
+  <g data-index="9" data-quadrant="northWest" data-mask="9" data-archetype="0" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(48 124)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 32 17 A 15 15 0 0 0 17 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 32 18 A 14 14 0 0 0 18 32 L 32 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m9 northWest</text>
+  </g>
+  <g data-index="10" data-quadrant="northWest" data-mask="10" data-archetype="1" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(88 124)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m10 northWest</text>
+  </g>
+  <g data-index="11" data-quadrant="northWest" data-mask="11" data-archetype="1" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(128 124)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m11 northWest</text>
+  </g>
+  <g data-index="12" data-quadrant="northWest" data-mask="12" data-archetype="1" data-rotation-quarter-turns="1" data-flip-horizontal="false" transform="translate(8 182)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(90) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m12 northWest</text>
+  </g>
+  <g data-index="13" data-quadrant="northWest" data-mask="13" data-archetype="1" data-rotation-quarter-turns="1" data-flip-horizontal="false" transform="translate(48 182)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(90) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m13 northWest</text>
+  </g>
+  <g data-index="14" data-quadrant="northWest" data-mask="14" data-archetype="3" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(88 182)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 0 32 L 0 16 A 16 16 0 0 0 16 0 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 0 32 L 0 16 A 16 16 0 0 0 16 0 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 0 32 L 0 17 A 17 17 0 0 0 17 0 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 0 32 L 0 18 A 18 18 0 0 0 18 0 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m14 northWest</text>
+  </g>
+  <g data-index="15" data-quadrant="northWest" data-mask="15" data-archetype="4" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(128 182)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m15 northWest</text>
+  </g>
+  <g data-index="16" data-quadrant="northEast" data-mask="0" data-archetype="0" data-rotation-quarter-turns="0" data-flip-horizontal="true" transform="translate(8 240)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 32 17 A 15 15 0 0 0 17 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 32 18 A 14 14 0 0 0 18 32 L 32 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m0 northEast</text>
+  </g>
+  <g data-index="17" data-quadrant="northEast" data-mask="1" data-archetype="1" data-rotation-quarter-turns="0" data-flip-horizontal="true" transform="translate(48 240)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m1 northEast</text>
+  </g>
+  <g data-index="18" data-quadrant="northEast" data-mask="2" data-archetype="0" data-rotation-quarter-turns="0" data-flip-horizontal="true" transform="translate(88 240)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 32 17 A 15 15 0 0 0 17 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 32 18 A 14 14 0 0 0 18 32 L 32 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m2 northEast</text>
+  </g>
+  <g data-index="19" data-quadrant="northEast" data-mask="3" data-archetype="1" data-rotation-quarter-turns="0" data-flip-horizontal="true" transform="translate(128 240)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m3 northEast</text>
+  </g>
+  <g data-index="20" data-quadrant="northEast" data-mask="4" data-archetype="0" data-rotation-quarter-turns="0" data-flip-horizontal="true" transform="translate(8 298)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 32 17 A 15 15 0 0 0 17 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 32 18 A 14 14 0 0 0 18 32 L 32 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m4 northEast</text>
+  </g>
+  <g data-index="21" data-quadrant="northEast" data-mask="5" data-archetype="1" data-rotation-quarter-turns="0" data-flip-horizontal="true" transform="translate(48 298)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m5 northEast</text>
+  </g>
+  <g data-index="22" data-quadrant="northEast" data-mask="6" data-archetype="0" data-rotation-quarter-turns="0" data-flip-horizontal="true" transform="translate(88 298)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 32 17 A 15 15 0 0 0 17 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 32 18 A 14 14 0 0 0 18 32 L 32 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m6 northEast</text>
+  </g>
+  <g data-index="23" data-quadrant="northEast" data-mask="7" data-archetype="1" data-rotation-quarter-turns="0" data-flip-horizontal="true" transform="translate(128 298)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m7 northEast</text>
+  </g>
+  <g data-index="24" data-quadrant="northEast" data-mask="8" data-archetype="1" data-rotation-quarter-turns="1" data-flip-horizontal="false" transform="translate(8 356)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(90) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m8 northEast</text>
+  </g>
+  <g data-index="25" data-quadrant="northEast" data-mask="9" data-archetype="3" data-rotation-quarter-turns="0" data-flip-horizontal="true" transform="translate(48 356)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 0 32 L 0 16 A 16 16 0 0 0 16 0 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 0 32 L 0 16 A 16 16 0 0 0 16 0 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 0 32 L 0 17 A 17 17 0 0 0 17 0 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 0 32 L 0 18 A 18 18 0 0 0 18 0 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m9 northEast</text>
+  </g>
+  <g data-index="26" data-quadrant="northEast" data-mask="10" data-archetype="4" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(88 356)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m10 northEast</text>
+  </g>
+  <g data-index="27" data-quadrant="northEast" data-mask="11" data-archetype="4" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(128 356)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m11 northEast</text>
+  </g>
+  <g data-index="28" data-quadrant="northEast" data-mask="12" data-archetype="1" data-rotation-quarter-turns="1" data-flip-horizontal="false" transform="translate(8 414)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(90) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m12 northEast</text>
+  </g>
+  <g data-index="29" data-quadrant="northEast" data-mask="13" data-archetype="3" data-rotation-quarter-turns="0" data-flip-horizontal="true" transform="translate(48 414)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 0 32 L 0 16 A 16 16 0 0 0 16 0 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 0 32 L 0 16 A 16 16 0 0 0 16 0 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 0 32 L 0 17 A 17 17 0 0 0 17 0 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 0 32 L 0 18 A 18 18 0 0 0 18 0 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m13 northEast</text>
+  </g>
+  <g data-index="30" data-quadrant="northEast" data-mask="14" data-archetype="1" data-rotation-quarter-turns="1" data-flip-horizontal="false" transform="translate(88 414)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(90) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m14 northEast</text>
+  </g>
+  <g data-index="31" data-quadrant="northEast" data-mask="15" data-archetype="4" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(128 414)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m15 northEast</text>
+  </g>
+  <g data-index="32" data-quadrant="southWest" data-mask="0" data-archetype="0" data-rotation-quarter-turns="2" data-flip-horizontal="true" transform="translate(8 472)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(180) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 32 17 A 15 15 0 0 0 17 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 32 18 A 14 14 0 0 0 18 32 L 32 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m0 southWest</text>
+  </g>
+  <g data-index="33" data-quadrant="southWest" data-mask="1" data-archetype="1" data-rotation-quarter-turns="3" data-flip-horizontal="false" transform="translate(48 472)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(270) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m1 southWest</text>
+  </g>
+  <g data-index="34" data-quadrant="southWest" data-mask="2" data-archetype="0" data-rotation-quarter-turns="2" data-flip-horizontal="true" transform="translate(88 472)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(180) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 32 17 A 15 15 0 0 0 17 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 32 18 A 14 14 0 0 0 18 32 L 32 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m2 southWest</text>
+  </g>
+  <g data-index="35" data-quadrant="southWest" data-mask="3" data-archetype="1" data-rotation-quarter-turns="3" data-flip-horizontal="false" transform="translate(128 472)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(270) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m3 southWest</text>
+  </g>
+  <g data-index="36" data-quadrant="southWest" data-mask="4" data-archetype="0" data-rotation-quarter-turns="2" data-flip-horizontal="true" transform="translate(8 530)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(180) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 32 17 A 15 15 0 0 0 17 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 32 18 A 14 14 0 0 0 18 32 L 32 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m4 southWest</text>
+  </g>
+  <g data-index="37" data-quadrant="southWest" data-mask="5" data-archetype="1" data-rotation-quarter-turns="3" data-flip-horizontal="false" transform="translate(48 530)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(270) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m5 southWest</text>
+  </g>
+  <g data-index="38" data-quadrant="southWest" data-mask="6" data-archetype="0" data-rotation-quarter-turns="2" data-flip-horizontal="true" transform="translate(88 530)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(180) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 32 17 A 15 15 0 0 0 17 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 32 18 A 14 14 0 0 0 18 32 L 32 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m6 southWest</text>
+  </g>
+  <g data-index="39" data-quadrant="southWest" data-mask="7" data-archetype="1" data-rotation-quarter-turns="3" data-flip-horizontal="false" transform="translate(128 530)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(270) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m7 southWest</text>
+  </g>
+  <g data-index="40" data-quadrant="southWest" data-mask="8" data-archetype="1" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(8 588)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m8 southWest</text>
+  </g>
+  <g data-index="41" data-quadrant="southWest" data-mask="9" data-archetype="3" data-rotation-quarter-turns="2" data-flip-horizontal="true" transform="translate(48 588)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(180) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 0 32 L 0 16 A 16 16 0 0 0 16 0 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 0 32 L 0 16 A 16 16 0 0 0 16 0 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 0 32 L 0 17 A 17 17 0 0 0 17 0 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 0 32 L 0 18 A 18 18 0 0 0 18 0 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m9 southWest</text>
+  </g>
+  <g data-index="42" data-quadrant="southWest" data-mask="10" data-archetype="1" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(88 588)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m10 southWest</text>
+  </g>
+  <g data-index="43" data-quadrant="southWest" data-mask="11" data-archetype="3" data-rotation-quarter-turns="2" data-flip-horizontal="true" transform="translate(128 588)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(180) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 0 32 L 0 16 A 16 16 0 0 0 16 0 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 0 32 L 0 16 A 16 16 0 0 0 16 0 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 0 32 L 0 17 A 17 17 0 0 0 17 0 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 0 32 L 0 18 A 18 18 0 0 0 18 0 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m11 southWest</text>
+  </g>
+  <g data-index="44" data-quadrant="southWest" data-mask="12" data-archetype="1" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(8 646)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m12 southWest</text>
+  </g>
+  <g data-index="45" data-quadrant="southWest" data-mask="13" data-archetype="4" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(48 646)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m13 southWest</text>
+  </g>
+  <g data-index="46" data-quadrant="southWest" data-mask="14" data-archetype="1" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(88 646)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m14 southWest</text>
+  </g>
+  <g data-index="47" data-quadrant="southWest" data-mask="15" data-archetype="4" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(128 646)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m15 southWest</text>
+  </g>
+  <g data-index="48" data-quadrant="southEast" data-mask="0" data-archetype="0" data-rotation-quarter-turns="2" data-flip-horizontal="false" transform="translate(8 704)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(180) translate(-16 -16)">
+      <path data-layer="outer" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 32 17 A 15 15 0 0 0 17 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 32 18 A 14 14 0 0 0 18 32 L 32 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m0 southEast</text>
+  </g>
+  <g data-index="49" data-quadrant="southEast" data-mask="1" data-archetype="0" data-rotation-quarter-turns="2" data-flip-horizontal="false" transform="translate(48 704)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(180) translate(-16 -16)">
+      <path data-layer="outer" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 32 17 A 15 15 0 0 0 17 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 32 18 A 14 14 0 0 0 18 32 L 32 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m1 southEast</text>
+  </g>
+  <g data-index="50" data-quadrant="southEast" data-mask="2" data-archetype="1" data-rotation-quarter-turns="3" data-flip-horizontal="false" transform="translate(88 704)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(270) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m2 southEast</text>
+  </g>
+  <g data-index="51" data-quadrant="southEast" data-mask="3" data-archetype="1" data-rotation-quarter-turns="3" data-flip-horizontal="false" transform="translate(128 704)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(270) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m3 southEast</text>
+  </g>
+  <g data-index="52" data-quadrant="southEast" data-mask="4" data-archetype="1" data-rotation-quarter-turns="0" data-flip-horizontal="true" transform="translate(8 762)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m4 southEast</text>
+  </g>
+  <g data-index="53" data-quadrant="southEast" data-mask="5" data-archetype="1" data-rotation-quarter-turns="0" data-flip-horizontal="true" transform="translate(48 762)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m5 southEast</text>
+  </g>
+  <g data-index="54" data-quadrant="southEast" data-mask="6" data-archetype="3" data-rotation-quarter-turns="2" data-flip-horizontal="false" transform="translate(88 762)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(180) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 0 32 L 0 16 A 16 16 0 0 0 16 0 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 0 32 L 0 16 A 16 16 0 0 0 16 0 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 0 32 L 0 17 A 17 17 0 0 0 17 0 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 0 32 L 0 18 A 18 18 0 0 0 18 0 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m6 southEast</text>
+  </g>
+  <g data-index="55" data-quadrant="southEast" data-mask="7" data-archetype="3" data-rotation-quarter-turns="2" data-flip-horizontal="false" transform="translate(128 762)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(180) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 0 32 L 0 16 A 16 16 0 0 0 16 0 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 0 32 L 0 16 A 16 16 0 0 0 16 0 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 0 32 L 0 17 A 17 17 0 0 0 17 0 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 0 32 L 0 18 A 18 18 0 0 0 18 0 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m7 southEast</text>
+  </g>
+  <g data-index="56" data-quadrant="southEast" data-mask="8" data-archetype="0" data-rotation-quarter-turns="2" data-flip-horizontal="false" transform="translate(8 820)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(180) translate(-16 -16)">
+      <path data-layer="outer" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 32 17 A 15 15 0 0 0 17 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 32 18 A 14 14 0 0 0 18 32 L 32 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m8 southEast</text>
+  </g>
+  <g data-index="57" data-quadrant="southEast" data-mask="9" data-archetype="0" data-rotation-quarter-turns="2" data-flip-horizontal="false" transform="translate(48 820)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(180) translate(-16 -16)">
+      <path data-layer="outer" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 32 16 A 16 16 0 0 0 16 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 32 17 A 15 15 0 0 0 17 32 L 32 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 32 18 A 14 14 0 0 0 18 32 L 32 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m9 southEast</text>
+  </g>
+  <g data-index="58" data-quadrant="southEast" data-mask="10" data-archetype="1" data-rotation-quarter-turns="3" data-flip-horizontal="false" transform="translate(88 820)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(270) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m10 southEast</text>
+  </g>
+  <g data-index="59" data-quadrant="southEast" data-mask="11" data-archetype="1" data-rotation-quarter-turns="3" data-flip-horizontal="false" transform="translate(128 820)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) rotate(270) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m11 southEast</text>
+  </g>
+  <g data-index="60" data-quadrant="southEast" data-mask="12" data-archetype="1" data-rotation-quarter-turns="0" data-flip-horizontal="true" transform="translate(8 878)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m12 southEast</text>
+  </g>
+  <g data-index="61" data-quadrant="southEast" data-mask="13" data-archetype="1" data-rotation-quarter-turns="0" data-flip-horizontal="true" transform="translate(48 878)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) scale(-1 1) translate(-16 -16)">
+      <path data-layer="outer" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 16 0 L 32 0 L 32 32 L 16 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 17 0 L 32 0 L 32 32 L 17 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 18 0 L 32 0 L 32 32 L 18 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m13 southEast</text>
+  </g>
+  <g data-index="62" data-quadrant="southEast" data-mask="14" data-archetype="4" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(88 878)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m14 southEast</text>
+  </g>
+  <g data-index="63" data-quadrant="southEast" data-mask="15" data-archetype="4" data-rotation-quarter-turns="0" data-flip-horizontal="false" transform="translate(128 878)">
+    <rect width="32" height="32" fill="none" stroke="#d1d5db" stroke-width="1" />
+    <g data-piece="quarter" transform="translate(16 16) translate(-16 -16)">
+      <path data-layer="outer" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="0" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="1" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+      <path data-layer="inner" data-border-width="2" d="M 0 0 L 32 0 L 32 32 L 0 32 Z" />
+    </g>
+    <text x="16" y="45" text-anchor="middle" font-family="monospace" font-size="9">m15 southEast</text>
+  </g>
+</svg>

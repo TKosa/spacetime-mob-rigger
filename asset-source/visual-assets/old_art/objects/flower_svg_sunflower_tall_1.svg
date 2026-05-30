@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="192" viewBox="0 0 128 192">
+  <defs>
+    <radialGradient id="sunCenterGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="50%" stop-color="#4E342E" />
+      <stop offset="100%" stop-color="#3E2723" />
+    </radialGradient>
+    <filter id="dropShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3" flood-opacity="0.22" />
+    </filter>
+    <path
+      id="sunPetal"
+      d="M 0 0 C -8 -18 -10 -42 0 -54 C 10 -42 8 -18 0 0"
+      fill="#FFCA28"
+    />
+  </defs>
+
+  <ellipse cx="64" cy="184" rx="20" ry="6" fill="#1E251B" opacity="0.16" />
+
+  <g transform="translate(64 168)">
+    <animateTransform
+      attributeName="transform"
+      type="rotate"
+      values="0; 2.5; 0; -2.5; 0"
+      dur="6s"
+      repeatCount="indefinite"
+      additive="sum"
+    />
+
+    <path d="M 0 0 Q -6 -44 6 -104" stroke="#1B5E20" stroke-width="6" fill="none" stroke-linecap="round" />
+    <path d="M -4 -38 Q -28 -40 -40 -64 Q -18 -60 -2 -48" fill="#2E7D32" />
+    <path d="M 4 -72 Q 28 -76 40 -102 Q 18 -92 4 -82" fill="#2E7D32" />
+
+    <g transform="translate(6 -108)" filter="url(#dropShadow)">
+      <use href="#sunPetal" transform="rotate(0)" />
+      <use href="#sunPetal" transform="rotate(20)" />
+      <use href="#sunPetal" transform="rotate(40)" />
+      <use href="#sunPetal" transform="rotate(60)" />
+      <use href="#sunPetal" transform="rotate(80)" />
+      <use href="#sunPetal" transform="rotate(100)" />
+      <use href="#sunPetal" transform="rotate(120)" />
+      <use href="#sunPetal" transform="rotate(140)" />
+      <use href="#sunPetal" transform="rotate(160)" />
+      <use href="#sunPetal" transform="rotate(180)" />
+      <use href="#sunPetal" transform="rotate(200)" />
+      <use href="#sunPetal" transform="rotate(220)" />
+      <use href="#sunPetal" transform="rotate(240)" />
+      <use href="#sunPetal" transform="rotate(260)" />
+      <use href="#sunPetal" transform="rotate(280)" />
+      <use href="#sunPetal" transform="rotate(300)" />
+      <use href="#sunPetal" transform="rotate(320)" />
+      <use href="#sunPetal" transform="rotate(340)" />
+      <circle r="24" fill="url(#sunCenterGrad)" />
+      <circle r="20" fill="none" stroke="#2D1914" stroke-width="2" stroke-dasharray="2,3" />
+      <circle r="14" fill="none" stroke="#2D1914" stroke-width="2" stroke-dasharray="2,3" />
+    </g>
+  </g>
+</svg>

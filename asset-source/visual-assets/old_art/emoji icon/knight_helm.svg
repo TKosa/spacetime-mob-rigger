@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="helmGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9" />
+      <stop offset="50%" stop-color="#94a3b8" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+  </defs>
+  <path d="M50 25 C 40 5 60 0 70 20 Q 80 40 90 60 L 50 40 Z" fill="#ef4444" opacity="0.9" />
+  <path d="M25 50 C 25 15 75 15 75 50 L75 85 L25 85 Z" fill="url(#helmGrad)" stroke="#1e293b" stroke-width="4" />
+  <path d="M50 20 L50 85" stroke="#f8fafc" stroke-width="6" opacity="0.7" transform="translate(0 1.749688593021407)" />
+  <path d="M15 45 C 30 25 70 25 85 45 L80 65 L20 65 Z" fill="#cbd5e1" stroke="#334155" stroke-width="3" />
+  <path d="M30 50 L70 50 M35 60 L65 60" stroke="#0f172a" stroke-width="5" stroke-linecap="round" />
+  <path d="M25 85 L75 85" stroke="#fbbf24" stroke-width="6" transform="translate(-0.3499377186042807 -1.0498131558128563)" />
+</svg>

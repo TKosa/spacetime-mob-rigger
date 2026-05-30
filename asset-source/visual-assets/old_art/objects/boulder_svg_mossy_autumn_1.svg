@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="96" viewBox="0 0 128 96">
+  <defs>
+    <!-- Rock body (dark, under moss) -->
+    <linearGradient id="mb-rock-dark" x1="0.3" x2="0.7" y1="0" y2="1">
+      <stop offset="0" stop-color="#3a4838"/>
+      <stop offset="0.5" stop-color="#2a3628"/>
+      <stop offset="1" stop-color="#161e14"/>
+    </linearGradient>
+    <!-- Moss surface (bright green) -->
+    <radialGradient id="mb-moss-top" cx="0.4" cy="0.3" r="0.65">
+      <stop offset="0" stop-color="#90cc50"/>
+      <stop offset="0.4" stop-color="#5a9a28"/>
+      <stop offset="0.8" stop-color="#3a6e14"/>
+      <stop offset="1" stop-color="#1e4008"/>
+    </radialGradient>
+    <radialGradient id="mb-moss-mid" cx="0.38" cy="0.35" r="0.65">
+      <stop offset="0" stop-color="#78b840"/>
+      <stop offset="0.45" stop-color="#4e8820"/>
+      <stop offset="1" stop-color="#1e420a"/>
+    </radialGradient>
+    <radialGradient id="mb-moss-dark" cx="0.3" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#508828"/>
+      <stop offset="0.5" stop-color="#2e5c10"/>
+      <stop offset="1" stop-color="#142808"/>
+    </radialGradient>
+    <!-- Leaf gradients -->
+    <linearGradient id="mb-leaf-orange" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f0a020"/>
+      <stop offset="1" stop-color="#c06010"/>
+    </linearGradient>
+    <linearGradient id="mb-leaf-red" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#cc3818"/>
+      <stop offset="1" stop-color="#881008"/>
+    </linearGradient>
+    <linearGradient id="mb-leaf-gold" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#d8a020"/>
+      <stop offset="1" stop-color="#a06808"/>
+    </linearGradient>
+    <!-- Mushroom -->
+    <radialGradient id="mb-mush-cap" cx="0.4" cy="0.3" r="0.6">
+      <stop offset="0" stop-color="#f07030"/>
+      <stop offset="0.6" stop-color="#c04818"/>
+      <stop offset="1" stop-color="#7a2808"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Ground shadow -->
+  <ellipse cx="64" cy="89" rx="58" ry="9" fill="#0c1208" opacity="0.42"/>
+
+  <!-- === BOULDER CLUSTER — back boulders first === -->
+
+  <!-- Back-left large boulder -->
+  <path d="M 6 60 q 4 -30 20 -36 q 16 -8 30 -4 q 10 4 10 18 q 0 16 -8 28 q -6 8 -18 10 q -18 4 -34 -16 z" fill="url(#mb-rock-dark)"/>
+  <path d="M 6 60 q 4 -30 20 -36 q 16 -8 30 -4 q 10 4 10 18 q 0 16 -8 28 q -6 8 -18 10 q -18 4 -34 -16 z" fill="url(#mb-moss-top)" opacity="0.85"/>
+
+  <!-- Back-center large boulder -->
+  <path d="M 36 38 q 8 -22 24 -24 q 18 -4 28 8 q 10 12 8 30 q -2 14 -14 20 q -14 8 -28 2 q -18 -8 -18 -36 z" fill="url(#mb-rock-dark)"/>
+  <path d="M 36 38 q 8 -22 24 -24 q 18 -4 28 8 q 10 12 8 30 q -2 14 -14 20 q -14 8 -28 2 q -18 -8 -18 -36 z" fill="url(#mb-moss-top)" opacity="0.88"/>
+
+  <!-- Back-right boulder -->
+  <path d="M 74 44 q 6 -20 20 -22 q 16 -4 24 10 q 8 12 4 28 q -3 12 -14 16 q -14 5 -24 -4 q -14 -10 -10 -28 z" fill="url(#mb-rock-dark)"/>
+  <path d="M 74 44 q 6 -20 20 -22 q 16 -4 24 10 q 8 12 4 28 q -3 12 -14 16 q -14 5 -24 -4 q -14 -10 -10 -28 z" fill="url(#mb-moss-mid)" opacity="0.85"/>
+
+  <!-- Front-left boulder -->
+  <path d="M 4 72 q 2 -22 16 -28 q 14 -6 26 0 q 12 6 12 22 q 0 12 -10 18 q -10 6 -24 2 q -18 -5 -20 -14 z" fill="url(#mb-rock-dark)"/>
+  <path d="M 4 72 q 2 -22 16 -28 q 14 -6 26 0 q 12 6 12 22 q 0 12 -10 18 q -10 6 -24 2 q -18 -5 -20 -14 z" fill="url(#mb-moss-mid)" opacity="0.9"/>
+
+  <!-- Front-center boulder (biggest, foreground) -->
+  <path d="M 30 74 q 4 -28 22 -34 q 20 -6 34 4 q 14 10 12 30 q -2 16 -14 22 q -14 6 -30 0 q -22 -7 -24 -22 z" fill="url(#mb-rock-dark)"/>
+  <path d="M 30 74 q 4 -28 22 -34 q 20 -6 34 4 q 14 10 12 30 q -2 16 -14 22 q -14 6 -30 0 q -22 -7 -24 -22 z" fill="url(#mb-moss-top)" opacity="0.9"/>
+
+  <!-- Front-right boulder -->
+  <path d="M 76 70 q 4 -24 18 -28 q 14 -4 24 6 q 10 10 8 26 q -2 12 -14 16 q -12 4 -24 -2 q -14 -8 -12 -18 z" fill="url(#mb-rock-dark)"/>
+  <path d="M 76 70 q 4 -24 18 -28 q 14 -4 24 6 q 10 10 8 26 q -2 12 -14 16 q -12 4 -24 -2 q -14 -8 -12 -18 z" fill="url(#mb-moss-mid)" opacity="0.88"/>
+
+  <!-- Dark rock seam lines between boulders -->
+  <path d="M 38 70 q 4 -12 16 -16 M 74 66 q -8 -6 -12 -16 M 30 82 q 6 -8 20 -8" stroke="#1a2818" stroke-width="2.5" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 24 78 q 8 -6 14 2 M 80 76 q -6 -4 -10 2" stroke="#1a2818" stroke-width="2" fill="none" opacity="0.4"/>
+
+  <!-- Moss highlight spots (lighter patches) -->
+  <circle cx="48" cy="40" r="8" fill="#a0d860" opacity="0.3"/>
+  <circle cx="90" cy="52" r="6" fill="#90c850" opacity="0.28"/>
+  <circle cx="18" cy="68" r="5" fill="#88c048" opacity="0.28"/>
+  <circle cx="58" cy="80" r="9" fill="#98d058" opacity="0.3"/>
+
+  <!-- Small moss tufts / texture bumps -->
+  <g fill="#3e7018" opacity="0.45">
+    <circle cx="32" cy="56" r="3"/>
+    <circle cx="72" cy="48" r="2.5"/>
+    <circle cx="54" cy="62" r="3.5"/>
+    <circle cx="18" cy="76" r="2.5"/>
+    <circle cx="96" cy="66" r="3"/>
+    <circle cx="42" cy="84" r="2.5"/>
+  </g>
+
+  <!-- === ORANGE MUSHROOMS (clustered in cracks) === -->
+  <!-- Cluster 1 - center-right of large front boulder -->
+  <g>
+    <path d="M 68 74 v 6" stroke="#d86020" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 71 73 v 5" stroke="#c05018" stroke-width="1" stroke-linecap="round"/>
+    <path d="M 65 75 v 5" stroke="#c05018" stroke-width="1" stroke-linecap="round"/>
+    <ellipse cx="68" cy="74" rx="5" ry="2.5" fill="url(#mb-mush-cap)"/>
+    <ellipse cx="71" cy="73" rx="3.5" ry="1.8" fill="url(#mb-mush-cap)"/>
+    <ellipse cx="65" cy="75" rx="3" ry="1.6" fill="url(#mb-mush-cap)"/>
+    <path d="M 63 74 q 5 -2 10 0" stroke="#f09050" stroke-width="0.6" fill="none" opacity="0.5"/>
+  </g>
+  <!-- Cluster 2 - back right area -->
+  <g>
+    <path d="M 98 60 v 5" stroke="#d86020" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 101 61 v 4" stroke="#c05018" stroke-width="1" stroke-linecap="round"/>
+    <ellipse cx="98" cy="60" rx="4.5" ry="2.2" fill="url(#mb-mush-cap)"/>
+    <ellipse cx="101" cy="61" rx="3" ry="1.5" fill="url(#mb-mush-cap)"/>
+  </g>
+  <!-- Cluster 3 - front left area -->
+  <g>
+    <path d="M 22 80 v 5" stroke="#d86020" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M 25 81 v 4" stroke="#c05018" stroke-width="1" stroke-linecap="round"/>
+    <ellipse cx="22" cy="80" rx="4" ry="2" fill="url(#mb-mush-cap)"/>
+    <ellipse cx="25" cy="81" rx="3" ry="1.4" fill="url(#mb-mush-cap)"/>
+    <circle cx="22" cy="79" r="0.8" fill="#ffa060" opacity="0.5"/>
+  </g>
+
+  <!-- === FALLEN LEAVES === -->
+  <!-- Using pointed oak/maple-ish leaf blobs -->
+  <g opacity="0.9">
+    <!-- Top scattered leaves -->
+    <path d="M 44 28 c -3 -2 -4 -6 -1 -8 c 2 -2 5 0 4 3 c 2 -4 6 -3 6 0 c 0 3 -2 5 -4 5 l -5 0 z" fill="url(#mb-leaf-orange)" transform="rotate(-15 44 28)"/>
+    <path d="M 60 22 c -2 -2 -3 -6 0 -7 c 2 -1 5 1 4 4 c 2 -3 5 -2 5 1 c 0 3 -2 4 -4 3 z" fill="url(#mb-leaf-red)" transform="rotate(20 60 22)"/>
+    <path d="M 78 34 c -2 -1 -3 -5 0 -6 c 2 -1 4 1 3 3 c 2 -2 4 -1 4 1 c 0 2 -2 3 -3 3 z" fill="url(#mb-leaf-gold)" transform="rotate(-25 78 34)"/>
+
+    <!-- Middle leaves -->
+    <path d="M 14 58 c -3 -2 -4 -6 -1 -8 c 2 -2 5 0 4 3 c 2 -4 6 -3 6 0 c 0 3 -2 5 -4 5 z" fill="url(#mb-leaf-orange)" transform="rotate(10 14 58)"/>
+    <path d="M 36 50 c -2 -2 -3 -6 0 -7 c 2 -1 5 1 4 4 c 2 -3 5 -2 5 1 c 0 3 -2 4 -4 3 z" fill="url(#mb-leaf-red)" transform="rotate(-30 36 50)"/>
+    <path d="M 110 56 c -2 -1 -3 -5 0 -6 c 2 -1 4 1 3 3 c 2 -2 4 -1 4 1 c 0 2 -2 3 -3 3 z" fill="url(#mb-leaf-gold)" transform="rotate(15 110 56)"/>
+
+    <!-- Ground-level scattered -->
+    <path d="M 8 86 c -3 -2 -3 -5 0 -7 c 2 -1 4 1 3 3 c 2 -2 4 -1 4 1 c 0 2 -2 3 -4 3 z" fill="url(#mb-leaf-orange)" transform="rotate(-10 8 86)"/>
+    <path d="M 116 82 c -2 -2 -3 -5 0 -6 c 2 -1 4 1 3 3 c 2 -2 4 -1 4 1 c 0 2 -2 3 -3 3 z" fill="url(#mb-leaf-red)" transform="rotate(20 116 82)"/>
+    <path d="M 52 90 c -2 -2 -3 -5 0 -6 c 2 -1 4 1 3 3 c 2 -2 4 0 3 2 c -1 2 -3 3 -4 2 z" fill="url(#mb-leaf-gold)" transform="rotate(-5 52 90)"/>
+    <path d="M 86 88 c -2 -2 -3 -5 0 -6 c 2 -1 4 1 3 3 c 2 -2 4 0 3 2 z" fill="url(#mb-leaf-orange)" transform="rotate(30 86 88)"/>
+  </g>
+
+  <!-- Small leaf veins on a couple foreground leaves -->
+  <path d="M 44 28 l 4 -4 M 46 29 l 1 -3 M 44 30 l -1 -3" stroke="#c06010" stroke-width="0.6" fill="none" opacity="0.5" transform="rotate(-15 44 28)"/>
+</svg>

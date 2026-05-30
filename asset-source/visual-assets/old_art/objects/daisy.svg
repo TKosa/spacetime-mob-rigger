@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="260" viewBox="0 0 200 300">
+  <defs>
+    <radialGradient id="daisyCenter" cx="45%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="60%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#78350f" />
+    </radialGradient>
+    <linearGradient id="petalGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f1f5f9" />
+    </linearGradient>
+    <linearGradient id="stemGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#047857" />
+      <stop offset="50%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#064e3b" />
+    </linearGradient>
+  </defs>
+  <!-- Stem & Leaves -->
+  <path d="M100 160 Q115 230 100 300" stroke="url(#stemGrad1)" stroke-width="5" fill="none" stroke-linecap="round" />
+  <path d="M103 240 Q150 210 160 250 Q120 270 103 240" fill="#059669" opacity="0.9" />
+  <path d="M97 220 Q40 190 30 230 Q80 250 97 220" fill="#047857" opacity="0.9" />
+  <path d="M103 240 Q130 235 150 245" stroke="#064e3b" stroke-width="1" fill="none" opacity="0.5" />
+  <!-- Petals -->
+  <g fill="url(#petalGrad)" stroke="#e2e8f0" stroke-width="0.75">
+    <!-- Generate layered petals with rotation -->
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(0 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(15 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(30 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="matrix(0.707107 0.707107 -0.707107 0.707107 103.313026 -12.048546)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(60 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(75 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(90 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(105 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(120 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(135 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(150 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(165 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(180 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(195 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(210 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(225 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(240 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(255 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(270 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(285 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(300 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(315 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(330 100 150)" />
+    <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(345 100 150)" />
+    <!-- Inner overlapping petals -->
+    <g transform="scale(0.85) translate(18, 26)" fill="#ffffff" stroke="#cbd5e1" opacity="0.9">
+      <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(7.5 100 150)" />
+      <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(37.5 100 150)" />
+      <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(67.5 100 150)" />
+      <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(97.5 100 150)" />
+      <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(127.5 100 150)" />
+      <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(157.5 100 150)" />
+      <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(187.5 100 150)" />
+      <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(217.5 100 150)" />
+      <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(247.5 100 150)" />
+      <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(277.5 100 150)" />
+      <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(307.5 100 150)" />
+      <path d="M100 150 Q115 60 100 45 Q85 60 100 150" transform="rotate(337.5 100 150)" />
+    </g>
+  </g>
+  <!-- Detailed Center -->
+  <circle cx="100" cy="150" r="24" fill="url(#daisyCenter)" />
+  <g fill="#451a03" opacity="0.35">
+    <circle cx="95" cy="145" r="1.5" />
+    <circle cx="105" cy="142" r="1.5" />
+    <circle cx="102" cy="155" r="1.5" />
+    <circle cx="90" cy="152" r="1.5" />
+    <circle cx="100" cy="148" r="1.5" />
+    <circle cx="110" cy="150" r="1.5" />
+    <circle cx="92" cy="160" r="1.5" />
+    <circle cx="108" cy="160" r="1.5" />
+  </g>
+</svg>

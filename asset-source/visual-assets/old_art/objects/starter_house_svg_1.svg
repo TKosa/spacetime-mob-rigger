@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -30 192 158">
+  <defs>
+    <linearGradient id="roofShingles" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#cc5a4b"/>
+      <stop offset="0.6" stop-color="#913023"/>
+      <stop offset="1" stop-color="#5c1810"/>
+    </linearGradient>
+    <linearGradient id="plasterWall" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ebd4b9"/>
+      <stop offset="0.7" stop-color="#c9af91"/>
+      <stop offset="1" stop-color="#a68461"/>
+    </linearGradient>
+    <linearGradient id="woodBeam" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#5c3826"/>
+      <stop offset="1" stop-color="#3b2012"/>
+    </linearGradient>
+    <linearGradient id="stoneFoundation" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#8ba1b0"/>
+      <stop offset="1" stop-color="#556b7d"/>
+    </linearGradient>
+    <linearGradient id="windowGlow" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffe98f"/>
+      <stop offset="1" stop-color="#f0962b"/>
+    </linearGradient>
+    <linearGradient id="doorWood" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#73472b"/>
+      <stop offset="1" stop-color="#422513"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="96" cy="101.2" rx="58" ry="8" fill="#1b120c" opacity="0.35"/>
+
+  <!-- Chimney (Behind roof) -->
+  <path d="M 125 35 v 20 h 12 v -20 z" fill="url(#stoneFoundation)"/>
+  <path d="M 123 28 h 16 v 7 h -16 z" fill="#4d6173"/>
+  
+  <!-- Animated smoke from chimney -->
+  <g transform="translate(131 22)">
+    <circle cx="0" cy="0" r="4.2" fill="#ddeeff" opacity="0">
+      <animate attributeName="cy" values="0;-5;-12;-20;-30" dur="4.5s" begin="0s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;1;2;4;7" dur="4.5s" begin="0s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="4.2;5;6.5;8.5;11" dur="4.5s" begin="0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.5;0.35;0.15;0" dur="4.5s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="4" fill="#ddeeff" opacity="0">
+      <animate attributeName="cy" values="0;-4;-10;-18;-28" dur="4.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-1;0;2;5" dur="4.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="4;4.8;6;8;10.5" dur="4.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.48;0.33;0.14;0" dur="4.5s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.8" fill="#eef7ff" opacity="0">
+      <animate attributeName="cy" values="0;-6;-14;-23;-33" dur="4.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;0;2;4;6" dur="4.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.8;4.8;6.4;9;12" dur="4.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.44;0.3;0.12;0" dur="4.5s" begin="3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Back Wall / Main Box -->
+  <path fill="url(#plasterWall)" d="M 56 60 v 44 h 80 v -44 z"/>
+  <!-- Wall Shadow -->
+  <path fill="#2e1a0b" opacity="0.2" d="M 56 60 h 80 v 15 l -40 -10 l -40 10 z"/>
+
+  <!-- Stone Foundation -->
+  <path fill="url(#stoneFoundation)" d="M 54 94 h 84 v 10 h -84 z"/>
+  <path d="M 60 94 h 8 v 5 h -8 z M 72 96 h 10 v 4 h -10 z M 55 98 h 6 v 4 h -6 z M 100 95 h 12 v 5 h -12 z M 120 94 h 15 v 4 h -15 z M 125 99 h 10 v 5 h -10 z" fill="#6d8394" opacity="0.5"/>
+  <path d="M 64 99 h 8 v 4 h -8 z M 85 94 h 12 v 3 h -12 z M 110 98 h 12 v 6 h -12 z" fill="#435563" transform="translate(0 1.3596038818359375)"/>
+
+  <!-- Half-Timber Wood Beams -->
+  <!-- Horizontal beams -->
+  <path fill="url(#woodBeam)" d="M 54 58 h 84 v 6 h -84 z M 54 90 h 84 v 5 h -84 z"/>
+  <!-- Vertical beams -->
+  <path fill="url(#woodBeam)" d="M 56 60 h 5 v 32 h -5 z M 131 60 h 5 v 32 h -5 z"/>
+  <path fill="url(#woodBeam)" d="M 83 60 h 2 v 32 h -2 z M 107 60 h 2 v 32 h -2 z"/>
+  <!-- Arched Door -->
+  <path fill="url(#doorWood)" d="M 86 90 v -22 c 0 -4 10 -4 10 -4 c 0 0 10 0 10 4 v 22 z" transform="translate(0.5013046264648438 0.16710662841796875)"/>
+  <!-- Door boards / details -->
+  <path d="M 85 68 v 22 M 97 65 v 25 M 109 68 v 22" fill="none" stroke="#2a1409" stroke-width="1.5" opacity="0.6"/>
+  <!-- Door hinges & handle -->
+  <rect x="86" y="73" width="6" height="2" fill="#292a2b"/>
+  <rect x="86" y="83" width="6" height="2" fill="#292a2b"/>
+  <circle cx="103" cy="79" r="2" fill="#ebc254"/>
+
+  <!-- Left Window -->
+  <path d="M 66 70 h 12 v 14 h -12 z" fill="#301f16"/>
+  <path d="M 67 71 h 10 v 12 h -10 z" fill="url(#windowGlow)" opacity="0.9"/>
+  <rect x="65" y="68" width="14" height="3" fill="url(#woodBeam)"/>
+  <rect x="65" y="83" width="14" height="3" fill="url(#woodBeam)"/>
+  <rect x="64" y="70" width="3" height="14" fill="url(#woodBeam)"/>
+  <rect x="77" y="70" width="3" height="14" fill="url(#woodBeam)"/>
+  <path d="M 72 71 v 12 M 67 77 h 10" fill="none" stroke="#4a2a16" stroke-width="1.5"/>
+  <!-- Window Glass Glow -->
+  <path d="M 67 71 l 10 12" stroke="#fff" stroke-width="1" fill="none" opacity="0.3"/>
+
+  <!-- Right Window -->
+  <path d="M 115 70 h 12 v 14 h -12 z" fill="#301f16"/>
+  <path d="M 116 71 h 10 v 12 h -10 z" fill="url(#windowGlow)" opacity="0.9"/>
+  <rect x="114" y="68" width="14" height="3" fill="url(#woodBeam)"/>
+  <rect x="114" y="83" width="14" height="3" fill="url(#woodBeam)"/>
+  <rect x="113" y="70" width="3" height="14" fill="url(#woodBeam)"/>
+  <rect x="126" y="70" width="3" height="14" fill="url(#woodBeam)"/>
+  <path d="M 121 71 v 12 M 116 77 h 10" fill="none" stroke="#4a2a16" stroke-width="1.5"/>
+  <path d="M 116 71 l 10 12" stroke="#fff" stroke-width="1" fill="none" opacity="0.3"/>
+
+  <!-- Roof Shadow Drop -->
+  <path d="M 40 60 l 56 -35 l 56 35 z" fill="#1b0e0a" opacity="0.4" transform="translate(-0.83551025390625 3.676239013671875)"/>
+
+  <!-- Main Roof -->
+  <path fill="url(#roofShingles)" d="M 38 64 l 58 -42 l 58 42 l -8 2 l -50 -36 l -50 36 z"/>
+  <!-- Back Roof Fill -->
+  <path fill="#7a251a" d="M 48 57 l 48 -34 l 48 34 c -10 -5 -30 -10 -48 -10 c -18 0 -38 5 -48 10 z" transform="translate(0.5013046264648438 7.352481842041016)"/>
+
+  <!-- Roof Trims and Shingles Layer -->
+  <path fill="#e3715f" opacity="0.3" d="M 44 58 l 52 -38 l 52 38 l -3 -1 l -49 -36 l -49 36 z" transform="translate(-0.6684036254882812 9.8590087890625)"/>
+  <path fill="#5c1810" opacity="0.4" d="M 50 63 l 46 -33 l 46 33 l -4 -1 l -42 -30 l -42 30 z"/>
+
+  <!-- Thick Wooden Eaves / Bargeboards -->
+  <path fill="url(#woodBeam)" d="M 38 64 l 58 -42 l 6 4 l -58 42 z"/>
+  <path fill="url(#woodBeam)" d="M 154 64 l -58 -42 l -6 4 l 58 42 z"/>
+  <!-- Cross detail on roof peak -->
+  <path fill="url(#woodBeam)" d="M 94 18 h 4 v 16 h -4 z"/>
+  <path fill="url(#woodBeam)" d="M 90 28 h 12 v 4 h -12 z"/>
+
+  <!-- Grass Tufts at Foundation Base -->
+  <path d="M 52 104 q 4 -6 6 0 M 60 102 q 3 -5 5 0 M 134 104 q -3 -7 -7 0 M 125 103 q -2 -5 -5 0" fill="none" stroke="#688e46" stroke-width="2" stroke-linecap="round"/>
+</svg>

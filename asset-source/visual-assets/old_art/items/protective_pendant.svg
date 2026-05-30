@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="w-4/5 h-4/5 drop-shadow-[0_15px_15px_rgba(0,0,0,0.7)] transition-transform duration-500 ease-out group-hover:scale-110">
+  <defs>
+    <linearGradient id="amGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="100%" stop-color="#713f12" />
+    </linearGradient>
+    <radialGradient id="amGem" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#67e8f9" />
+      <stop offset="100%" stop-color="#083344" />
+    </radialGradient>
+  </defs>
+  <!-- Chains -->
+  <path d="M 20,5 L 47,28 M 80,5 L 53,28" stroke="url(#amGold)" stroke-width="3" fill="none" />
+  <!-- Base Setting -->
+  <polygon points="50,30 75,55 50,95 25,55" fill="url(#amGold)" />
+  <polygon points="50,37 68,55 50,88 32,55" fill="#0f172a" />
+  <!-- Central Gem -->
+  <polygon points="50,42 63,56 50,83 37,56" fill="url(#amGem)" />
+  <polygon points="50,42 63,56 50,56" fill="rgba(255,255,255,0.4)" />
+  <polygon points="37,56 50,56 50,83" fill="rgba(0,0,0,0.4)" />
+  <!-- Silver Accents -->
+  <circle cx="25" cy="55" r="5" fill="#cbd5e1" />
+  <circle cx="75" cy="55" r="5" fill="#cbd5e1" />
+  <circle cx="50" cy="95" r="5" fill="#cbd5e1" />
+  <circle cx="50" cy="30" r="5" fill="#cbd5e1" />
+  <polygon points="50,48 53,55 60,58 53,61 50,68 47,61 40,58 47,55" fill="url(#amGold)" />
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -10 100 115" class="w-[90%] h-[90%] drop-shadow-[0_20px_20px_rgba(0,0,0,0.8)] transition-transform duration-700 ease-out group-hover:scale-110">
+  <defs>
+    <filter id="frostGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <linearGradient id="frostLiquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a5f3fc" />
+      <stop offset="50%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#083344" />
+    </linearGradient>
+  </defs>
+  <!-- Suspended Frozen Core -->
+  <polygon points="50,45 75,70 50,95 25,70" fill="url(#frostLiquid)" />
+  <polygon points="50,45 75,70 50,70" fill="rgba(255,255,255,0.4)" />
+  <!-- Pulsing Frost Aura -->
+  <polygon points="50,45 75,70 50,95 25,70" fill="none" stroke="#22d3ee" stroke-width="4" filter="url(#frostGlow)" opacity="0.6">
+    <animate attributeName="opacity" values="0.3;0.8;0.3" dur="2s" repeatCount="indefinite" />
+  </polygon>
+  <!-- Outer Faceted Diamond Shell -->
+  <polygon points="50,30 85,70 50,110 15,70" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.6)" stroke-width="2" />
+  <polygon points="50,30 85,70 50,70" fill="rgba(255,255,255,0.1)" />
+  <polygon points="15,70 50,70 50,110" fill="rgba(255,255,255,0.25)" />
+  <polygon points="85,70 50,70 50,110" fill="rgba(0,0,0,0.25)" />
+  <!-- Iron Neck Base -->
+  <polygon points="40,15 60,15 55,30 45,30" fill="#334155" />
+  <polygon points="40,20 60,20 60,22 40,22" fill="#f8fafc" />
+  <polygon points="40,26 60,26 58,28 42,28" fill="#f8fafc" />
+  <!-- Crystal Ice Shard Stopper -->
+  <polygon points="50,-5 58,15 42,15" fill="#cffafe" filter="url(#frostGlow)" />
+  <polygon points="50,-5 50,15 42,15" fill="rgba(255,255,255,0.6)" />
+  <!-- Drifting Snowflakes -->
+  <circle cx="45" cy="80" r="1.5" fill="#fff">
+    <animate attributeName="cy" values="90;45" dur="3s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="1;0" dur="3s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="60" cy="85" r="2" fill="#fff">
+    <animate attributeName="cy" values="95;50" dur="2.5s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="1;0" dur="2.5s" repeatCount="indefinite" />
+  </circle>
+</svg>

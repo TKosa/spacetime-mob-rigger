@@ -1,0 +1,1 @@
+export const DEFAULT_SERVER_TICK_INTERVAL_MS = 1_000;

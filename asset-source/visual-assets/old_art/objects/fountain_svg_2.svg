@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="courtyardStone" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#c4cfda"/>
+      <stop offset="1" stop-color="#72808d"/>
+    </linearGradient>
+    <linearGradient id="courtyardStoneDark" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#83919d"/>
+      <stop offset="1" stop-color="#4f5d69"/>
+    </linearGradient>
+    <linearGradient id="courtyardWater" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#89f1ff"/>
+      <stop offset="0.55" stop-color="#3db4df"/>
+      <stop offset="1" stop-color="#0e537c"/>
+    </linearGradient>
+    <radialGradient id="courtyardGlow" cx="0.5" cy="0.42" r="0.62">
+      <stop offset="0" stop-color="#f0ffff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#f0ffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="courtyardJet" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.45" stop-color="#99f0ff"/>
+      <stop offset="1" stop-color="#1b8ccd"/>
+    </linearGradient>
+    <style>
+      @keyframes basinShimmer {
+        0% { opacity: 0.45; }
+        100% { opacity: 0.85; }
+      }
+      @keyframes sideJet {
+        0% { transform: scaleY(0.92); opacity: 0.6; }
+        50% { transform: scaleY(1.08); opacity: 1; }
+        100% { transform: scaleY(0.9); opacity: 0.62; }
+      }
+      @keyframes fallPulse {
+        0% { stroke-dashoffset: 0; opacity: 0.52; }
+        50% { stroke-dashoffset: 6; opacity: 0.94; }
+        100% { stroke-dashoffset: 12; opacity: 0.55; }
+      }
+      @keyframes sprayRise {
+        0% { transform: translateY(1px) scale(0.82); opacity: 0.25; }
+        50% { transform: translateY(-1px) scale(1); opacity: 0.9; }
+        100% { transform: translateY(0px) scale(0.9); opacity: 0.35; }
+      }
+      .shimmer {
+        animation: basinShimmer 1.6s infinite alternate ease-in-out;
+      }
+      .jets {
+        transform-origin: 64px 54px;
+        animation: sideJet 0.85s infinite ease-in-out;
+      }
+      .fall {
+        stroke-dasharray: 5 7;
+        animation: fallPulse 1.15s infinite linear;
+      }
+      .spray {
+        transform-origin: 64px 24px;
+        animation: sprayRise 0.55s infinite alternate ease-in-out;
+      }
+    </style>
+  </defs>
+
+  <ellipse cx="64" cy="116" rx="45" ry="9" fill="#1b120c" opacity="0.24"/>
+
+  <path d="M 25 74 h 78 l 12 12 v 17 c 0 6 -20 11 -51 11 c -31 0 -51 -5 -51 -11 v -17 z" fill="url(#courtyardStoneDark)"/>
+  <path d="M 21 74 l 12 -11 h 62 l 12 11 z" fill="url(#courtyardStone)"/>
+  <path d="M 34 74 h 60 v 20 h -60 z" fill="#33424e"/>
+  <rect x="38" y="77" width="52" height="14" rx="5" fill="url(#courtyardWater)"/>
+  <rect x="38" y="77" width="52" height="14" rx="5" fill="url(#courtyardGlow)" opacity="0.8"/>
+
+  <path d="M 28 88 h 14 v 6 h -14 z M 45 94 h 16 v 6 h -16 z M 70 91 h 18 v 6 h -18 z M 92 86 h 10 v 6 h -10 z" fill="#576672" opacity="0.6"/>
+  <path d="M 22 101 h 13 v 5 h -13 z M 52 104 h 14 v 5 h -14 z M 82 102 h 15 v 5 h -15 z" fill="#42505b" opacity="0.75"/>
+
+  <path d="M 49 74 h 30 v -12 h -30 z" fill="url(#courtyardStoneDark)"/>
+  <ellipse cx="64" cy="61" rx="21" ry="7" fill="url(#courtyardStone)"/>
+  <path d="M 46 61 h 36 v 12 c 0 4 -8 6 -18 6 s -18 -2 -18 -6 z" fill="url(#courtyardStone)"/>
+  <ellipse cx="64" cy="72" rx="13" ry="4.2" fill="url(#courtyardWater)"/>
+
+  <path d="M 58 58 h 12 v -18 h -12 z" fill="url(#courtyardStoneDark)"/>
+  <path d="M 52 40 l 12 -10 l 12 10 v 7 h -24 z" fill="#9a7a58"/>
+  <path d="M 55 40 l 9 -8 l 9 8 z" fill="#c59c72" opacity="0.55"/>
+  <rect x="60" y="23" width="8" height="10" fill="url(#courtyardStoneDark)"/>
+  <circle cx="64" cy="21" r="6" fill="url(#courtyardStone)"/>
+
+  <g class="spray" fill="none" stroke-linecap="round">
+    <path d="M 64 23 C 63 17 60 13 56 9 C 53 6 49 4 45 3" stroke="url(#courtyardJet)" stroke-width="4.2" opacity="0.92"/>
+    <path d="M 64 23 C 65 16 68 12 72 8 C 75 5 79 4 83 3" stroke="url(#courtyardJet)" stroke-width="4.2" opacity="0.92"/>
+    <path d="M 64 23 C 64 13 64 9 64 3" stroke="url(#courtyardJet)" stroke-width="5" opacity="0.98"/>
+    <circle cx="45" cy="3" r="1.4" fill="#f6ffff"/>
+    <circle cx="83" cy="3" r="1.4" fill="#f6ffff"/>
+    <circle cx="64" cy="2" r="1.6" fill="#ffffff"/>
+  </g>
+
+  <g class="jets" fill="none" stroke="#9ef4ff" stroke-linecap="round">
+    <path d="M 55 31 c -7 8 -10 14 -11 20" stroke-width="1.9" opacity="0.62"/>
+    <path d="M 73 31 c 7 8 10 14 11 20" stroke-width="1.9" opacity="0.62"/>
+    <path d="M 56 61 c -8 6 -14 10 -18 13" stroke-width="1.6" opacity="0.45"/>
+    <path d="M 72 61 c 8 6 14 10 18 13" stroke-width="1.6" opacity="0.45"/>
+  </g>
+
+  <g class="shimmer" fill="none" stroke="#d8ffff" opacity="0.7">
+    <ellipse cx="64" cy="72" rx="12" ry="3.2" stroke-width="1.2"/>
+    <rect x="44" y="80" width="40" height="8" rx="4" stroke-width="1.1"/>
+  </g>
+
+  <g fill="none" stroke="#9df0ff" stroke-linecap="round" class="fall">
+    <path d="M 46 9 C 40 15 36 23 35 31 C 34 40 36 47 41 54" stroke-width="2.1" opacity="0.72"/>
+    <path d="M 82 9 C 88 15 92 23 93 31 C 94 40 92 47 87 54" stroke-width="2.1" opacity="0.72"/>
+  </g>
+
+  <path d="M 26 66 q 7 -7 12 0 M 95 66 q 7 -7 12 0" fill="none" stroke="#63844d" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="30" cy="64" r="2.2" fill="#7da25b"/>
+  <circle cx="100" cy="63" r="2.2" fill="#7da25b"/>
+</svg>

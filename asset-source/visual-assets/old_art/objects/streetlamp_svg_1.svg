@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="96" viewBox="0 0 64 96">
+  <defs>
+    <radialGradient id="lampGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe8a0" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#ffcc44" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#ffcc44" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bulbGrad" cx="0.5" cy="0.4" r="0.5">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.4" stop-color="#fff4c8"/>
+      <stop offset="1" stop-color="#ffaa22"/>
+    </radialGradient>
+    <linearGradient id="poleGrad" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#2a2a2a"/>
+      <stop offset="0.3" stop-color="#4a4a4a"/>
+      <stop offset="0.6" stop-color="#3a3a3a"/>
+      <stop offset="1" stop-color="#1e1e1e"/>
+    </linearGradient>
+    <linearGradient id="housingGrad" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#3d3d3d"/>
+      <stop offset="1" stop-color="#1a1a1a"/>
+    </linearGradient>
+
+    <style>
+      @keyframes lampPulse {
+        0% { opacity: 0.6; }
+        50% { opacity: 0.85; }
+        100% { opacity: 0.6; }
+      }
+      @keyframes bulbFlicker {
+        0% { opacity: 0.9; }
+        30% { opacity: 1; }
+        60% { opacity: 0.85; }
+        100% { opacity: 0.95; }
+      }
+      .lamp-glow { animation: lampPulse 3s infinite ease-in-out; }
+      .bulb-flicker { animation: bulbFlicker 2s infinite ease-in-out; }
+    </style>
+  </defs>
+
+  <!-- Ground shadow -->
+  <ellipse cx="32" cy="92" rx="14" ry="4" fill="#0a0a0a" opacity="0.5"/>
+
+  <!-- Lamp glow on ground -->
+  <ellipse cx="32" cy="88" rx="22" ry="10" fill="#ffcc44" opacity="0.12" class="lamp-glow"/>
+
+  <!-- === POLE === -->
+  <!-- Base plate -->
+  <rect x="24" y="88" width="16" height="3" rx="1.5" ry="1.5" fill="#2a2a2a"/>
+  <rect x="26" y="86" width="12" height="3" rx="1" ry="1" fill="#333"/>
+
+  <!-- Main pole shaft -->
+  <rect x="30" y="28" width="4" height="60" rx="2" ry="2" fill="url(#poleGrad)"/>
+
+  <!-- Decorative ring near bottom -->
+  <rect x="28.5" y="80" width="7" height="2.5" rx="1.25" ry="1.25" fill="#444"/>
+  <!-- Decorative ring mid -->
+  <rect x="29" y="70" width="6" height="2" rx="1" ry="1" fill="#3a3a3a"/>
+
+  <!-- === LAMP HEAD (curved arm + housing) === -->
+  <!-- Curved arm from pole to lamp -->
+  <path d="M 32 28 C 32 20 32 18 38 14" stroke="#3a3a3a" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- Small scroll curl at the junction -->
+  <circle cx="32" cy="28" r="2" fill="#444"/>
+
+  <!-- Opposite decorative arm (shorter, no lamp) -->
+  <path d="M 32 30 C 32 26 30 24 26 22" stroke="#3a3a3a" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <circle cx="26" cy="22" r="1.5" fill="#444"/>
+
+  <!-- === LANTERN HOUSING === -->
+  <!-- Light glow (behind housing) -->
+  <circle cx="38" cy="18" r="18" fill="url(#lampGlow)" class="lamp-glow"/>
+
+  <!-- Lantern top cap -->
+  <path d="M 35 8 L 38 6 L 41 8 Z" fill="#333"/>
+  <!-- Finial on top -->
+  <circle cx="38" cy="5.5" r="1.2" fill="#444"/>
+
+  <!-- Lantern glass panels (trapezoid housing) -->
+  <path d="M 34 8 L 33 18 L 43 18 L 42 8 Z" fill="#1a1410" opacity="0.5"/>
+
+  <!-- Glass frame left -->
+  <line x1="34" y1="8" x2="33" y2="18" stroke="#3a3a3a" stroke-width="0.8"/>
+  <!-- Glass frame right -->
+  <line x1="42" y1="8" x2="43" y2="18" stroke="#3a3a3a" stroke-width="0.8"/>
+  <!-- Glass frame top -->
+  <line x1="34" y1="8" x2="42" y2="8" stroke="#3a3a3a" stroke-width="0.8"/>
+  <!-- Glass frame bottom -->
+  <line x1="33" y1="18" x2="43" y2="18" stroke="#3a3a3a" stroke-width="0.8"/>
+  <!-- Cross bar -->
+  <line x1="33.5" y1="13" x2="42.5" y2="13" stroke="#3a3a3a" stroke-width="0.6"/>
+
+  <!-- Warm bulb glow inside -->
+  <ellipse cx="38" cy="14" rx="3.5" ry="5" fill="url(#bulbGrad)" class="bulb-flicker"/>
+
+  <!-- Lantern bottom ring -->
+  <rect x="32.5" y="18" width="11" height="1.5" rx="0.75" ry="0.75" fill="#333"/>
+
+</svg>

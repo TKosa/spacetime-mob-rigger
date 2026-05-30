@@ -1,0 +1,93 @@
+World2DRenderer — Experimental Features vs TileMapRenderer2D
+=============================================================
+
+This documents what the World2D renderer branch does differently from
+the standard TileMapRenderer2D, as of the point it was disconnected.
+
+Architecture
+------------
+- Multi-canvas layer stack (terrain, objects, dynamic, fog, ui) each on
+  its own <canvas> element with z-index ordering, vs TileMapRenderer2D
+  which uses 3 canvases (background, lowerOverlay, main) and paints
+  everything in a single renderScene() pass.
+- Dirty-flag system per layer (terrainDirty, objectsDirty, dynamicDirty,
+  fogDirty, uiDirty) with reason tracking — only redraws layers that
+  changed.  TileMapRenderer2D redraws every layer every frame.
+- Adapter pattern: TileMapRendererWorld2D wraps World2DRenderer and
+  translates the shared TileMapRenderer interface into the new
+  data-driven API.
+
+Camera / Zoom
+-------------
+- World2DCamera: its own camera class (camera.ts) with
+  pixels-per-world-unit scaling, zoom factor, min/max zoom bounds, and
+  pan-by-screen-delta.  Supports zoomAboutScreenPoint for scroll-wheel
+  zoom anchored at the cursor.
+- Transient zoom: CSS transform-based instant zoom preview on all layer
+  elements, then deferred re-render at the new zoom level.  Separate
+  timers for scene layers vs terrain layer with priority/full commit
+  phases.
+- TileMapRenderer2D has no zoom support; it renders at a fixed tileSize.
+
+GPU Terrain
+-----------
+- TerrainGpuLayer: uses Three.js WebGLRenderer to composite terrain
+  chunk canvases onto a single WebGL surface.  Supports "full" and
+  "patch" presentation modes.
+- TerrainSurfaceManager: manages chunked terrain rendering with
+  level-of-detail, resident level caching, and async invalidation.
+- Bootstrap polling: on init and map swap, polls terrain 12 times at
+  200ms intervals to ensure textures are loaded.
+- TileMapRenderer2D uses a CPU-only MapLayerRenderer that draws the
+  entire background to an offscreen canvas.
+
+Asset System
+------------
+- WorldAtlasAssetProvider abstraction with prebuilt (manifest.json) and
+  runtime atlas builders.  Terrain and object drawing reference an atlas
+  manifest with named pages.
+- TileMapRenderer2D loads sprites ad-hoc through its MapLayerRenderer
+  and StaticObjectLayerRenderer.
+
+Layer Rendering
+---------------
+- StaticObjectLayer, DynamicEntityLayer, FogLayer, UiLayer — each is a
+  self-contained class that draws to its own canvas context.
+- DynamicEntityLayer does its own hit-testing (hitTestDynamicEntity)
+  directly from the rendered actor bounding boxes.
+- UiLayer handles queue preview, active zones, hover highlight, skill
+  targeting state, placement previews (map object, path tile, biome
+  region).
+- TileMapRenderer2D interleaves all of these in a single drawYSorted()
+  painter's-algorithm pass, plus separate UIRenderer and
+  InteractionManager classes.
+
+Data-Driven Scene
+-----------------
+- World2DRenderer receives pre-built DynamicSceneRenderData (actors +
+  markers) from the adapter, rather than reading GameState directly
+  during render.  This decouples the render loop from game state shape.
+- TileMapRenderer2D reads GameState, EntityManager, and
+  InteractionManager during every frame.
+
+Perf Instrumentation
+--------------------
+- Detailed per-layer timing (setup, terrain, terrain-present, objects,
+  dynamic, fog, ui) logged to window.__tileMapPerfLog when
+  window.__enableTileMapPerf is true and a frame exceeds 8ms.
+- TileMapRenderer2D has no built-in perf logging.
+
+Missing / Stubbed Features (not ported from TileMapRenderer2D)
+--------------------------------------------------------------
+- Visual effects (addEffect is a no-op)
+- Portal transition animation (startPortalTransition just calls the
+  callbacks immediately with no visual)
+- playAnimation is a no-op (no skill_cast_start, summon_meteor, etc.)
+- Active zone rendering (poison fog) is handled in UiLayer but may
+  differ visually
+- Speech bubble integration (TileMapRenderer2D subscribes to
+  speechBubbleUpdates)
+- Y-sorted interleaving of actors and map objects (TileMapRenderer2D's
+  drawYSorted)
+- NPC drawing (drawNpcs)
+- World fog overlay dimming (applyWorldFogOverlay iterating all tiles)

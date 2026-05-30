@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="petal" cx="0.38" cy="0.28" r="0.82">
+      <stop offset="0" stop-color="#fff6be"/>
+      <stop offset="0.55" stop-color="#f3d75d"/>
+      <stop offset="1" stop-color="#d69b22"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#70b656"/>
+      <stop offset="1" stop-color="#356d2b"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="32" cy="55" rx="13" ry="4" fill="#1d2418" opacity="0.18"/>
+  <g stroke="#437f30" stroke-width="1.7" stroke-linecap="round" fill="none">
+    <path d="M23 50c0-4 0-8-1-12"/>
+    <path d="M33 51c0-6 0-12 0-20"/>
+    <path d="M42 50c0-4 0-8-1-12"/>
+  </g>
+  <g fill="url(#leaf)">
+    <ellipse cx="21" cy="46" rx="9" ry="5"/>
+    <ellipse cx="32" cy="48" rx="10" ry="5"/>
+    <ellipse cx="43" cy="46" rx="9" ry="5"/>
+  </g>
+  <g>
+    <g transform="translate(23 34)">
+      <ellipse cx="0" cy="-3.5" rx="2.05" ry="3.95" fill="url(#petal)"/>
+      <ellipse cx="3" cy="-1.1" rx="2.05" ry="3.95" fill="url(#petal)" transform="rotate(72 3 -1.1)"/>
+      <ellipse cx="1.8" cy="2.8" rx="2.05" ry="3.95" fill="url(#petal)" transform="rotate(144 1.8 2.8)"/>
+      <ellipse cx="-1.8" cy="2.8" rx="2.05" ry="3.95" fill="url(#petal)" transform="rotate(216 -1.8 2.8)"/>
+      <ellipse cx="-3" cy="-1.1" rx="2.05" ry="3.95" fill="url(#petal)" transform="rotate(288 -3 -1.1)"/>
+      <circle r="1.45" fill="#e08c1f"/>
+    </g>
+    <g transform="translate(34 30) scale(1.04)">
+      <ellipse cx="0" cy="-3.6" rx="2.1" ry="4.05" fill="url(#petal)"/>
+      <ellipse cx="3" cy="-1.1" rx="2.1" ry="4.05" fill="url(#petal)" transform="rotate(72 3 -1.1)"/>
+      <ellipse cx="1.8" cy="2.8" rx="2.1" ry="4.05" fill="url(#petal)" transform="rotate(144 1.8 2.8)"/>
+      <ellipse cx="-1.8" cy="2.8" rx="2.1" ry="4.05" fill="url(#petal)" transform="rotate(216 -1.8 2.8)"/>
+      <ellipse cx="-3" cy="-1.1" rx="2.1" ry="4.05" fill="url(#petal)" transform="rotate(288 -3 -1.1)"/>
+      <circle r="1.5" fill="#dd891b"/>
+    </g>
+    <g transform="translate(42 36)">
+      <ellipse cx="0" cy="-3.4" rx="2" ry="3.85" fill="url(#petal)"/>
+      <ellipse cx="2.9" cy="-1" rx="2" ry="3.85" fill="url(#petal)" transform="rotate(72 2.9 -1)"/>
+      <ellipse cx="1.8" cy="2.7" rx="2" ry="3.85" fill="url(#petal)" transform="rotate(144 1.8 2.7)"/>
+      <ellipse cx="-1.8" cy="2.7" rx="2" ry="3.85" fill="url(#petal)" transform="rotate(216 -1.8 2.7)"/>
+      <ellipse cx="-2.9" cy="-1" rx="2" ry="3.85" fill="url(#petal)" transform="rotate(288 -2.9 -1)"/>
+      <circle r="1.4" fill="#dd8718"/>
+    </g>
+  </g>
+</svg>

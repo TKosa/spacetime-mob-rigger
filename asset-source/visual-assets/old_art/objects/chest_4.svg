@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="260" viewBox="0 0 200 300">
+  <defs>
+    <linearGradient id="woodLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#78350f" />
+      <stop offset="100%" stop-color="#451a03" />
+    </linearGradient>
+    <linearGradient id="chestGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="30%" stop-color="#eab308" />
+      <stop offset="70%" stop-color="#a16207" />
+      <stop offset="100%" stop-color="#422006" />
+    </linearGradient>
+    <radialGradient id="lootGlow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="1" />
+      <stop offset="50%" stop-color="#eab308" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#eab308" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <!-- Chest Base Back/Inner -->
+  <path d="M 35 150 L 165 150 L 155 240 L 45 240 Z" fill="#260f02" />
+  <!-- Chest Base Front -->
+  <path d="M 30 160 L 170 160 L 160 250 L 40 250 Z" fill="url(#woodLight)" />
+  <!-- Wood Planks Base -->
+  <path d="M 33 180 L 167 180 M 35 200 L 165 200 M 38 220 L 162 220" stroke="#260f02" stroke-width="3" fill="none" transform="matrix(0.978165 0 0 1 1.498205 2.82642)" />
+  <!-- Base Gold Trim -->
+  <path d="M 30 160 L 170 160 L 170 170 L 30 170 Z" fill="url(#chestGold)" />
+  <path d="M 40 240 L 160 240 L 160 250 L 40 250 Z" fill="url(#chestGold)" />
+  <path d="M 30 160 L 45 160 L 55 250 L 40 250 Z" fill="url(#chestGold)" />
+  <path d="M 170 160 L 155 160 L 145 250 L 160 250 Z" fill="url(#chestGold)" />
+  <!-- Center Base Straps -->
+  <path d="M 85 160 L 95 160 L 95 250 L 85 250 Z" fill="url(#chestGold)" />
+  <path d="M 115 160 L 105 160 L 105 250 L 115 250 Z" fill="url(#chestGold)" />
+  <!-- Gold Coins/Glow Spilling Out -->
+  <g fill="#fef08a" transform="matrix(1 0 0 1 -0.126592 19.737993)">
+    <circle cx="100" cy="150" r="7" />
+    <polygon points="90,140 100,120 110,140" fill="#fdf08a" opacity="0.6" filter="url(#glow)" />
+  </g>
+  <!-- Chest Lid (Angled up/open) -->
+  <!-- Lid Base -->
+  <path d="M 35 130 C 35 70, 165 70, 165 130 L 175 140 L 25 140 Z" fill="url(#woodLight)" transform="matrix(0.842239 0 0 0.932486 19.576629 26.895187)" />
+  <!-- Wood Planks Lid -->
+  <path d="M 30 120 L 170 120 M 35 100 L 165 100 M 45 80 L 155 80" stroke="#260f02" stroke-width="3" fill="none" transform="matrix(0.916528 0 0 0.567353 7.802967 77.759178)" />
+  <!-- Lid Gold Trim -->
+  <path d="M 25 130 L 175 130 L 175 140 L 25 140 Z" fill="url(#chestGold)" transform="matrix(1 0 0 1 -1.681871 19.625313)" />
+  <path d="M 35 130 C 35 70, 165 70, 165 130 L 150 130 C 150 85, 50 85, 50 130 Z" fill="url(#chestGold)" transform="matrix(1 0 0 1 -0.126592 19.737993)" />
+  <!-- Center Lid Straps -->
+  <path d="M 85 130 C 85 90, 95 80, 95 80 L 105 80 C 105 80, 115 90, 115 130 Z" fill="url(#chestGold)" transform="matrix(1 0 0 1 -0.126592 19.737993)" />
+  <!-- Lock -->
+  <path d="M 90 135 L 110 135 L 115 170 L 100 185 L 85 170 Z" fill="#94a3b8" />
+  <path d="M 93 138 L 107 138 L 111 168 L 100 180 L 89 168 Z" fill="#334155" />
+  <!-- Keyhole -->
+  <circle cx="100" cy="155" r="4" fill="#0f172a" />
+  <polygon points="98,155 102,155 104,170 96,170" fill="#0f172a" />
+  <!-- Rivets -->
+  <g fill="#422006" transform="translate(-0.7776394484949094 12.113230313043417)">
+    <circle cx="39.16770413628815" cy="154.50186706202902" r="2" />
+    <circle cx="162.77639448494912" cy="153.2905440307247" r="2" />
+    <circle cx="47.33291834548474" cy="232.07922099942036" r="2" />
+    <circle cx="155" cy="232.48299534318846" r="2" />
+    <circle cx="41.609935312206765" cy="134.19245131246376" r="2" />
+    <circle cx="158.39006468779323" cy="133.78867696869565" r="2" />
+    <circle cx="90.2133887921913" cy="232.58679765023064" r="2" />
+    <circle cx="111.06694396095651" cy="232.36520159236096" r="2" />
+  </g>
+</svg>

@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <!-- International Orange Gradients (The iconic Golden Gate color) -->
+    <linearGradient id="gg-orange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2532c"/>
+      <stop offset="0.5" stop-color="#c0362c"/>
+      <stop offset="1" stop-color="#8a1c14"/>
+    </linearGradient>
+
+    <linearGradient id="gg-orange-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c0362c"/>
+      <stop offset="0.5" stop-color="#e34835"/>
+      <stop offset="1" stop-color="#8a1c14"/>
+    </linearGradient>
+
+    <linearGradient id="gg-cable" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e34835"/>
+      <stop offset="1" stop-color="#7a120b"/>
+    </linearGradient>
+
+    <!-- Asphalt Deck Gradient -->
+    <linearGradient id="asphalt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a4f54"/>
+      <stop offset="0.5" stop-color="#383d42"/>
+      <stop offset="1" stop-color="#2a2e33"/>
+    </linearGradient>
+
+    <linearGradient id="abyss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.1"/>
+      <stop offset="0.5" stop-color="#000000" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.1"/>
+    </linearGradient>
+    
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Shadow beneath bridge -->
+  <rect x="0" y="10" width="48" height="28" fill="url(#abyss)"/>
+
+  <!-- Thick Underneath Deck Support -->
+  <path d="M 0 34 h 48 v 4 h -48 z" fill="#8a1c14"/>
+  <path d="M 0 10 h 48 v 3 h -48 z" fill="#8a1c14" opacity="0.6"/>
+
+  <!-- Main Bridge Asphalt Deck -->
+  <rect x="0" y="12" width="48" height="24" fill="url(#asphalt)"/>
+
+  <!-- Highway Yellow Divider Lines -->
+  <g stroke="#ffcc00" stroke-width="0.8" stroke-dasharray="3 3" opacity="0.8">
+    <line x1="0" y1="23.5" x2="48" y2="23.5"/>
+    <line x1="0" y1="24.5" x2="48" y2="24.5"/>
+  </g>
+  
+  <!-- Highway White Edge Lines -->
+  <g stroke="#ffffff" stroke-width="0.6" opacity="0.6">
+    <line x1="0" y1="13.5" x2="48" y2="13.5"/>
+    <line x1="0" y1="34.5" x2="48" y2="34.5"/>
+  </g>
+
+  <!-- International Orange Guard Rails -->
+  <rect x="0" y="10" width="48" height="2" fill="url(#gg-orange)"/>
+  <rect x="0" y="36" width="48" height="2" fill="url(#gg-orange)"/>
+  <rect x="0" y="36" width="48" height="0.5" fill="#ff755e" opacity="0.8"/> <!-- Bevel -->
+
+  <!-- Suspension Cable Systems -->
+  
+  <!-- Vertical Suspender Cables (Top) -->
+  <g stroke="url(#gg-cable)" stroke-width="0.6" opacity="0.8">
+    <line x1="4" y1="6.9" x2="4" y2="10"/>
+    <line x1="8" y1="3.8" x2="8" y2="10"/>
+    <line x1="18" y1="4.5" x2="18" y2="10"/>
+    <line x1="22" y1="8.2" x2="22" y2="10"/>
+    <line x1="26" y1="8.2" x2="26" y2="10"/>
+    <line x1="30" y1="4.5" x2="30" y2="10"/>
+    <line x1="40" y1="3.8" x2="40" y2="10"/>
+    <line x1="44" y1="6.9" x2="44" y2="10"/>
+  </g>
+
+  <!-- Vertical Suspender Cables (Bottom) -->
+  <g stroke="url(#gg-cable)" stroke-width="0.6" opacity="0.8">
+    <line x1="4" y1="36.1" x2="4" y2="38"/>
+    <line x1="8" y1="34.3" x2="8" y2="38"/>
+    <line x1="18" y1="34.7" x2="18" y2="38"/>
+    <line x1="22" y1="36.9" x2="22" y2="38"/>
+    <line x1="26" y1="36.9" x2="26" y2="38"/>
+    <line x1="30" y1="34.7" x2="30" y2="38"/>
+    <line x1="40" y1="34.3" x2="40" y2="38"/>
+    <line x1="44" y1="36.1" x2="44" y2="38"/>
+  </g>
+
+  <!-- Main Straight-Line Suspension Cables -->
+  <!-- Top Cable -->
+  <path d="M 0 10 L 13 0 L 24 10 L 35 0 L 48 10" fill="none" stroke="url(#gg-cable)" stroke-width="1.5" filter="url(#shadow)"/>
+  <path d="M 0 10 L 13 0 L 24 10 L 35 0 L 48 10" fill="none" stroke="#ff8470" stroke-width="0.4" opacity="0.7"/> <!-- Specular -->
+
+  <!-- Bottom Cable -->
+  <path d="M 0 38 L 13 32 L 24 38 L 35 32 L 48 38" fill="none" stroke="url(#gg-cable)" stroke-width="1.5" filter="url(#shadow)"/>
+  <path d="M 0 38 L 13 32 L 24 38 L 35 32 L 48 38" fill="none" stroke="#ff8470" stroke-width="0.4" opacity="0.7"/> <!-- Specular -->
+
+  <!-- Iconic Art-Deco Suspension Towers (2.5D Isometric popping up) -->
+  <g filter="url(#shadow)">
+    <!-- Left Tower (Top and Bottom connecting over the bridge) -->
+    <!-- Behind the deck -->
+    <rect x="11" y="0" width="4" height="12" fill="url(#gg-orange-dark)"/>
+    <!-- In front of deck -->
+    <rect x="11" y="32" width="4" height="16" fill="url(#gg-orange-dark)"/>
+    <!-- Towers Highlights -->
+    <rect x="11" y="32" width="1" height="16" fill="#ff755e" opacity="0.8"/>
+    <rect x="11" y="0" width="1" height="12" fill="#ff755e" opacity="0.8"/>
+    <!-- Cross braces -->
+    <rect x="11" y="2" width="4" height="1.5" fill="#8a1c14"/>
+    <rect x="11" y="6" width="4" height="1.5" fill="#8a1c14"/>
+    <rect x="11" y="40" width="4" height="1.5" fill="#8a1c14"/>
+    <rect x="11" y="44" width="4" height="1.5" fill="#8a1c14"/>
+    
+    <!-- Right Tower -->
+    <!-- Behind the deck -->
+    <rect x="33" y="0" width="4" height="12" fill="url(#gg-orange-dark)"/>
+    <!-- In front of deck -->
+    <rect x="33" y="32" width="4" height="16" fill="url(#gg-orange-dark)"/>
+    <!-- Towers Highlights -->
+    <rect x="33" y="32" width="1" height="16" fill="#ff755e" opacity="0.8"/>
+    <rect x="33" y="0" width="1" height="12" fill="#ff755e" opacity="0.8"/>
+    <!-- Cross braces -->
+    <rect x="33" y="2" width="4" height="1.5" fill="#8a1c14"/>
+    <rect x="33" y="6" width="4" height="1.5" fill="#8a1c14"/>
+    <rect x="33" y="40" width="4" height="1.5" fill="#8a1c14"/>
+    <rect x="33" y="44" width="4" height="1.5" fill="#8a1c14"/>
+  </g>
+
+</svg>

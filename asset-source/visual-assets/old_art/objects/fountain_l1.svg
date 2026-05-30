@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="l1Stone" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#b8c8d8"/>
+      <stop offset="0.55" stop-color="#879aac"/>
+      <stop offset="1" stop-color="#5c6f81"/>
+    </linearGradient>
+    <linearGradient id="l1StoneDark" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#71859a"/>
+      <stop offset="1" stop-color="#435363"/>
+    </linearGradient>
+    <linearGradient id="l1Water" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#9befff"/>
+      <stop offset="0.55" stop-color="#45b7e6"/>
+      <stop offset="1" stop-color="#0f5d91"/>
+    </linearGradient>
+    <radialGradient id="l1PoolGlow" cx="0.5" cy="0.4" r="0.7">
+      <stop offset="0" stop-color="#ddfbff" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#89dbff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#1673b4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="l1JetWater" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.4" stop-color="#9ef4ff"/>
+      <stop offset="1" stop-color="#1c8ed0"/>
+    </linearGradient>
+    <filter id="l1Blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.3"/>
+    </filter>
+    <style>
+      @keyframes l1Jet {
+        0% { transform: scaleY(0.92); opacity: 0.82; }
+        50% { transform: scaleY(1.08); opacity: 1; }
+        100% { transform: scaleY(0.9); opacity: 0.8; }
+      }
+      @keyframes l1Splash {
+        0% { transform: translateY(1px) scale(0.86); opacity: 0.2; }
+        50% { transform: translateY(-2px) scale(1.04); opacity: 0.9; }
+        100% { transform: translateY(0px) scale(0.9); opacity: 0.35; }
+      }
+      @keyframes l1Ripple {
+        0% { transform: scaleX(0.96); opacity: 0.45; }
+        50% { transform: scaleX(1.04); opacity: 0.72; }
+        100% { transform: scaleX(0.95); opacity: 0.42; }
+      }
+      @keyframes l1Sparkle {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.9; }
+      }
+      .l1-jet {
+        transform-origin: 64px 46px;
+        animation: l1Jet 1.5s ease-in-out infinite;
+      }
+      .l1-jet2 {
+        transform-origin: 64px 26px;
+        animation: l1Jet 1.1s ease-in-out infinite 0.15s;
+      }
+      .l1-splash {
+        transform-origin: 64px 25px;
+        animation: l1Splash 1.1s ease-in-out infinite;
+      }
+      .l1-ripple {
+        transform-origin: 64px 78px;
+        animation: l1Ripple 1.8s ease-in-out infinite;
+      }
+      .l1-sparkle-a { animation: l1Sparkle 1.2s ease-in-out infinite; }
+      .l1-sparkle-b { animation: l1Sparkle 1.7s ease-in-out infinite 0.45s; }
+    </style>
+  </defs>
+  <ellipse cx="64" cy="116" rx="42" ry="9" fill="#0b1220" opacity="0.28"/>
+  <ellipse cx="64" cy="82" rx="34" ry="16" fill="#314150" opacity="0.45"/>
+  <ellipse cx="64" cy="84" rx="31" ry="13" fill="url(#l1PoolGlow)" opacity="0.7" filter="url(#l1Blur)"/>
+  <path d="M 28 73 q 36 -18 72 0 v 18 q 0 11 -36 11 q -36 0 -36 -11 z" fill="url(#l1Stone)"/>
+  <ellipse cx="64" cy="73" rx="36" ry="14" fill="url(#l1StoneDark)"/>
+  <ellipse cx="64" cy="75" rx="30" ry="10" fill="url(#l1Water)"/>
+  <ellipse cx="64" cy="76" rx="24" ry="7" fill="#d6fbff" opacity="0.2"/>
+  <path d="M 43 80 h 10 v 7 h -10 z M 56 84 h 13 v 8 h -13 z M 73 82 h 14 v 7 h -14 z" fill="#516373" opacity="0.55"/>
+  <path d="M 35 71 h 8 v 4 h -8 z M 88 72 h 9 v 4 h -9 z" fill="#d4e1ec" opacity="0.45"/>
+  <path d="M 54 58 h 20 v 18 q 0 4 -10 4 q -10 0 -10 -4 z" fill="url(#l1Stone)"/>
+  <ellipse cx="64" cy="58" rx="10" ry="4" fill="#a8b9c8"/>
+  <path d="M 50 49 h 28 v 9 q 0 4 -14 4 q -14 0 -14 -4 z" fill="url(#l1StoneDark)"/>
+  <ellipse cx="64" cy="49" rx="14" ry="5" fill="#c7d4df"/>
+  <g class="l1-jet">
+    <path d="M 64 26 C 63 19 61 15 57 11 C 54 8 50 6 46 5" fill="none" stroke="url(#l1JetWater)" stroke-width="4.4" stroke-linecap="round" opacity="0.92"/>
+    <path d="M 64 26 C 65 18 67 14 71 10 C 74 7 78 6 82 5" fill="none" stroke="url(#l1JetWater)" stroke-width="4.4" stroke-linecap="round" opacity="0.92"/>
+    <path d="M 64 26 C 64 15 64 10 64 4" fill="none" stroke="url(#l1JetWater)" stroke-width="5.2" stroke-linecap="round" opacity="0.98"/>
+  </g>
+  <g class="l1-jet2">
+    <path d="M 48 24 C 42 31 39 38 40 46 C 41 52 45 57 50 61" fill="none" stroke="url(#l1JetWater)" stroke-width="2.2" stroke-linecap="round" opacity="0.65"/>
+    <path d="M 80 24 C 86 31 89 38 88 46 C 87 52 83 57 78 61" fill="none" stroke="url(#l1JetWater)" stroke-width="2.2" stroke-linecap="round" opacity="0.65"/>
+  </g>
+  <g class="l1-splash">
+    <ellipse cx="64" cy="23" rx="10" ry="3.2" fill="#dffcff" opacity="0.55"/>
+    <path d="M 54 23 q 4 -10 8 0 M 64 22 q 1 -10 5 0 M 69 23 q 4 -8 7 0" fill="none" stroke="#dffcff" stroke-width="2.1" stroke-linecap="round" opacity="0.78"/>
+  </g>
+  <g class="l1-ripple">
+    <ellipse cx="64" cy="75" rx="15" ry="4" fill="none" stroke="#dbfbff" stroke-width="1.5" opacity="0.6"/>
+    <ellipse cx="64" cy="75" rx="24" ry="6" fill="none" stroke="#b6efff" stroke-width="1.3" opacity="0.35"/>
+  </g>
+  <g fill="none" stroke="#9fefff" stroke-linecap="round" stroke-dasharray="4 8" class="l1-fall">
+    <path d="M 46 8 C 41 15 38 22 38 30 C 38 39 40 46 45 53" stroke-width="2.1" opacity="0.72"/>
+    <path d="M 82 8 C 87 15 90 22 90 30 C 90 39 88 46 83 53" stroke-width="2.1" opacity="0.72"/>
+    <path d="M 64 8 C 64 14 64 20 64 27" stroke-width="1.8" opacity="0.85"/>
+  </g>
+  <path d="M 39 87 q 8 4 16 0 M 73 87 q 8 4 16 0" fill="none" stroke="#dcfaff" stroke-width="1.5" opacity="0.35" stroke-linecap="round"/>
+  <circle cx="48" cy="23" r="1.6" fill="#f8ffff" class="l1-sparkle-a"/>
+  <circle cx="77" cy="22" r="1.8" fill="#f8ffff" class="l1-sparkle-b"/>
+  <circle cx="66" cy="20" r="1.2" fill="#f8ffff" class="l1-sparkle-a"/>
+  <path d="M 34 101 q 4 -6 8 0 M 45 103 q 3 -5 6 0 M 82 103 q 4 -6 8 0 M 93 101 q 3 -5 6 0" fill="none" stroke="#6c9154" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist-sim",
+    "noEmit": false,
+    "types": ["vite/client", "node"],
+    "module": "ESNext",
+    "target": "ES2020"
+  },
+  "include": ["src/simulation/**/*.ts", "src/model/**/*.ts"],
+  "exclude": ["tests", "dist", "dist-sim", "node_modules"]
+}

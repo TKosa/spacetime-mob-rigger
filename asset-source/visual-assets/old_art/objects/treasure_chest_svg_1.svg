@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="treasureChestSvg1Wood" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#cf8a43"/>
+      <stop offset="1" stop-color="#8b4f27"/>
+    </linearGradient>
+    <linearGradient id="treasureChestSvg1Band" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#f3d46c"/>
+      <stop offset="1" stop-color="#b98422"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="32" cy="49" rx="14" ry="4" fill="#23160f" opacity="0.15"/>
+  <path fill="url(#treasureChestSvg1Wood)" d="M18 28h28v18H18z"/>
+  <path fill="url(#treasureChestSvg1Wood)" d="M20 21c3-5 7-8 12-8s9 3 12 8v9H20z"/>
+  <path fill="url(#treasureChestSvg1Band)" d="M18 31h28v4H18zm12-18h4v33h-4z"/>
+  <path fill="url(#treasureChestSvg1Band)" d="M20 23h24v3H20zM18 43h28v3H18z"/>
+  <rect x="28" y="31" width="8" height="8" rx="1.5" fill="#6a3919"/>
+  <rect x="29.3" y="32.3" width="5.4" height="5.4" rx="1" fill="#e7c152"/>
+  <circle cx="32" cy="35" r="1.2" fill="#7d4a1f"/>
+</svg>

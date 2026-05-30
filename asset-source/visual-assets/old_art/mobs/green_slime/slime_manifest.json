@@ -1,0 +1,61 @@
+{
+  "source": "runtime-mob-bake",
+  "entityType": "slime",
+  "color": "#7ccf63",
+  "builtAtMs": 1776105022161,
+  "poses": [
+    "jumping"
+  ],
+  "angles": [
+    0,
+    60,
+    90,
+    120,
+    180,
+    240,
+    270,
+    300
+  ],
+  "files": [
+    {
+      "pose": "jumping",
+      "angle": 0,
+      "fileName": "slime_jumping_0.png"
+    },
+    {
+      "pose": "jumping",
+      "angle": 60,
+      "fileName": "slime_jumping_60.png"
+    },
+    {
+      "pose": "jumping",
+      "angle": 90,
+      "fileName": "slime_jumping_90.png"
+    },
+    {
+      "pose": "jumping",
+      "angle": 120,
+      "fileName": "slime_jumping_120.png"
+    },
+    {
+      "pose": "jumping",
+      "angle": 180,
+      "fileName": "slime_jumping_180.png"
+    },
+    {
+      "pose": "jumping",
+      "angle": 240,
+      "fileName": "slime_jumping_240.png"
+    },
+    {
+      "pose": "jumping",
+      "angle": 270,
+      "fileName": "slime_jumping_270.png"
+    },
+    {
+      "pose": "jumping",
+      "angle": 300,
+      "fileName": "slime_jumping_300.png"
+    }
+  ]
+}

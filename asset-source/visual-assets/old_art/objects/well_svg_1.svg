@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#2c3540" />
+      <stop offset="100%" stop-color="#181c22" />
+    </radialGradient>
+    <!-- Cedar Shake Roof Pattern -->
+    <pattern id="shakePattern" width="24" height="16" patternUnits="userSpaceOnUse">
+      <rect width="24" height="16" fill="#362217" />
+      <rect x="0" y="0" width="10" height="8" fill="#523624" stroke="#26160D" stroke-width="1.5" rx="1" />
+      <rect x="10" y="0" width="14" height="8" fill="#63432E" stroke="#26160D" stroke-width="1.5" rx="1" />
+      <rect x="-6" y="8" width="14" height="8" fill="#452B1B" stroke="#26160D" stroke-width="1.5" rx="1" />
+      <rect x="8" y="8" width="10" height="8" fill="#523624" stroke="#26160D" stroke-width="1.5" rx="1" />
+      <rect x="18" y="8" width="14" height="8" fill="#63432E" stroke="#26160D" stroke-width="1.5" rx="1" />
+      <line x1="3" y1="1" x2="3" y2="7" stroke="#362217" stroke-width="1" opacity="0.6" />
+      <line x1="14" y1="1" x2="14" y2="7" stroke="#362217" stroke-width="1" opacity="0.6" />
+    </pattern>
+    <!-- Limestone Gradients for the Well Base -->
+    <linearGradient id="stone1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D9D4C7" />
+      <stop offset="100%" stop-color="#C2BCAD" />
+    </linearGradient>
+    <linearGradient id="stone2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CFCAC0" />
+      <stop offset="100%" stop-color="#B5AFA0" />
+    </linearGradient>
+    <linearGradient id="stone3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C4BFB5" />
+      <stop offset="100%" stop-color="#A8A394" />
+    </linearGradient>
+    <linearGradient id="stoneWarm" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DFD8C4" />
+      <stop offset="100%" stop-color="#C7BFA6" />
+    </linearGradient>
+    <!-- Wood Gradients -->
+    <linearGradient id="woodDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2D1B10" />
+      <stop offset="50%" stop-color="#3D2516" />
+      <stop offset="100%" stop-color="#1A0F08" />
+    </linearGradient>
+    <linearGradient id="woodVertical" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3A2314" />
+      <stop offset="40%" stop-color="#4F311C" />
+      <stop offset="100%" stop-color="#21130A" />
+    </linearGradient>
+    <linearGradient id="woodLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5C3A21" />
+      <stop offset="100%" stop-color="#382110" />
+    </linearGradient>
+    <!-- Water / Depths Gradient -->
+    <radialGradient id="waterGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#173B45" />
+      <stop offset="60%" stop-color="#0C1B21" />
+      <stop offset="100%" stop-color="#05080A" />
+    </radialGradient>
+    <!-- Filters -->
+    <filter id="dropShadow" x="-80" y="-80" width="560" height="560" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000" flood-opacity="0.4" />
+    </filter>
+    <filter id="heavyShadow" x="-80" y="-80" width="560" height="560" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+  <!-- Background Canvas -->
+  <!-- Global Ground Shadow -->
+  <ellipse cx="200" cy="345" rx="110" ry="16" fill="#000" opacity="0.4" filter="url(#dropShadow)" />
+  <!-- ================= WELL BASE (STONE WALL) ================= -->
+  <g id="well-base">
+    <!-- Inner Darkness & Water -->
+    <ellipse cx="200" cy="280" rx="60" ry="18" fill="url(#waterGrad)" />
+    <!-- Water Specular Gleam -->
+    <ellipse cx="205" cy="282" rx="30" ry="4" fill="#FFFFFF" opacity="0.1" />
+    <ellipse cx="190" cy="278" rx="10" ry="2" fill="#4BC5DE" opacity="0.2" />
+    <!-- Solid backing for the 3D cylinder so stones don't have white gaps -->
+    <path d="M 120 280 A 80 25 0 0 0 280 280 L 280 340 A 80 25 0 0 1 120 340 Z" fill="#1A1D21" />
+    <!-- 3D Mapped Stone Blocks -->
+    <g stroke="#1A1D21" stroke-width="1.5" stroke-linejoin="round">
+      <!-- ROW 3 (Bottom) -->
+      <path d="M 120 320 A 80 25 0 0 0 170 339 L 170 359 A 80 25 0 0 1 120 340 Z" fill="url(#stoneWarm)" />
+      <path d="M 170 339 A 80 25 0 0 0 230 338 L 230 358 A 80 25 0 0 1 170 359 Z" fill="url(#stone2)" />
+      <path d="M 230 338 A 80 25 0 0 0 280 320 L 280 340 A 80 25 0 0 1 230 358 Z" fill="url(#stone1)" />
+      <!-- ROW 2 (Middle) -->
+      <path d="M 120 300 A 80 25 0 0 0 145 311 L 145 331 A 80 25 0 0 1 120 320 Z" fill="url(#stone3)" />
+      <path d="M 145 311 A 80 25 0 0 0 190 323 L 190 343 A 80 25 0 0 1 145 331 Z" fill="url(#stone1)" />
+      <path d="M 190 323 A 80 25 0 0 0 245 318 L 245 338 A 80 25 0 0 1 190 343 Z" fill="url(#stoneWarm)" transform="translate(-1.03478076937472 0.09407097903402928)" />
+      <path d="M 245 318 A 80 25 0 0 0 280 300 L 280 320 A 80 25 0 0 1 245 338 Z" fill="url(#stone3)" />
+      <!-- ROW 1 (Top) -->
+      <path d="M 120 280 A 80 25 0 0 0 160 296 L 160 316 A 80 25 0 0 1 120 300 Z" fill="url(#stone1)" />
+      <path d="M 160 296 A 80 25 0 0 0 220 304 L 220 324 A 80 25 0 0 1 160 316 Z" fill="url(#stone2)" />
+      <path d="M 220 304 A 80 25 0 0 0 260 296 L 260 316 A 80 25 0 0 1 220 324 Z" fill="url(#stone1)" />
+      <path d="M 260 296 A 80 25 0 0 0 280 280 L 280 300 A 80 25 0 0 1 260 316 Z" fill="url(#stoneWarm)" />
+    </g>
+    <!-- Top Rim (Donut shape) -->
+    <path d="M 120 280 A 80 25 0 1 0 280 280 A 80 25 0 1 0 120 280 M 140 280 A 60 18 0 1 1 260 280 A 60 18 0 1 1 140 280" fill="url(#stone2)" fill-rule="evenodd" stroke="#1A1D21" stroke-width="2" filter="url(#dropShadow)" />
+    <!-- Highlight on the top rim for 3D bevel -->
+    <path d="M 124 280 A 76 21 0 0 0 276 280" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.2" />
+  </g>
+  <!-- ================= WOODEN SUPPORTS & WINCH ================= -->
+  <g id="supports">
+    <!-- Left Post -->
+    <rect x="127" y="110" width="14" height="170" fill="url(#woodVertical)" stroke="#1A0F08" stroke-width="1.5" />
+    <line x1="130" y1="110" x2="130" y2="280" stroke="#4F311C" stroke-width="1" opacity="0.6" />
+    <!-- Right Post -->
+    <rect x="259" y="110" width="14" height="170" fill="url(#woodVertical)" stroke="#1A0F08" stroke-width="1.5" />
+    <line x1="262" y1="110" x2="262" y2="280" stroke="#4F311C" stroke-width="1" opacity="0.6" />
+    <!-- Post Cast Shadows onto the well base -->
+    <!-- Spindle Log (Horizontal) -->
+    <rect x="120" y="170" width="160" height="12" rx="3" fill="url(#woodDark)" stroke="#1A0F08" stroke-width="1.5" filter="url(#dropShadow)" />
+    <rect x="120" y="171" width="160" height="2" fill="#4F311C" opacity="0.6" />
+    <!-- Spindle Metal Brackets -->
+    <rect x="138" y="169" width="4" height="14" fill="#2A2F33" stroke="#1A1D21" stroke-width="1" />
+    <rect x="258" y="169" width="4" height="14" fill="#2A2F33" stroke="#1A1D21" stroke-width="1" />
+    <!-- Crank Handle (Right side) -->
+    <path d="M 280 176 L 295 176 L 295 150 L 305 150" fill="none" stroke="#2A2F33" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 280 176 L 295 176 L 295 150 L 305 150" fill="none" stroke="#1A1D21" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" z-index="-1" opacity="0.8" />
+    <!-- Crank Grip -->
+    <rect x="299" y="146" width="12" height="8" rx="2" fill="url(#woodLight)" stroke="#1A0F08" stroke-width="1.5" />
+  </g>
+  <!-- ================= ROPE & BUCKET ================= -->
+  <g id="bucket-system">
+    <!-- Rope Wrapped around Spindle -->
+    <g fill="#D1BA9A" stroke="#4A3B28" stroke-width="1">
+      <rect x="192" y="168" width="4" height="16" rx="1" />
+      <rect x="196" y="168" width="4" height="16" rx="1" />
+      <rect x="200" y="168" width="4" height="16" rx="1" />
+      <rect x="204" y="168" width="4" height="16" rx="1" />
+    </g>
+    <!-- Hanging Rope -->
+    <line x1="202" y1="184" x2="202" y2="235" stroke="#D1BA9A" stroke-width="3" />
+    <line x1="202" y1="184" x2="202" y2="235" stroke="#4A3B28" stroke-width="1" stroke-dasharray="2,2" />
+    <!-- Bucket Handle -->
+    <path d="M 190 240 C 190 225, 214 225, 214 240" fill="none" stroke="#2A2F33" stroke-width="2" />
+    <!-- The Wooden Bucket -->
+    <g filter="url(#heavyShadow)">
+      <!-- Bucket Base -->
+      <path d="M 188 240 L 216 240 L 212 265 L 192 265 Z" fill="url(#woodVertical)" stroke="#1A0F08" stroke-width="1.5" stroke-linejoin="round" />
+      <!-- Planks -->
+      <line x1="196" y1="240" x2="198" y2="265" stroke="#1A0F08" stroke-width="1" opacity="0.8" />
+      <line x1="204" y1="240" x2="204" y2="265" stroke="#1A0F08" stroke-width="1" opacity="1" />
+      <line x1="210" y1="240" x2="208" y2="265" stroke="#1A0F08" stroke-width="1" opacity="0.8" />
+      <!-- Metal Bands -->
+      <path d="M 189 245 Q 202 248 215 245" fill="none" stroke="#2A2F33" stroke-width="2" />
+      <path d="M 191 258 Q 202 261 213 258" fill="none" stroke="#2A2F33" stroke-width="2" />
+      <!-- Bucket Inner Top -->
+      <ellipse cx="202" cy="240" rx="14" ry="4" fill="#0C1014" stroke="#1A0F08" stroke-width="1.5" />
+      <!-- Water in bucket -->
+      <ellipse cx="202" cy="241" rx="10" ry="2" fill="#4BC5DE" opacity="0.6" />
+    </g>
+  </g>
+  <!-- ================= ROOF (HEXAGONAL HIPPED) ================= -->
+  <!-- A beautiful 3D conical/hexagonal roof using isometric projection planes -->
+  <g id="roof" filter="url(#dropShadow)">
+    <!-- BACK FACES (Visible underneath) -->
+    <!-- Inside ceiling shadow -->
+    <polygon points="200,80 130,120 270,120" fill="#0D0805" />
+    <!-- FRONT FACES -->
+    <!-- Left Hex Face -->
+    <polygon points="200,40 100,120 200,150" fill="url(#shakePattern)" stroke="#1A0F08" stroke-width="1.5" stroke-linejoin="round" />
+    <!-- Light Overlay for Left Face -->
+    <polygon points="200,40 100,120 200,150" fill="#FFFFFF" opacity="0.1" />
+    <!-- Right Hex Face -->
+    <polygon points="200,40 200,150 300,120" fill="url(#shakePattern)" stroke="#1A0F08" stroke-width="1.5" stroke-linejoin="round" />
+    <!-- Dark Overlay for Right Face -->
+    <polygon points="200,40 200,150 300,120" fill="#000000" opacity="0.4" />
+    <!-- Side Left Face -->
+    <polygon points="200,40 100,120 130,90" fill="url(#shakePattern)" stroke="#1A0F08" stroke-width="1.5" stroke-linejoin="round" />
+    <polygon points="200,40 100,120 130,90" fill="#000000" opacity="0.2" />
+    <!-- Side Right Face -->
+    <polygon points="200,40 300,120 270,90" fill="url(#shakePattern)" stroke="#1A0F08" stroke-width="1.5" stroke-linejoin="round" />
+    <polygon points="200,40 300,120 270,90" fill="#000000" opacity="0.6" />
+    <!-- Wooden Fascia (Trim around the bottom edges) -->
+    <!-- Front Left Trim -->
+    <line x1="98" y1="120" x2="200" y2="152" stroke="url(#woodDark)" stroke-width="4" stroke-linecap="round" />
+    <line x1="98" y1="120" x2="200" y2="152" stroke="#1A0F08" stroke-width="6" stroke-linecap="round" z-index="-1" opacity="0.8" />
+    <line x1="100" y1="120" x2="200" y2="150" stroke="#4F311C" stroke-width="1" opacity="0.8" />
+    <!-- Front Right Trim -->
+    <line x1="200" y1="152" x2="302" y2="120" stroke="url(#woodDark)" stroke-width="4" stroke-linecap="round" />
+    <line x1="200" y1="152" x2="302" y2="120" stroke="#1A0F08" stroke-width="6" stroke-linecap="round" z-index="-1" opacity="0.8" />
+    <!-- Wooden Hip Ridges (Spines) -->
+    <line x1="200" y1="40" x2="100" y2="120" stroke="url(#woodDark)" stroke-width="5" stroke-linecap="round" />
+    <line x1="200" y1="40" x2="100" y2="120" stroke="#1A0F08" stroke-width="7" stroke-linecap="round" z-index="-1" opacity="0.8" />
+    <line x1="200" y1="40" x2="300" y2="120" stroke="url(#woodDark)" stroke-width="5" stroke-linecap="round" />
+    <line x1="200" y1="40" x2="300" y2="120" stroke="#1A0F08" stroke-width="7" stroke-linecap="round" z-index="-1" opacity="0.8" />
+    <line x1="200" y1="38" x2="200" y2="152" stroke="url(#woodDark)" stroke-width="6" stroke-linecap="round" />
+    <line x1="200" y1="38" x2="200" y2="152" stroke="#1A0F08" stroke-width="8" stroke-linecap="round" z-index="-1" opacity="0.8" />
+    <line x1="199" y1="40" x2="199" y2="150" stroke="#4F311C" stroke-width="1.5" opacity="0.6" />
+    <!-- Roof Finial (Peak decoration) -->
+    <polygon points="196,25 204,25 202,45 198,45" fill="url(#woodDark)" stroke="#1A0F08" stroke-width="1.5" />
+    <circle cx="200" cy="22" r="5" fill="url(#woodVertical)" stroke="#1A0F08" stroke-width="1.5" />
+    <circle cx="199" cy="21" r="2" fill="#FFFFFF" opacity="0.3" />
+  </g>
+  <!-- ================= SCENERY (MOSS & VINES) ================= -->
+  <!-- Base Grass Tufts -->
+  <g fill="#4A5E3F" opacity="0.85">
+  </g>
+  <!-- Climbing Ivy on the Left Post -->
+  <g fill="#5C7A4D" stroke="#1A2414" stroke-width="1">
+    <!-- Vine stem -->
+    <path d="M 128 280 Q 120 250 135 220 Q 145 190 128 160" fill="none" stroke="#3A4D2F" stroke-width="2" />
+    <!-- Leaves -->
+    <path d="M 128 270 Q 120 265 125 260 Q 130 265 128 270 Z" />
+    <path d="M 130 255 Q 138 250 135 245 Q 128 250 130 255 Z" />
+    <path d="M 135 235 Q 145 230 142 225 Q 132 230 135 235 Z" />
+    <path d="M 132 210 Q 122 205 125 200 Q 135 205 132 210 Z" />
+    <path d="M 138 185 Q 148 180 145 175 Q 135 180 138 185 Z" />
+    <path d="M 130 165 Q 120 160 122 155 Q 132 160 130 165 Z" />
+  </g>
+</svg>

@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="128" viewBox="0 0 96 128">
+  <defs>
+    <!-- Stone gradients -->
+    <linearGradient id="gs-stone-face" x1="0.2" x2="0.8" y1="0" y2="1">
+      <stop offset="0" stop-color="#6e6458"/>
+      <stop offset="0.4" stop-color="#58504a"/>
+      <stop offset="1" stop-color="#3a332e"/>
+    </linearGradient>
+    <linearGradient id="gs-stone-side" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#3a332e"/>
+      <stop offset="1" stop-color="#28231e"/>
+    </linearGradient>
+    <linearGradient id="gs-base-stone" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#5a524a"/>
+      <stop offset="1" stop-color="#38322c"/>
+    </linearGradient>
+    <!-- Moss gradients -->
+    <linearGradient id="gs-moss-top" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#7bbd4a"/>
+      <stop offset="0.5" stop-color="#4e8a26"/>
+      <stop offset="1" stop-color="#2e5c10"/>
+    </linearGradient>
+    <radialGradient id="gs-moss-patch" cx="0.4" cy="0.3" r="0.65">
+      <stop offset="0" stop-color="#88c855"/>
+      <stop offset="0.6" stop-color="#4e8a26"/>
+      <stop offset="1" stop-color="#2e5c10"/>
+    </radialGradient>
+    <!-- Ground / soil -->
+    <linearGradient id="gs-ground" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#4e3c22"/>
+      <stop offset="1" stop-color="#2e2010"/>
+    </linearGradient>
+    <!-- Leaf colors -->
+    <linearGradient id="gs-leaf-orange" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e8a020"/>
+      <stop offset="1" stop-color="#c05808"/>
+    </linearGradient>
+    <linearGradient id="gs-leaf-red" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#c04020"/>
+      <stop offset="1" stop-color="#7a1808"/>
+    </linearGradient>
+    <linearGradient id="gs-leaf-brown" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#8a5a20"/>
+      <stop offset="1" stop-color="#5a3010"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground shadow -->
+  <ellipse cx="48" cy="118" rx="38" ry="8" fill="#100c08" opacity="0.45"/>
+
+  <!-- Ground mound / soil base -->
+  <path d="M 12 105 q 6 -8 12 -10 q 10 -3 24 -2 q 14 -1 22 2 q 8 3 12 10 q 2 5 0 8 q -18 6 -70 0 z" fill="url(#gs-ground)"/>
+
+  <!-- Rocky base at foot of stone -->
+  <path d="M 20 108 q 8 -5 28 -4 q 18 -1 28 4" fill="none" stroke="#3a332e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 24 107 q 4 -2 8 -2 q 4 0 6 2" fill="none" stroke="#28231e" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Main stone body -->
+  <path d="M 22 105 l -2 -60 q 0 -14 4 -22 q 6 -12 24 -14 q 18 -2 26 12 q 5 8 4 24 l -2 60 z" fill="url(#gs-stone-face)"/>
+  <!-- Stone right side shadow edge -->
+  <path d="M 76 105 l -2 -60 q 1 16 6 -12 q -4 -14 0 0 l 0 0" stroke="#28231e" stroke-width="4" fill="none" opacity="0.5"/>
+
+  <!-- Stone shape — rounded top silhouette override (paint slightly asymmetric top) -->
+  <path d="M 30 18 q -8 2 -10 18 l -2 70 h 64 l -2 -70 q -2 -16 -10 -20 q -8 -4 -20 -2 q -12 2 -20 4 z" fill="url(#gs-stone-face)"/>
+
+  <!-- Stone top rounding -->
+  <path d="M 30 18 q 2 -12 18 -12 q 16 0 18 12" fill="#6e6458"/>
+  <path d="M 32 16 q 2 -8 16 -8 q 14 0 16 8" fill="#7e7468"/>
+
+  <!-- Stone highlight — left lit face -->
+  <path d="M 30 20 q -8 2 -9 18 l -2 67" fill="none" stroke="#8a8070" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Major cracks on stone face -->
+  <path d="M 45 22 l 6 18 l -3 12 l 8 20 M 60 30 l -8 15 l 3 8" stroke="#28231e" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 38 55 l -6 20 l 4 10" stroke="#28231e" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Celtic triquetra knot (simplified) at top -->
+  <g transform="translate(48, 32)" fill="none" stroke="#2e2820" stroke-width="1.6" opacity="0.6">
+    <!-- Three overlapping teardrop loops forming triquetra -->
+    <path d="M 0 -10 C 8 -10 12 0 6 6 C 0 12 -6 6 0 0 C 6 -6 12 -6 6 0"/>
+    <path d="M -8 4 C -14 -4 -8 -12 0 -8 C 8 -4 8 6 0 8 C -8 10 -12 4 -8 4"/>
+    <path d="M 8 4 C 14 -4 10 -12 2 -8 C -6 -4 -8 6 0 8 C 8 10 14 4 8 4"/>
+    <circle cx="0" cy="0" r="3"/>
+  </g>
+
+  <!-- Runic text lines (abstract carved marks) -->
+  <g stroke="#2e2820" stroke-width="1.1" fill="none" stroke-linecap="round" opacity="0.55">
+    <!-- Line 1 -->
+    <path d="M 34 55 l 4 -7 M 40 55 v -7 M 44 55 l -2 -7 l 2 0 M 48 55 l 3 -7 l 3 7 M 56 55 v -7 M 60 55 l 2 -4"/>
+    <!-- Line 2 -->
+    <path d="M 34 68 v -6 M 38 68 l 4 -6 M 44 68 l -2 -6 M 48 68 h 4 M 54 68 l 2 -3 l 2 3 M 60 66 v -4"/>
+    <!-- Line 3 -->
+    <path d="M 36 78 v -5 M 40 78 l 2 -5 l 2 5 M 48 78 l -4 -5 h 5 M 54 77 l 3 -4"/>
+  </g>
+
+  <!-- Moss coverage on top and upper left -->
+  <path d="M 30 20 q 2 -10 18 -10 q 16 0 18 10 q -4 -5 -8 -3 q -5 4 -10 2 q -8 -3 -18 1 z" fill="url(#gs-moss-top)"/>
+  <!-- Moss drape left side -->
+  <path d="M 22 55 q -3 8 -2 20 q -1 -6 2 -10 q 3 -8 2 -22 z" fill="url(#gs-moss-patch)" opacity="0.7"/>
+  <path d="M 23 72 q -2 10 0 18" fill="none" stroke="#4e8a26" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <!-- Moss drape right side small patch -->
+  <path d="M 74 80 q 2 8 0 18 q -1 -5 0 -14 z" fill="url(#gs-moss-patch)" opacity="0.6"/>
+  <!-- Moss blob upper left -->
+  <circle cx="28" cy="38" r="6" fill="url(#gs-moss-patch)" opacity="0.75"/>
+  <circle cx="26" cy="50" r="4" fill="url(#gs-moss-patch)" opacity="0.65"/>
+
+  <!-- Autumn leaves on ground -->
+  <!-- Oak leaf shapes scattered around base -->
+  <g opacity="0.92">
+    <!-- Leaf 1 - orange, left -->
+    <path d="M 18 103 c -4 -2 -5 -6 -2 -8 c 2 -2 5 0 4 3 c 2 -4 6 -4 7 -1 c 1 3 -1 5 -3 5 l -6 1 z" fill="url(#gs-leaf-orange)" transform="rotate(-20 18 103)"/>
+    <!-- Leaf 2 - red, center-left -->
+    <path d="M 32 112 c -3 -2 -4 -5 -2 -7 c 2 -2 5 0 4 3 c 2 -3 5 -3 6 0 c 1 3 -1 4 -3 4 z" fill="url(#gs-leaf-red)" transform="rotate(10 32 112)"/>
+    <!-- Leaf 3 - brown, center -->
+    <path d="M 50 110 c -2 -3 -2 -6 1 -7 c 2 -1 4 1 3 4 c 2 -3 5 -2 5 1 c 0 2 -2 4 -4 3 z" fill="url(#gs-leaf-brown)" transform="rotate(-5 50 110)"/>
+    <!-- Leaf 4 - orange, right -->
+    <path d="M 66 106 c -3 -1 -4 -5 -1 -7 c 2 -2 5 0 4 3 c 2 -3 5 -2 5 1 c 0 2 -2 4 -4 3 z" fill="url(#gs-leaf-orange)" transform="rotate(25 66 106)"/>
+    <!-- Leaf 5 - small red, far right -->
+    <path d="M 78 103 c -2 -2 -3 -5 0 -6 c 2 -1 4 1 3 3 c 2 -2 4 -1 4 1 c 0 2 -2 3 -3 3 z" fill="url(#gs-leaf-red)" transform="rotate(-30 78 103)"/>
+    <!-- Leaf 6 - orange, back left -->
+    <path d="M 26 96 c -2 -2 -3 -5 0 -7 c 2 -1 4 1 3 3 c 2 -3 5 -2 5 1 c 0 2 -2 3 -4 3 z" fill="url(#gs-leaf-orange)" transform="rotate(15 26 96)"/>
+  </g>
+
+  <!-- Grass tufts at base -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 16 108 q 2 -7 4 -5 q 1 -8 3 -5 M 14 107 q 1 -5 3 -3" stroke="#5a7a30" stroke-width="1.5" opacity="0.8"/>
+    <path d="M 72 107 q -2 -6 -4 -4 q -1 -7 -3 -4 M 76 106 q -1 -5 -3 -3" stroke="#5a7a30" stroke-width="1.5" opacity="0.8"/>
+    <path d="M 40 112 q 1 -5 3 -3 M 56 112 q -1 -5 -3 -3" stroke="#5a7a30" stroke-width="1.2" opacity="0.7"/>
+  </g>
+
+  <!-- Small pebble rocks at base -->
+  <ellipse cx="20" cy="110" rx="4" ry="2.5" fill="#4a4238" opacity="0.7"/>
+  <ellipse cx="76" cy="109" rx="3" ry="2" fill="#4a4238" opacity="0.65"/>
+  <ellipse cx="58" cy="114" rx="2.5" ry="1.5" fill="#3a3228" opacity="0.6"/>
+
+  <!-- Dry grass stem right side -->
+  <path d="M 84 104 q -2 -12 0 -18 q 2 -6 4 -8" stroke="#8a6a30" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <path d="M 88 96 q 2 -4 4 -3 M 86 100 q -3 -3 -4 -6" stroke="#8a6a30" stroke-width="1" fill="none" stroke-linecap="round"/>
+</svg>

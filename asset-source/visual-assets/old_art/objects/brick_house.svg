@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#2c3540" />
+      <stop offset="100%" stop-color="#181c22" />
+    </radialGradient>
+    <!-- Realistic Brick Pattern -->
+    <pattern id="brickPattern" width="24" height="12" patternUnits="userSpaceOnUse">
+      <!-- Mortar Base -->
+      <rect width="24" height="12" fill="#8B8884" />
+      <!-- Row 1 -->
+      <rect x="1" y="1" width="10" height="4" fill="#993B2A" rx="0.5" />
+      <line x1="1" y1="5" x2="11" y2="5" stroke="#4A1810" stroke-width="0.75" opacity="0.8" />
+      <rect x="13" y="1" width="10" height="4" fill="#8A3020" rx="0.5" />
+      <line x1="13" y1="5" x2="23" y2="5" stroke="#4A1810" stroke-width="0.75" opacity="0.8" />
+      <!-- Row 2 (Staggered) -->
+      <rect x="-5" y="7" width="10" height="4" fill="#B34C38" rx="0.5" />
+      <line x1="-5" y1="11" x2="5" y2="11" stroke="#4A1810" stroke-width="0.75" opacity="0.8" />
+      <rect x="7" y="7" width="10" height="4" fill="#7A2617" rx="0.5" />
+      <line x1="7" y1="11" x2="17" y2="11" stroke="#4A1810" stroke-width="0.75" opacity="0.8" />
+      <rect x="19" y="7" width="10" height="4" fill="#913322" rx="0.5" />
+      <line x1="19" y1="11" x2="29" y2="11" stroke="#4A1810" stroke-width="0.75" opacity="0.8" />
+    </pattern>
+    <!-- Cedar Shake Roof Pattern (Warm Brown Wood) -->
+    <pattern id="shakePattern" width="24" height="16" patternUnits="userSpaceOnUse">
+      <!-- Shadow/Base -->
+      <rect width="24" height="16" fill="#362217" />
+      <!-- Shingles -->
+      <rect x="0" y="0" width="10" height="8" fill="#523624" stroke="#26160D" stroke-width="1.5" rx="1" />
+      <rect x="10" y="0" width="14" height="8" fill="#63432E" stroke="#26160D" stroke-width="1.5" rx="1" />
+      <rect x="-6" y="8" width="14" height="8" fill="#452B1B" stroke="#26160D" stroke-width="1.5" rx="1" />
+      <rect x="8" y="8" width="10" height="8" fill="#523624" stroke="#26160D" stroke-width="1.5" rx="1" />
+      <rect x="18" y="8" width="14" height="8" fill="#63432E" stroke="#26160D" stroke-width="1.5" rx="1" />
+      <!-- Subtle wood grain lines -->
+      <line x1="3" y1="1" x2="3" y2="7" stroke="#362217" stroke-width="1" opacity="0.6" />
+      <line x1="14" y1="1" x2="14" y2="7" stroke="#362217" stroke-width="1" opacity="0.6" />
+      <line x1="4" y1="9" x2="4" y2="15" stroke="#26160D" stroke-width="1" opacity="0.6" />
+      <line x1="12" y1="9" x2="12" y2="15" stroke="#26160D" stroke-width="1" opacity="0.6" />
+    </pattern>
+    <!-- Roof Volume Overlay Gradient -->
+    <linearGradient id="roofVolume" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.25" />
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.6" />
+    </linearGradient>
+    <!-- Limestone Gradients for Accents (Replacing the grey stone) -->
+    <linearGradient id="stone1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D9D4C7" />
+      <stop offset="100%" stop-color="#C2BCAD" />
+    </linearGradient>
+    <linearGradient id="stone2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CFCAC0" />
+      <stop offset="100%" stop-color="#B5AFA0" />
+    </linearGradient>
+    <linearGradient id="stone3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C4BFB5" />
+      <stop offset="100%" stop-color="#A8A394" />
+    </linearGradient>
+    <linearGradient id="stoneWarm" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DFD8C4" />
+      <stop offset="100%" stop-color="#C7BFA6" />
+    </linearGradient>
+    <!-- Wood Gradients -->
+    <linearGradient id="woodDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2D1B10" />
+      <stop offset="50%" stop-color="#3D2516" />
+      <stop offset="100%" stop-color="#1A0F08" />
+    </linearGradient>
+    <linearGradient id="woodVertical" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3A2314" />
+      <stop offset="40%" stop-color="#4F311C" />
+      <stop offset="100%" stop-color="#21130A" />
+    </linearGradient>
+    <!-- Glass Gradients -->
+    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#253A47" />
+      <stop offset="50%" stop-color="#132029" />
+      <stop offset="100%" stop-color="#0A1218" />
+    </linearGradient>
+    <!-- Drop Shadow Filters -->
+    <filter id="dropShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000" flood-opacity="0.4" />
+    </filter>
+    <filter id="heavyShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000" flood-opacity="0.5" />
+    </filter>
+    <!-- Clip Path for the Roof Texture -->
+    <clipPath id="roofClip">
+      <path d="M 60 215 C 130 195, 270 195, 340 215 L 200 65 Z" />
+    </clipPath>
+  </defs>
+  <!-- Background Canvas -->
+  <!-- Global Ground Shadow -->
+  <ellipse cx="200" cy="318" rx="130" ry="14" fill="#000" opacity="0.3" filter="url(#dropShadow)" />
+  <!-- ================= CHIMNEY ================= -->
+  <g id="chimney">
+    <!-- Adjusted chimney to sit perfectly behind the new hipped roof ridge -->
+    <rect x="270" y="30" width="30" height="90" fill="url(#brickPattern)" stroke="#22282D" stroke-width="2" />
+    <!-- Chimney Cap (Limestone) -->
+    <rect x="266" y="22" width="38" height="8" rx="2" fill="url(#stone1)" stroke="#22282D" stroke-width="2" filter="url(#heavyShadow)" />
+    <rect x="268" y="23" width="34" height="2" fill="#FFFFFF" opacity="0.4" />
+    <!-- Terracotta Flue -->
+    <path d="M 276 22 L 278 8 L 292 8 L 294 22 Z" fill="#994D33" stroke="#22282D" stroke-width="1.5" />
+    <ellipse cx="285" cy="8" rx="7" ry="2" fill="#5E2C1A" stroke="#22282D" stroke-width="1.5" />
+    <ellipse cx="285" cy="8" rx="4" ry="1" fill="#1A0F08" />
+  </g>
+  <!-- ================= MAIN BRICK WALLS ================= -->
+  <!-- Base Wall Rectangle with Brick Pattern -->
+  <rect x="90" y="157.82276909910826" width="220" height="150" fill="url(#brickPattern)" stroke="#22282D" stroke-width="1.5" />
+  <!-- Edge/Corner Quoins in Limestone for elegance -->
+  <g id="quoins" stroke="#3A3831" stroke-width="1.5">
+  </g>
+  <!-- Foundation (Bottom Base in Limestone) -->
+  <g id="foundation-base" stroke="#3A3831" stroke-width="1.5">
+    <rect x="92" y="290" width="46" height="18" rx="2" fill="url(#stone3)" />
+    <rect x="140" y="290" width="46" height="18" rx="2" fill="url(#stone1)" />
+    <rect x="188" y="290" width="46" height="18" rx="2" fill="url(#stone2)" />
+    <rect x="236" y="290" width="46" height="18" rx="2" fill="url(#stone3)" />
+    <rect x="284" y="290" width="24" height="18" rx="2" fill="url(#stoneWarm)" />
+  </g>
+  <!-- Shadow cast from the roof onto the brick wall -->
+  <path d="M 90 160 Q 200 170 310 160 L 310 175 Q 200 185 90 175 Z" fill="#000" opacity="0.35" />
+  <!-- ================= WINDOWS ================= -->
+  <!-- LEFT WINDOW -->
+  <g id="window-left" filter="url(#heavyShadow)">
+    <!-- Limestone Sill -->
+    <rect x="110" y="252" width="42" height="10" rx="2" fill="url(#stone1)" stroke="#3A3831" stroke-width="1.5" />
+    <!-- Heavy Limestone Lintel (Top) -->
+    <rect x="108" y="204" width="46" height="12" rx="2" fill="url(#stone3)" stroke="#3A3831" stroke-width="1.5" />
+    <!-- Window Frame -->
+    <rect x="115" y="216" width="32" height="36" fill="url(#woodDark)" stroke="#1A0F08" stroke-width="2" />
+    <!-- Glass Panes -->
+    <rect x="118" y="219" width="12" height="14" fill="url(#glassGrad)" />
+    <rect x="132" y="219" width="12" height="14" fill="url(#glassGrad)" />
+    <rect x="118" y="235" width="12" height="14" fill="url(#glassGrad)" />
+    <rect x="132" y="235" width="12" height="14" fill="url(#glassGrad)" />
+    <!-- Glass Reflections -->
+    <polygon points="118,225 125,219 130,219 118,230" fill="#FFF" opacity="0.15" />
+    <polygon points="132,225 139,219 144,219 132,230" fill="#FFF" opacity="0.15" />
+    <polygon points="118,241 125,235 130,235 118,246" fill="#FFF" opacity="0.1" />
+    <polygon points="132,241 139,235 144,235 132,246" fill="#FFF" opacity="0.1" />
+    <!-- Wooden Mullions Highlight -->
+    <rect x="130" y="219" width="2" height="30" fill="#4F311C" opacity="0.8" />
+    <rect x="118" y="233" width="26" height="2" fill="#4F311C" opacity="0.8" />
+  </g>
+  <!-- RIGHT WINDOW -->
+  <g id="window-right" filter="url(#heavyShadow)">
+    <!-- Limestone Sill -->
+    <rect x="248" y="252" width="42" height="10" rx="2" fill="url(#stone2)" stroke="#3A3831" stroke-width="1.5" />
+    <!-- Heavy Limestone Lintel (Top) -->
+    <rect x="246" y="204" width="46" height="12" rx="2" fill="url(#stoneWarm)" stroke="#3A3831" stroke-width="1.5" />
+    <!-- Window Frame -->
+    <rect x="253" y="216" width="32" height="36" fill="url(#woodDark)" stroke="#1A0F08" stroke-width="2" />
+    <!-- Glass Panes -->
+    <rect x="256" y="219" width="12" height="14" fill="url(#glassGrad)" />
+    <rect x="270" y="219" width="12" height="14" fill="url(#glassGrad)" />
+    <rect x="256" y="235" width="12" height="14" fill="url(#glassGrad)" />
+    <rect x="270" y="235" width="12" height="14" fill="url(#glassGrad)" />
+    <!-- Glass Reflections -->
+    <polygon points="256,225 263,219 268,219 256,230" fill="#FFF" opacity="0.15" />
+    <polygon points="270,225 277,219 282,219 270,230" fill="#FFF" opacity="0.15" />
+    <polygon points="256,241 263,235 268,235 256,246" fill="#FFF" opacity="0.1" />
+    <polygon points="270,241 277,235 282,235 270,246" fill="#FFF" opacity="0.1" />
+    <!-- Wooden Mullions Highlight -->
+    <rect x="268" y="219" width="2" height="30" fill="#4F311C" opacity="0.8" />
+    <rect x="256" y="233" width="26" height="2" fill="#4F311C" opacity="0.8" />
+  </g>
+  <!-- ================= DOOR ================= -->
+  <g id="door-section">
+    <!-- Cutout shadow inside doorway -->
+    <path d="M 175 308 L 175 235 A 25 25 0 0 1 225 235 L 225 308 Z" fill="#14181C" />
+    <!-- Arched Limestone Surround (Voussoirs) -->
+    <g stroke="#3A3831" stroke-width="1.5">
+      <path d="M 165 308 L 175 308 L 175 275 L 165 275 Z" fill="url(#stone1)" />
+      <path d="M 235 308 L 225 308 L 225 275 L 235 275 Z" fill="url(#stone3)" />
+      <path d="M 165 275 L 175 275 L 175 245 L 165 245 Z" fill="url(#stone2)" />
+      <path d="M 235 275 L 225 275 L 225 245 L 235 245 Z" fill="url(#stoneWarm)" />
+      <!-- Arch blocks -->
+      <path d="M 165 245 L 175 245 A 25 25 0 0 1 182 221 L 172 214 A 35 35 0 0 0 165 245 Z" fill="url(#stone3)" />
+      <path d="M 235 245 L 225 245 A 25 25 0 0 0 218 221 L 228 214 A 35 35 0 0 1 235 245 Z" fill="url(#stone1)" />
+      <path d="M 172 214 L 182 221 A 25 25 0 0 1 198 211 L 195 200 A 35 35 0 0 0 172 214 Z" fill="url(#stoneWarm)" />
+      <path d="M 228 214 L 218 221 A 25 25 0 0 0 202 211 L 205 200 A 35 35 0 0 1 228 214 Z" fill="url(#stone2)" />
+      <!-- Keystone -->
+      <path d="M 195 200 L 198 211 A 25 25 0 0 1 202 211 L 205 200 L 200 197 Z" fill="url(#stone1)" filter="url(#heavyShadow)" />
+    </g>
+    <!-- The Wooden Door -->
+    <g id="wooden-door" filter="url(#dropShadow)">
+      <!-- Door base shape -->
+      <path d="M 178 306 L 178 235 A 22 22 0 0 1 222 235 L 222 306 Z" fill="url(#woodVertical)" />
+      <!-- Plank lines -->
+      <path d="M 189 223 L 189 306 M 200 215 L 200 306 M 211 223 L 211 306" stroke="#1A0F08" stroke-width="1.5" fill="none" />
+      <!-- Plank Highlights -->
+      <path d="M 190 223 L 190 306 M 201 215 L 201 306 M 212 223 L 212 306" stroke="#4F311C" stroke-width="1" fill="none" opacity="0.6" />
+      <!-- Heavy Iron Hinges -->
+      <path d="M 178 245 L 205 245 L 203 241 L 178 241 Z" fill="#1A1C1F" />
+      <circle cx="183" cy="243" r="1.5" fill="#0A0C0E" />
+      <circle cx="193" cy="243" r="1.5" fill="#0A0C0E" />
+      <circle cx="201" cy="243" r="1.5" fill="#0A0C0E" />
+      <path d="M 178 285 L 205 285 L 203 281 L 178 281 Z" fill="#1A1C1F" />
+      <circle cx="183" cy="283" r="1.5" fill="#0A0C0E" />
+      <circle cx="193" cy="283" r="1.5" fill="#0A0C0E" />
+      <circle cx="201" cy="283" r="1.5" fill="#0A0C0E" />
+      <!-- Door Handle / Ring -->
+      <circle cx="212" cy="265" r="5" fill="none" stroke="#1A1C1F" stroke-width="2" filter="url(#heavyShadow)" />
+      <circle cx="212" cy="261" r="2" fill="#1A1C1F" />
+    </g>
+  </g>
+  <g id="roof-structure" transform="translate(0, -42)" filter="url(#dropShadow)">
+    <!-- Main Roof Body -->
+    <path d="M 55 202 L 140 75 L 260 75 L 345 202 Q 200 218 55 202 Z" fill="#1A0F08" />
+    <path d="M 60 202 L 140 75 L 260 75 L 340 202 Q 200 215 60 202 Z" fill="url(#shakePattern)" stroke="#1A0F08" stroke-width="2" stroke-linejoin="round" />
+    <path d="M 60 202 L 140 75 L 260 75 L 340 202 Q 200 215 60 202 Z" fill="url(#roofVolume)" />
+    <!-- Wooden Eave -->
+    <path d="M 56 202 Q 200 215 344 202 L 346 207 Q 200 220 54 207 Z" fill="url(#woodDark)" stroke="#1A0F08" stroke-width="1.5" stroke-linejoin="round" />
+    <!-- Hip Ridges -->
+    <path d="M 60 202 L 140 75" stroke="url(#woodDark)" stroke-width="8" stroke-linecap="round" />
+    <path d="M 340 202 L 260 75" stroke="url(#woodDark)" stroke-width="8" stroke-linecap="round" />
+    <!-- Top Ridge Cap -->
+    <rect x="135" y="71" width="130" height="8" rx="3" fill="url(#woodDark)" stroke="#1A0F08" stroke-width="2" />
+    <!-- ================= DORMER WINDOW ================= -->
+    <g id="dormer" filter="url(#heavyShadow)">
+      <!-- Dormer Front Wall -->
+      <rect x="175" y="115" width="50" height="35" fill="url(#brickPattern)" stroke="#22282D" stroke-width="1.5" />
+      <!-- Limestone Base/Sill for Dormer -->
+      <rect x="170" y="146" width="60" height="6" rx="1" fill="url(#stone1)" stroke="#22282D" stroke-width="1.5" />
+      <!-- Dormer Window Frame -->
+      <rect x="183" y="122" width="34" height="24" fill="url(#woodDark)" stroke="#1A0F08" stroke-width="1.5" rx="1" />
+      <!-- Dormer Glass -->
+      <rect x="186" y="125" width="13" height="18" fill="url(#glassGrad)" />
+      <rect x="201" y="125" width="13" height="18" fill="url(#glassGrad)" />
+      <!-- Glass Highlights -->
+      <polygon points="186,130 193,125 197,125 186,135" fill="#FFF" opacity="0.15" />
+      <polygon points="201,130 208,125 212,125 201,135" fill="#FFF" opacity="0.15" />
+      <!-- Dormer Mullion -->
+      <rect x="199" y="125" width="2" height="18" fill="#4F311C" opacity="0.8" />
+      <!-- Dormer Roof A-Frame -->
+      <path d="M 170 115 L 200 90 L 230 115 Z" fill="url(#shakePattern)" stroke="#1A0F08" stroke-width="1.5" stroke-linejoin="round" />
+      <!-- Dormer Roof Trim -->
+      <path d="M 168 117 L 200 90 L 232 117" fill="none" stroke="url(#woodDark)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 168 117 L 200 90 L 232 117" fill="none" stroke="#1A0F08" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.5" />
+      <path d="M 168 116 L 200 89 L 232 116" fill="none" stroke="#4F311C" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" />
+    </g>
+  </g>
+  <!-- Little tufts of moss/grass at the base of the bricks for extra realism -->
+  <g fill="#4A5E3F" opacity="0.8">
+  </g>
+</svg>

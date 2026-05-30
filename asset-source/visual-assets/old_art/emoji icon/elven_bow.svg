@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bowWood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#166534" />
+      <stop offset="50%" stop-color="#14532d" />
+      <stop offset="100%" stop-color="#052e16" />
+    </linearGradient>
+  </defs>
+  <path d="M20 10 L90 80" stroke="#fef08a" stroke-width="2" stroke-dasharray="4,4" opacity="0.8" />
+  <path d="M20 10 C 60 10 90 40 90 80" fill="none" stroke="url(#bowWood)" stroke-width="10" stroke-linecap="round" />
+  <path d="M20 10 C 55 15 85 45 90 80" fill="none" stroke="#4ade80" stroke-width="2" stroke-linecap="round" opacity="0.5" transform="translate(0.6998754372085614 -1.049813155812842)" />
+  <path d="M30 15 Q 40 10 35 25 Z" fill="#86efac" />
+  <path d="M75 60 Q 90 65 85 75 Z" fill="#86efac" />
+  <path d="M20 10 L90 80" stroke="#bbf7d0" stroke-width="8" opacity="0.1" />
+</svg>

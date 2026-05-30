@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="6240" height="480" viewBox="0 0 1560 120">
+<g>
+<!-- Archetype 0, Mask 0 -->
+<polygon points="94.641,60.000 77.321,90.000 42.679,90.000 25.359,60.000 42.679,30.000 77.321,30.000" fill="none" stroke="#ff00ff" stroke-width="0.5" stroke-dasharray="2,2"/>
+<polygon points="70.003,65.775 60.000,71.550 49.997,65.775 49.997,54.225 60.000,48.450 70.003,54.225" fill="#a26234"/>
+<polygon points="66.002,63.465 60.000,66.930 53.998,63.465 53.998,56.535 60.000,53.070 66.002,56.535" fill="#cb8d54"/>
+</g>
+<g>
+<!-- Archetype 1, Mask 1 -->
+<polygon points="214.641,60.000 197.321,90.000 162.679,90.000 145.359,60.000 162.679,30.000 197.321,30.000" fill="none" stroke="#ff00ff" stroke-width="0.5" stroke-dasharray="2,2"/>
+<line x1="180.000" y1="60.000" x2="180.000" y2="30.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<circle cx="180.000" cy="60.000" r="10.000" fill="#a26234"/>
+<line x1="180.000" y1="60.000" x2="180.000" y2="30.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<circle cx="180.000" cy="60.000" r="6.000" fill="#cb8d54"/>
+</g>
+<g>
+<!-- Archetype 2, Mask 3 -->
+<polygon points="334.641,60.000 317.321,90.000 282.679,90.000 265.359,60.000 282.679,30.000 317.321,30.000" fill="none" stroke="#ff00ff" stroke-width="0.5" stroke-dasharray="2,2"/>
+<line x1="300.000" y1="60.000" x2="300.000" y2="30.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="300.000" y1="60.000" x2="325.981" y2="45.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<circle cx="300.000" cy="60.000" r="10.000" fill="#a26234"/>
+<path d="M 300.000,44.000 Q 300.000,60.000 313.856,52.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<polygon points="300.000,60.000 300.000,30.000 317.500,29.689 325.981,45.000" fill="#a26234"/>
+<line x1="300.000" y1="60.000" x2="300.000" y2="30.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="300.000" y1="60.000" x2="325.981" y2="45.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<circle cx="300.000" cy="60.000" r="6.000" fill="#cb8d54"/>
+<path d="M 300.000,44.000 Q 300.000,60.000 313.856,52.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<polygon points="300.000,60.000 300.000,30.000 317.500,29.689 325.981,45.000" fill="#cb8d54"/>
+</g>
+<g>
+<!-- Archetype 3, Mask 5 -->
+<polygon points="454.641,60.000 437.321,90.000 402.679,90.000 385.359,60.000 402.679,30.000 437.321,30.000" fill="none" stroke="#ff00ff" stroke-width="0.5" stroke-dasharray="2,2"/>
+<line x1="420.000" y1="60.000" x2="420.000" y2="30.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="420.000" y1="60.000" x2="445.981" y2="75.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<circle cx="420.000" cy="60.000" r="10.000" fill="#a26234"/>
+<path d="M 420.000,50.000 Q 420.000,60.000 428.660,65.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="420.000" y1="60.000" x2="420.000" y2="30.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="420.000" y1="60.000" x2="445.981" y2="75.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<circle cx="420.000" cy="60.000" r="6.000" fill="#cb8d54"/>
+<path d="M 420.000,50.000 Q 420.000,60.000 428.660,65.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+</g>
+<g>
+<!-- Archetype 4, Mask 7 -->
+<polygon points="574.641,60.000 557.321,90.000 522.679,90.000 505.359,60.000 522.679,30.000 557.321,30.000" fill="none" stroke="#ff00ff" stroke-width="0.5" stroke-dasharray="2,2"/>
+<line x1="540.000" y1="60.000" x2="540.000" y2="30.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="540.000" y1="60.000" x2="565.981" y2="45.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="540.000" y1="60.000" x2="565.981" y2="75.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<circle cx="540.000" cy="60.000" r="10.000" fill="#a26234"/>
+<path d="M 540.000,44.000 Q 540.000,60.000 553.856,52.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 553.856,52.000 Q 540.000,60.000 553.856,68.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<polygon points="540.000,60.000 540.000,30.000 557.500,29.689 565.981,45.000" fill="#a26234"/>
+<polygon points="540.000,60.000 565.981,45.000 575.000,60.000 565.981,75.000" fill="#a26234"/>
+<line x1="540.000" y1="60.000" x2="540.000" y2="30.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="540.000" y1="60.000" x2="565.981" y2="45.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="540.000" y1="60.000" x2="565.981" y2="75.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<circle cx="540.000" cy="60.000" r="6.000" fill="#cb8d54"/>
+<path d="M 540.000,44.000 Q 540.000,60.000 553.856,52.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 553.856,52.000 Q 540.000,60.000 553.856,68.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<polygon points="540.000,60.000 540.000,30.000 557.500,29.689 565.981,45.000" fill="#cb8d54"/>
+<polygon points="540.000,60.000 565.981,45.000 575.000,60.000 565.981,75.000" fill="#cb8d54"/>
+</g>
+<g>
+<!-- Archetype 5, Mask 9 -->
+<polygon points="694.641,60.000 677.321,90.000 642.679,90.000 625.359,60.000 642.679,30.000 677.321,30.000" fill="none" stroke="#ff00ff" stroke-width="0.5" stroke-dasharray="2,2"/>
+<line x1="660.000" y1="60.000" x2="660.000" y2="30.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="660.000" y1="60.000" x2="660.000" y2="90.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<circle cx="660.000" cy="60.000" r="10.000" fill="#a26234"/>
+<line x1="660.000" y1="60.000" x2="660.000" y2="30.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="660.000" y1="60.000" x2="660.000" y2="90.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<circle cx="660.000" cy="60.000" r="6.000" fill="#cb8d54"/>
+</g>
+<g>
+<!-- Archetype 6, Mask 11 -->
+<polygon points="814.641,60.000 797.321,90.000 762.679,90.000 745.359,60.000 762.679,30.000 797.321,30.000" fill="none" stroke="#ff00ff" stroke-width="0.5" stroke-dasharray="2,2"/>
+<line x1="780.000" y1="60.000" x2="780.000" y2="30.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="780.000" y1="60.000" x2="805.981" y2="45.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="780.000" y1="60.000" x2="780.000" y2="90.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<circle cx="780.000" cy="60.000" r="10.000" fill="#a26234"/>
+<path d="M 780.000,44.000 Q 780.000,60.000 793.856,52.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 788.660,55.000 Q 780.000,60.000 780.000,70.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<polygon points="780.000,60.000 780.000,30.000 797.500,29.689 805.981,45.000" fill="#a26234"/>
+<line x1="780.000" y1="60.000" x2="780.000" y2="30.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="780.000" y1="60.000" x2="805.981" y2="45.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="780.000" y1="60.000" x2="780.000" y2="90.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<circle cx="780.000" cy="60.000" r="6.000" fill="#cb8d54"/>
+<path d="M 780.000,44.000 Q 780.000,60.000 793.856,52.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 788.660,55.000 Q 780.000,60.000 780.000,70.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<polygon points="780.000,60.000 780.000,30.000 797.500,29.689 805.981,45.000" fill="#cb8d54"/>
+</g>
+<g>
+<!-- Archetype 7, Mask 15 -->
+<polygon points="934.641,60.000 917.321,90.000 882.679,90.000 865.359,60.000 882.679,30.000 917.321,30.000" fill="none" stroke="#ff00ff" stroke-width="0.5" stroke-dasharray="2,2"/>
+<line x1="900.000" y1="60.000" x2="900.000" y2="30.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="900.000" y1="60.000" x2="925.981" y2="45.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="900.000" y1="60.000" x2="925.981" y2="75.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="900.000" y1="60.000" x2="900.000" y2="90.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<circle cx="900.000" cy="60.000" r="10.000" fill="#a26234"/>
+<path d="M 900.000,44.000 Q 900.000,60.000 913.856,52.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 913.856,52.000 Q 900.000,60.000 913.856,68.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 913.856,68.000 Q 900.000,60.000 900.000,76.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<polygon points="900.000,60.000 900.000,30.000 917.500,29.689 925.981,45.000" fill="#a26234"/>
+<polygon points="900.000,60.000 925.981,45.000 935.000,60.000 925.981,75.000" fill="#a26234"/>
+<polygon points="900.000,60.000 925.981,75.000 917.500,90.311 900.000,90.000" fill="#a26234"/>
+<line x1="900.000" y1="60.000" x2="900.000" y2="30.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="900.000" y1="60.000" x2="925.981" y2="45.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="900.000" y1="60.000" x2="925.981" y2="75.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="900.000" y1="60.000" x2="900.000" y2="90.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<circle cx="900.000" cy="60.000" r="6.000" fill="#cb8d54"/>
+<path d="M 900.000,44.000 Q 900.000,60.000 913.856,52.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 913.856,52.000 Q 900.000,60.000 913.856,68.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 913.856,68.000 Q 900.000,60.000 900.000,76.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<polygon points="900.000,60.000 900.000,30.000 917.500,29.689 925.981,45.000" fill="#cb8d54"/>
+<polygon points="900.000,60.000 925.981,45.000 935.000,60.000 925.981,75.000" fill="#cb8d54"/>
+<polygon points="900.000,60.000 925.981,75.000 917.500,90.311 900.000,90.000" fill="#cb8d54"/>
+</g>
+<g>
+<!-- Archetype 8, Mask 21 -->
+<polygon points="1054.641,60.000 1037.321,90.000 1002.679,90.000 985.359,60.000 1002.679,30.000 1037.321,30.000" fill="none" stroke="#ff00ff" stroke-width="0.5" stroke-dasharray="2,2"/>
+<line x1="1020.000" y1="60.000" x2="1020.000" y2="30.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="1020.000" y1="60.000" x2="1045.981" y2="75.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="1020.000" y1="60.000" x2="994.019" y2="75.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<circle cx="1020.000" cy="60.000" r="10.000" fill="#a26234"/>
+<path d="M 1020.000,50.000 Q 1020.000,60.000 1028.660,65.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 1028.660,65.000 Q 1020.000,60.000 1011.340,65.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 1011.340,65.000 Q 1020.000,60.000 1020.000,50.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="1020.000" y1="60.000" x2="1020.000" y2="30.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="1020.000" y1="60.000" x2="1045.981" y2="75.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="1020.000" y1="60.000" x2="994.019" y2="75.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<circle cx="1020.000" cy="60.000" r="6.000" fill="#cb8d54"/>
+<path d="M 1020.000,50.000 Q 1020.000,60.000 1028.660,65.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 1028.660,65.000 Q 1020.000,60.000 1011.340,65.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 1011.340,65.000 Q 1020.000,60.000 1020.000,50.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+</g>
+<g>
+<!-- Archetype 9, Mask 23 -->
+<polygon points="1174.641,60.000 1157.321,90.000 1122.679,90.000 1105.359,60.000 1122.679,30.000 1157.321,30.000" fill="none" stroke="#ff00ff" stroke-width="0.5" stroke-dasharray="2,2"/>
+<line x1="1140.000" y1="60.000" x2="1140.000" y2="30.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="1140.000" y1="60.000" x2="1165.981" y2="45.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="1140.000" y1="60.000" x2="1165.981" y2="75.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="1140.000" y1="60.000" x2="1114.019" y2="75.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<circle cx="1140.000" cy="60.000" r="10.000" fill="#a26234"/>
+<path d="M 1140.000,44.000 Q 1140.000,60.000 1153.856,52.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 1153.856,52.000 Q 1140.000,60.000 1153.856,68.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 1148.660,65.000 Q 1140.000,60.000 1131.340,65.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 1131.340,65.000 Q 1140.000,60.000 1140.000,50.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<polygon points="1140.000,60.000 1140.000,30.000 1157.500,29.689 1165.981,45.000" fill="#a26234"/>
+<polygon points="1140.000,60.000 1165.981,45.000 1175.000,60.000 1165.981,75.000" fill="#a26234"/>
+<line x1="1140.000" y1="60.000" x2="1140.000" y2="30.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="1140.000" y1="60.000" x2="1165.981" y2="45.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="1140.000" y1="60.000" x2="1165.981" y2="75.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="1140.000" y1="60.000" x2="1114.019" y2="75.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<circle cx="1140.000" cy="60.000" r="6.000" fill="#cb8d54"/>
+<path d="M 1140.000,44.000 Q 1140.000,60.000 1153.856,52.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 1153.856,52.000 Q 1140.000,60.000 1153.856,68.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 1148.660,65.000 Q 1140.000,60.000 1131.340,65.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 1131.340,65.000 Q 1140.000,60.000 1140.000,50.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<polygon points="1140.000,60.000 1140.000,30.000 1157.500,29.689 1165.981,45.000" fill="#cb8d54"/>
+<polygon points="1140.000,60.000 1165.981,45.000 1175.000,60.000 1165.981,75.000" fill="#cb8d54"/>
+</g>
+<g>
+<!-- Archetype 10, Mask 27 -->
+<polygon points="1294.641,60.000 1277.321,90.000 1242.679,90.000 1225.359,60.000 1242.679,30.000 1277.321,30.000" fill="none" stroke="#ff00ff" stroke-width="0.5" stroke-dasharray="2,2"/>
+<line x1="1260.000" y1="60.000" x2="1260.000" y2="30.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="1260.000" y1="60.000" x2="1285.981" y2="45.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="1260.000" y1="60.000" x2="1260.000" y2="90.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="1260.000" y1="60.000" x2="1234.019" y2="75.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<circle cx="1260.000" cy="60.000" r="10.000" fill="#a26234"/>
+<path d="M 1260.000,44.000 Q 1260.000,60.000 1273.856,52.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 1268.660,55.000 Q 1260.000,60.000 1260.000,70.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 1260.000,76.000 Q 1260.000,60.000 1246.144,68.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 1251.340,65.000 Q 1260.000,60.000 1260.000,50.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<polygon points="1260.000,60.000 1260.000,30.000 1277.500,29.689 1285.981,45.000" fill="#a26234"/>
+<polygon points="1260.000,60.000 1260.000,90.000 1242.500,90.311 1234.019,75.000" fill="#a26234"/>
+<line x1="1260.000" y1="60.000" x2="1260.000" y2="30.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="1260.000" y1="60.000" x2="1285.981" y2="45.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="1260.000" y1="60.000" x2="1260.000" y2="90.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="1260.000" y1="60.000" x2="1234.019" y2="75.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<circle cx="1260.000" cy="60.000" r="6.000" fill="#cb8d54"/>
+<path d="M 1260.000,44.000 Q 1260.000,60.000 1273.856,52.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 1268.660,55.000 Q 1260.000,60.000 1260.000,70.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 1260.000,76.000 Q 1260.000,60.000 1246.144,68.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 1251.340,65.000 Q 1260.000,60.000 1260.000,50.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<polygon points="1260.000,60.000 1260.000,30.000 1277.500,29.689 1285.981,45.000" fill="#cb8d54"/>
+<polygon points="1260.000,60.000 1260.000,90.000 1242.500,90.311 1234.019,75.000" fill="#cb8d54"/>
+</g>
+<g>
+<!-- Archetype 11, Mask 31 -->
+<polygon points="1414.641,60.000 1397.321,90.000 1362.679,90.000 1345.359,60.000 1362.679,30.000 1397.321,30.000" fill="none" stroke="#ff00ff" stroke-width="0.5" stroke-dasharray="2,2"/>
+<line x1="1380.000" y1="60.000" x2="1380.000" y2="30.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="1380.000" y1="60.000" x2="1405.981" y2="45.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="1380.000" y1="60.000" x2="1405.981" y2="75.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="1380.000" y1="60.000" x2="1380.000" y2="90.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="1380.000" y1="60.000" x2="1354.019" y2="75.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<circle cx="1380.000" cy="60.000" r="10.000" fill="#a26234"/>
+<path d="M 1380.000,44.000 Q 1380.000,60.000 1393.856,52.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 1393.856,52.000 Q 1380.000,60.000 1393.856,68.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 1393.856,68.000 Q 1380.000,60.000 1380.000,76.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 1380.000,76.000 Q 1380.000,60.000 1366.144,68.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 1371.340,65.000 Q 1380.000,60.000 1380.000,50.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<polygon points="1380.000,60.000 1380.000,30.000 1397.500,29.689 1405.981,45.000" fill="#a26234"/>
+<polygon points="1380.000,60.000 1405.981,45.000 1415.000,60.000 1405.981,75.000" fill="#a26234"/>
+<polygon points="1380.000,60.000 1405.981,75.000 1397.500,90.311 1380.000,90.000" fill="#a26234"/>
+<polygon points="1380.000,60.000 1380.000,90.000 1362.500,90.311 1354.019,75.000" fill="#a26234"/>
+<line x1="1380.000" y1="60.000" x2="1380.000" y2="30.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="1380.000" y1="60.000" x2="1405.981" y2="45.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="1380.000" y1="60.000" x2="1405.981" y2="75.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="1380.000" y1="60.000" x2="1380.000" y2="90.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="1380.000" y1="60.000" x2="1354.019" y2="75.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<circle cx="1380.000" cy="60.000" r="6.000" fill="#cb8d54"/>
+<path d="M 1380.000,44.000 Q 1380.000,60.000 1393.856,52.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 1393.856,52.000 Q 1380.000,60.000 1393.856,68.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 1393.856,68.000 Q 1380.000,60.000 1380.000,76.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 1380.000,76.000 Q 1380.000,60.000 1366.144,68.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 1371.340,65.000 Q 1380.000,60.000 1380.000,50.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<polygon points="1380.000,60.000 1380.000,30.000 1397.500,29.689 1405.981,45.000" fill="#cb8d54"/>
+<polygon points="1380.000,60.000 1405.981,45.000 1415.000,60.000 1405.981,75.000" fill="#cb8d54"/>
+<polygon points="1380.000,60.000 1405.981,75.000 1397.500,90.311 1380.000,90.000" fill="#cb8d54"/>
+<polygon points="1380.000,60.000 1380.000,90.000 1362.500,90.311 1354.019,75.000" fill="#cb8d54"/>
+</g>
+<g>
+<!-- Archetype 12, Mask 63 -->
+<polygon points="1534.641,60.000 1517.321,90.000 1482.679,90.000 1465.359,60.000 1482.679,30.000 1517.321,30.000" fill="none" stroke="#ff00ff" stroke-width="0.5" stroke-dasharray="2,2"/>
+<line x1="1500.000" y1="60.000" x2="1500.000" y2="30.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="1500.000" y1="60.000" x2="1525.981" y2="45.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="1500.000" y1="60.000" x2="1525.981" y2="75.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="1500.000" y1="60.000" x2="1500.000" y2="90.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="1500.000" y1="60.000" x2="1474.019" y2="75.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<line x1="1500.000" y1="60.000" x2="1474.019" y2="45.000" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<circle cx="1500.000" cy="60.000" r="10.000" fill="#a26234"/>
+<path d="M 1500.000,44.000 Q 1500.000,60.000 1513.856,52.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 1513.856,52.000 Q 1500.000,60.000 1513.856,68.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 1513.856,68.000 Q 1500.000,60.000 1500.000,76.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 1500.000,76.000 Q 1500.000,60.000 1486.144,68.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 1486.144,68.000 Q 1500.000,60.000 1486.144,52.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<path d="M 1486.144,52.000 Q 1500.000,60.000 1500.000,44.000" fill="none" stroke="#a26234" stroke-width="20" stroke-linecap="round"/>
+<polygon points="1500.000,60.000 1500.000,30.000 1517.500,29.689 1525.981,45.000" fill="#a26234"/>
+<polygon points="1500.000,60.000 1525.981,45.000 1535.000,60.000 1525.981,75.000" fill="#a26234"/>
+<polygon points="1500.000,60.000 1525.981,75.000 1517.500,90.311 1500.000,90.000" fill="#a26234"/>
+<polygon points="1500.000,60.000 1500.000,90.000 1482.500,90.311 1474.019,75.000" fill="#a26234"/>
+<polygon points="1500.000,60.000 1474.019,75.000 1465.000,60.000 1474.019,45.000" fill="#a26234"/>
+<polygon points="1500.000,60.000 1474.019,45.000 1482.500,29.689 1500.000,30.000" fill="#a26234"/>
+<line x1="1500.000" y1="60.000" x2="1500.000" y2="30.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="1500.000" y1="60.000" x2="1525.981" y2="45.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="1500.000" y1="60.000" x2="1525.981" y2="75.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="1500.000" y1="60.000" x2="1500.000" y2="90.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="1500.000" y1="60.000" x2="1474.019" y2="75.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<line x1="1500.000" y1="60.000" x2="1474.019" y2="45.000" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<circle cx="1500.000" cy="60.000" r="6.000" fill="#cb8d54"/>
+<path d="M 1500.000,44.000 Q 1500.000,60.000 1513.856,52.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 1513.856,52.000 Q 1500.000,60.000 1513.856,68.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 1513.856,68.000 Q 1500.000,60.000 1500.000,76.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 1500.000,76.000 Q 1500.000,60.000 1486.144,68.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 1486.144,68.000 Q 1500.000,60.000 1486.144,52.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<path d="M 1486.144,52.000 Q 1500.000,60.000 1500.000,44.000" fill="none" stroke="#cb8d54" stroke-width="12" stroke-linecap="round"/>
+<polygon points="1500.000,60.000 1500.000,30.000 1517.500,29.689 1525.981,45.000" fill="#cb8d54"/>
+<polygon points="1500.000,60.000 1525.981,45.000 1535.000,60.000 1525.981,75.000" fill="#cb8d54"/>
+<polygon points="1500.000,60.000 1525.981,75.000 1517.500,90.311 1500.000,90.000" fill="#cb8d54"/>
+<polygon points="1500.000,60.000 1500.000,90.000 1482.500,90.311 1474.019,75.000" fill="#cb8d54"/>
+<polygon points="1500.000,60.000 1474.019,75.000 1465.000,60.000 1474.019,45.000" fill="#cb8d54"/>
+<polygon points="1500.000,60.000 1474.019,45.000 1482.500,29.689 1500.000,30.000" fill="#cb8d54"/>
+</g>
+</svg>

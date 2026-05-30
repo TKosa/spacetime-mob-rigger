@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="wood-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8B5A2B"/>
+      <stop offset="40%" stop-color="#a06b38"/>
+      <stop offset="100%" stop-color="#5C3A21"/>
+    </linearGradient>
+    <linearGradient id="rope-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#795548"/>
+      <stop offset="100%" stop-color="#3e2723"/>
+    </linearGradient>
+    <filter id="drop-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="1.5" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Shadow cast directly on the ground -->
+  <path d="M 0 24 Q 24 34 48 24 L 48 28 Q 24 38 0 28 Z" fill="#000000" opacity="0.2"/>
+
+  <!-- Support Ropes (Hanging lower in the middle) -->
+  <path d="M 0 14 Q 24 24 48 14" fill="none" stroke="url(#rope-grad)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 0 34 Q 24 44 48 34" fill="none" stroke="url(#rope-grad)" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Wooden Planks -->
+  <g filter="url(#drop-shadow)" stroke="#3e2723" stroke-width="0.8">
+    <rect x="4" y="15" width="4.5" height="17" fill="url(#wood-grad)" rx="1"/>
+    <rect x="10" y="16.5" width="4.5" height="16" fill="url(#wood-grad)" rx="1" transform="rotate(2 12 24)"/>
+    <rect x="16" y="17.5" width="4.5" height="17" fill="url(#wood-grad)" rx="1" transform="rotate(-3 18 24)"/>
+    <rect x="22" y="18" width="4.5" height="17" fill="url(#wood-grad)" rx="1"/>
+    <rect x="28" y="17.5" width="4.5" height="16" fill="url(#wood-grad)" rx="1" transform="rotate(4 30 24)"/>
+    <rect x="34" y="16.5" width="4.5" height="17" fill="url(#wood-grad)" rx="1" transform="rotate(-2 36 24)"/>
+    <rect x="40" y="15" width="4.5" height="17" fill="url(#wood-grad)" rx="1"/>
+  </g>
+
+  <!-- Side Rails (Rope handrails) -->
+  <path d="M 0 8 Q 24 16 48 8" fill="none" stroke="#6d4c41" stroke-width="1.8"/>
+  <path d="M 0 40 Q 24 48 48 40" fill="none" stroke="#6d4c41" stroke-width="1.8"/>
+
+  <!-- Vertical ropes connecting handrail to base rope -->
+  <g stroke="#4e342e" stroke-width="1.2" opacity="0.9">
+    <line x1="6" y1="10" x2="6" y2="15.5"/>
+    <line x1="18" y1="13" x2="18" y2="18"/>
+    <line x1="30" y1="13" x2="30" y2="18"/>
+    <line x1="42" y1="10" x2="42" y2="15.5"/>
+
+    <line x1="6" y1="40" x2="6" y2="34.5"/>
+    <line x1="18" y1="44" x2="18" y2="38.5"/>
+    <line x1="30" y1="44" x2="30" y2="38.5"/>
+    <line x1="42" y1="40" x2="42" y2="34.5"/>
+  </g>
+
+  <!-- Wooden Posts at the edges -->
+  <g fill="#5d4037" stroke="#3e2723" stroke-width="1.5">
+    <circle cx="2" cy="14" r="2.5"/>
+    <circle cx="2" cy="34" r="2.5"/>
+    <circle cx="46" cy="14" r="2.5"/>
+    <circle cx="46" cy="34" r="2.5"/>
+  </g>
+</svg>

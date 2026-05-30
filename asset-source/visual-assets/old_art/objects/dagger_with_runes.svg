@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="260" viewBox="0 0 200 300">
+  <defs>
+    <linearGradient id="bladeLeft" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#bae6fd" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="bladeRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0c4a6e" />
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="50%" stop-color="#ca8a04" />
+      <stop offset="100%" stop-color="#713f12" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <!-- Grip/Handle -->
+  <path d="M 90 195 L 110 195 L 105 260 L 95 260 Z" fill="#451a03" />
+  <!-- Blade Left Side -->
+  <path d="M 100 20 L 100 180 L 75 170 L 85 60 Z" fill="url(#bladeLeft)" transform="translate(0 22.61136325101438)" />
+  <!-- Blade Right Side -->
+  <path d="M 100 20 L 115 60 L 125 170 L 100 180 Z" fill="url(#bladeRight)" transform="translate(0 22.61136325101438)" />
+  <!-- Glowing Runes on Blade -->
+  <g stroke="#e0f2fe" stroke-width="2" fill="none" filter="url(#glow)" transform="translate(0 22.61136325101438)">
+    <path d="M 100 70 L 95 85 L 100 90 L 100 100" />
+    <path d="M 100 115 L 105 125 L 95 135 L 100 145" />
+    <path d="M 100 160 L 98 170" />
+  </g>
+  <!-- Crossguard Base -->
+  <path d="M 50 165 L 150 165 L 130 190 L 110 185 L 100 195 L 90 185 L 70 190 Z" fill="#1e293b" transform="translate(0 22.61136325101438)" />
+  <!-- Crossguard Gold Trim -->
+  <path d="M 45 160 L 155 160 L 135 185 L 115 180 L 100 190 L 85 180 L 65 185 Z" fill="url(#goldTrim)" transform="translate(0 22.61136325101438)" />
+  <path d="M 55 165 L 145 165 L 130 180 L 110 175 L 100 185 L 90 175 L 70 180 Z" fill="#451a03" opacity="0.5" transform="translate(0 22.61136325101438)" />
+  <!-- Grip Leather Wrap (Criss-cross lines) -->
+  <g stroke="#78350f" stroke-width="2">
+    <line x1="90" y1="210" x2="110" y2="220" />
+    <line x1="90" y1="220" x2="110" y2="230" />
+    <line x1="90" y1="230" x2="110" y2="240" />
+    <line x1="90" y1="240" x2="108" y2="250" />
+    <line x1="110" y1="210" x2="90" y2="220" />
+    <line x1="110" y1="220" x2="90" y2="230" />
+    <line x1="110" y1="230" x2="90" y2="240" />
+    <line x1="110" y1="240" x2="92" y2="250" />
+  </g>
+  <!-- Pommel -->
+  <path d="M 85 260 L 115 260 L 120 280 L 100 295 L 80 280 Z" fill="url(#goldTrim)" />
+  <!-- Pommel Gem -->
+  <circle cx="100" cy="275" r="8" fill="#0284c7" />
+  <circle cx="98" cy="273" r="3" fill="#bae6fd" />
+</svg>

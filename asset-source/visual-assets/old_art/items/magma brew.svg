@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -10 100 115" class="w-[90%] h-[90%] drop-shadow-[0_20px_20px_rgba(0,0,0,0.8)] transition-transform duration-700 ease-out group-hover:scale-110">
+  <defs>
+    <filter id="magmaGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <linearGradient id="magmaLiquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fcd34d" />
+      <stop offset="40%" stop-color="#ea580c" />
+      <stop offset="100%" stop-color="#7f1d1d" />
+    </linearGradient>
+  </defs>
+  <!-- Lava Core -->
+  <polygon points="31,50 69,50 82,92 18,92" fill="url(#magmaLiquid)" />
+  <ellipse cx="50" cy="50" rx="19" ry="3" fill="#fef08a" />
+  <!-- Inner Core Glow -->
+  <polygon points="31,50 69,50 82,92 18,92" fill="#f97316" filter="url(#magmaGlow)" opacity="0.5">
+    <animate attributeName="opacity" values="0.3;0.7;0.3" dur="2.5s" repeatCount="indefinite" />
+  </polygon>
+  <!-- Rising Magma Blobs -->
+  <circle cx="40" cy="85" r="4" fill="#fef08a" filter="url(#magmaGlow)">
+    <animate attributeName="cy" values="90;50" dur="2s" repeatCount="indefinite" />
+    <animate attributeName="r" values="4;2" dur="2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="1;0" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="60" cy="75" r="5" fill="#fde047" filter="url(#magmaGlow)">
+    <animate attributeName="cy" values="90;50" dur="3s" repeatCount="indefinite" />
+    <animate attributeName="r" values="5;3" dur="3s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="1;0" dur="3s" repeatCount="indefinite" />
+  </circle>
+  <!-- Thick Heavy Glass Trapezoid -->
+  <polygon points="40,25 60,25 85,95 15,95" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.4)" stroke-width="3" stroke-linejoin="round" />
+  <polygon points="40,25 50,25 50,95 15,95" fill="rgba(255,255,255,0.1)" />
+  <!-- Iron Constraints / Bands -->
+  <polygon points="32,45 68,45 70,52 30,52" fill="#0f172a" />
+  <polygon points="25,65 75,65 77,72 23,72" fill="#0f172a" />
+  <!-- Rivets -->
+  <circle cx="35" cy="48.5" r="1.5" fill="#94a3b8" />
+  <circle cx="50" cy="48.5" r="1.5" fill="#94a3b8" />
+  <circle cx="65" cy="48.5" r="1.5" fill="#94a3b8" />
+  <circle cx="28" cy="68.5" r="1.5" fill="#94a3b8" />
+  <circle cx="50" cy="68.5" r="1.5" fill="#94a3b8" />
+  <circle cx="72" cy="68.5" r="1.5" fill="#94a3b8" />
+  <!-- Neck and Obsidian Stopper -->
+  <rect x="42" y="10" width="16" height="15" fill="#1c1917" />
+  <polygon points="38,0 62,0 60,10 40,10" fill="#292524" />
+  <rect x="38" y="-5" width="24" height="5" fill="#451a03" />
+</svg>

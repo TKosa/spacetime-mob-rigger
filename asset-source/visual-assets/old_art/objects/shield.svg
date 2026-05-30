@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="260" viewBox="0 0 200 300">
+  <defs>
+    <linearGradient id="shieldSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1" />
+      <stop offset="40%" stop-color="#94a3b8" />
+      <stop offset="60%" stop-color="#475569" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="shieldGold" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ca8a04" />
+      <stop offset="50%" stop-color="#fef08a" />
+      <stop offset="100%" stop-color="#854d0e" />
+    </linearGradient>
+    <radialGradient id="shieldCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c026d3" />
+      <stop offset="70%" stop-color="#701a75" />
+      <stop offset="100%" stop-color="#4a044e" />
+    </radialGradient>
+    <radialGradient id="magicPulse" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e879f9" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#86198f" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <!-- Outer Steel Rim -->
+  <path d="M 100 20 L 170 50 L 160 150 C 140 230, 100 280, 100 280 C 100 280, 60 230, 40 150 L 30 50 Z" fill="url(#shieldSteel)" />
+  <!-- Bevel/Depth for Steel -->
+  <path d="M 100 20 L 170 50 L 160 150 C 140 230, 100 280, 100 280 L 100 20 Z" fill="#ffffff" opacity="0.15" />
+  <!-- Inner Gold Trim -->
+  <path d="M 100 35 L 155 60 L 145 145 C 130 210, 100 255, 100 255 C 100 255, 70 210, 55 145 L 45 60 Z" fill="url(#shieldGold)" />
+  <path d="M 100 35 L 155 60 L 145 145 C 130 210, 100 255, 100 255 L 100 35 Z" fill="#ffffff" opacity="0.3" />
+  <!-- Purple Magic Core -->
+  <path d="M 100 50 L 140 70 L 130 140 C 120 190, 100 230, 100 230 C 100 230, 80 190, 70 140 L 60 70 Z" fill="url(#shieldCore)" />
+  <!-- Center Emblem (Magical Star/Eye) -->
+  <g transform="translate(100, 130)">
+    <!-- Outer ring -->
+    <circle cx="0" cy="0" r="30" stroke="url(#shieldGold)" stroke-width="4" fill="none" />
+    <!-- Inner Star -->
+    <path d="M 0 -20 L 5 -5 L 20 0 L 5 5 L 0 20 L -5 5 L -20 0 L -5 -5 Z" fill="#fef08a" filter="url(#glow)" />
+    <path d="M 0 -20 L 5 -5 L 20 0 L 5 5 L 0 20 L -5 5 L -20 0 L -5 -5 Z" fill="#ffffff" />
+    <!-- Core Gem -->
+    <circle cx="0" cy="0" r="6" fill="#c026d3" />
+  </g>
+  <!-- Shield Rivets (Steel on Gold Trim) -->
+  <g fill="#cbd5e1">
+    <circle cx="100" cy="42" r="3" />
+    <circle cx="58" cy="70" r="3" />
+    <circle cx="142" cy="70" r="3" />
+    <circle cx="63" cy="110" r="3" />
+    <circle cx="137" cy="110" r="3" />
+    <circle cx="70" cy="160" r="3" />
+    <circle cx="130" cy="160" r="3" />
+    <circle cx="85" cy="210" r="3" />
+    <circle cx="115" cy="210" r="3" />
+  </g>
+  <!-- Top Highlight -->
+  <path d="M 100 20 L 170 50 L 165 80 L 100 50 Z" fill="#ffffff" opacity="0.3" />
+</svg>

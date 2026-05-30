@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+                  <defs>
+                    <linearGradient id="vtRock" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#334155"/><stop offset="100%" stop-color="#020617"/></linearGradient>
+                    <filter id="vtGlow"><feGaussianBlur stdDeviation="2.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+                  </defs>
+                  <!-- Craggy Base -->
+                  <polygon points="35,10 70,15 85,45 80,80 45,90 15,70 10,40" fill="url(#vtRock)" stroke="#0f172a" stroke-width="3" stroke-linejoin="round"/>
+                  <!-- Facets -->
+                  <polygon points="35,10 70,15 55,45 25,40" fill="#475569" opacity="0.4"/>
+                  <polygon points="70,15 85,45 65,65 55,45" fill="#1e293b" opacity="0.6"/>
+                  <polygon points="85,45 80,80 50,65 65,65" fill="#0f172a" opacity="0.8"/>
+                  <!-- Bleeding Void Veins -->
+                  <g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#vtGlow)">
+                    <polyline points="15,40 30,50 50,65 70,60 80,80" stroke="#a855f7" stroke-width="3" opacity="0.7"/>
+                    <polyline points="35,10 40,35 30,50" stroke="#c084fc" stroke-width="2"/>
+                    <polyline points="70,15 60,35 65,65" stroke="#d8b4fe" stroke-width="2"/>
+                    <!-- Flowing Energy Animation -->
+                    <polyline points="15,40 30,50 50,65 70,60 80,80" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="20 40">
+                      <animate attributeName="stroke-dashoffset" values="60; 0" dur="2s" repeatCount="indefinite" calcMode="linear"/>
+                    </polyline>
+                  </g>
+                  <!-- Glowing Nodes -->
+                  <circle cx="30" cy="50" r="3" fill="#e879f9" filter="url(#vtGlow)"/>
+                  <circle cx="50" cy="65" r="4" fill="#fdf4ff" filter="url(#vtGlow)">
+                     <animate attributeName="r" values="3; 5; 3" dur="1.5s" repeatCount="indefinite"/>
+                  </circle>
+                  <circle cx="70" cy="60" r="2.5" fill="#e879f9" filter="url(#vtGlow)"/>
+                </svg>

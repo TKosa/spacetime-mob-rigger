@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Mob Rig Editor</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 16px;
+      background: #0e1013;
+      color: #e0e7ff;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    h1 { font-size: 1.2rem; margin: 0 0 8px; }
+    p.hint { font-size: 0.8rem; color: #94a3b8; margin: 0 0 16px; }
+    .help-fab {
+      position: fixed;
+      top: 12px;
+      right: 12px;
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid #3b4759;
+      background: #1e2633;
+      color: #e2e8f0;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      z-index: 30;
+    }
+    .help-fab:hover { background: #2a3546; }
+    .help-overlay {
+      position: fixed;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background: rgba(4, 8, 15, 0.7);
+      z-index: 40;
+      padding: 18px;
+      box-sizing: border-box;
+    }
+    .help-overlay.open { display: flex; }
+    .help-modal {
+      width: min(840px, 100%);
+      max-height: 88vh;
+      overflow: auto;
+      background: #111827;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 16px 18px;
+      box-sizing: border-box;
+    }
+    .help-modal h2 {
+      margin: 0 0 12px;
+      font-size: 1rem;
+      color: #f8fafc;
+    }
+    .help-modal h3 {
+      margin: 14px 0 6px;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+    }
+    .help-modal ul {
+      margin: 0;
+      padding-left: 18px;
+      color: #cbd5e1;
+      font-size: 0.86rem;
+      line-height: 1.45;
+    }
+    .help-modal .help-actions {
+      margin-top: 14px;
+      display: flex;
+      justify-content: flex-end;
+    }
+    .help-modal .help-actions button {
+      background: #1e2633;
+      color: #e0e7ff;
+      border: 1px solid #3b4759;
+      padding: 5px 10px;
+      font-size: 0.85rem;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .help-modal .help-actions button:hover { background: #2a3546; }
+    .tool-hint {
+      margin: 0 0 16px;
+      padding: 6px 10px;
+      border: 1px solid #2c3240;
+      border-radius: 4px;
+      background: #161b22;
+      color: #94a3b8;
+      font-size: 0.78rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 200px repeat(8, 210px);
+      gap: 4px;
+      align-items: center;
+    }
+    .row-label {
+      font-size: 0.78rem;
+      color: #cbd5e1;
+      padding-right: 8px;
+      text-align: right;
+      line-height: 1.2;
+    }
+    .row-label .mob { font-weight: 700; color: #e0e7ff; }
+    .row-label .meta { font-size: 0.7rem; color: #94a3b8; }
+    .col-header {
+      font-size: 0.7rem;
+      color: #6b7280;
+      text-align: center;
+    }
+    canvas {
+      background: #1d222c;
+      border: 1px solid #2c3240;
+      display: block;
+      margin: 0 auto;
+    }
+    .controls {
+      margin-bottom: 16px;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .controls label { font-size: 0.85rem; color: #cbd5e1; }
+    .controls input[type=range] { width: 240px; }
+    .controls button {
+      background: #1e2633;
+      color: #e0e7ff;
+      border: 1px solid #3b4759;
+      padding: 4px 10px;
+      font-size: 0.85rem;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .controls button:hover { background: #2a3546; }
+    .controls button.active { background: #facc15; color: #0e1013; border-color: #fde68a; }
+    .controls button.active:hover { background: #fde68a; }
+    #poser-canvas {
+      cursor: grab;
+      background: #1d222c;
+      border: 1px solid #2c3240;
+    }
+    #poser-canvas.dragging { cursor: grabbing; }
+    #poser-canvas.has-deltas {
+      border-color: #facc15;
+      box-shadow: 0 0 0 1px rgba(250, 204, 21, 0.35);
+    }
+    .poser-stage {
+      width: 100%;
+      max-width: 1024px;
+      margin: 0 auto;
+    }
+    .poser-compare-row {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .poser-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      align-items: center;
+    }
+    .poser-panel .label {
+      font-size: 0.8rem;
+      color: #94a3b8;
+    }
+    .poser-canvas-heading {
+      margin: 0 0 6px;
+      font-size: 1rem;
+      color: #f1f5f9;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .poser-stage #poser-canvas { margin: 0; }
+    #poser-before-canvas { cursor: default; }
+    .poser-status {
+      font-size: 0.9rem;
+      color: #e0e7ff;
+      margin-top: 10px;
+      padding: 8px 12px;
+      background: #161b22;
+      border: 1px solid #2c3240;
+      border-radius: 4px;
+      font-family: ui-monospace, monospace;
+      min-height: 1.4em;
+      box-sizing: border-box;
+      width: 100%;
+    }
+    .poser-status.empty { color: #64748b; }
+    .poser-timeline {
+      margin-top: 14px;
+      padding: 10px 12px;
+      background: #161b22;
+      border: 1px solid #2c3240;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+    .poser-timeline .timeline-controls {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+      font-size: 0.82rem;
+      color: #cbd5e1;
+    }
+    .poser-timeline .timeline-controls select,
+    .poser-timeline .timeline-controls input[type="number"],
+    .poser-timeline .timeline-controls input[type="text"] {
+      background: #0e1013;
+      color: #e2e8f0;
+      border: 1px solid #3b4759;
+      border-radius: 3px;
+      padding: 2px 4px;
+    }
+    .poser-timeline .timeline-controls button {
+      background: #1e2633;
+      color: #e0e7ff;
+      border: 1px solid #3b4759;
+      padding: 3px 9px;
+      font-size: 0.82rem;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+    .poser-timeline .timeline-controls button:hover { background: #2a3546; }
+    .poser-timeline .timeline-controls button:disabled { opacity: 0.4; cursor: default; }
+    .poser-timeline .timeline-hint {
+      color: #64748b;
+      font-size: 0.76rem;
+      margin-left: auto;
+    }
+    .poser-timeline .timeline-clip-label {
+      color: #cbd5e1;
+      font-size: 0.78rem;
+      padding: 2px 6px;
+      background: #0e1013;
+      border: 1px solid #2c3240;
+      border-radius: 3px;
+      font-family: ui-monospace, monospace;
+    }
+    #poser-timeline-canvas {
+      display: block;
+      width: 100%;
+      height: 72px;
+      background: #0e1013;
+      border: 1px solid #2c3240;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+    .poser-toolbar {
+      gap: 14px;
+    }
+    .poser-group {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+      padding: 2px 10px;
+      border-left: 1px solid #2c3240;
+    }
+    .poser-group:first-child { border-left: none; padding-left: 0; }
+    .poser-group-heading {
+      color: #94a3b8;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin: 0;
+    }
+    .poser-group-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .poser-group-label {
+      color: #94a3b8;
+      font-size: 0.78rem;
+      margin-right: 2px;
+    }
+    .poser-row-heading {
+      color: #94a3b8;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin: 8px 0 4px;
+    }
+    .poser-popover-wrapper {
+      position: relative;
+    }
+    .poser-popover {
+      display: none;
+      position: absolute;
+      z-index: 20;
+      top: 28px;
+      left: 0;
+      min-width: 220px;
+      background: #161b22;
+      border: 1px solid #3b4759;
+      border-radius: 6px;
+      padding: 8px;
+      flex-direction: column;
+      gap: 6px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    }
+    .poser-popover.open { display: flex; }
+    .poser-popover label {
+      color: #cbd5e1;
+      font-size: 0.84rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .poser-popover button {
+      background: #1e2633;
+      color: #e0e7ff;
+      border: 1px solid #3b4759;
+      padding: 4px 10px;
+      font-size: 0.84rem;
+      border-radius: 3px;
+      cursor: pointer;
+      text-align: left;
+    }
+    .poser-popover button:hover { background: #2a3546; }
+    .poser-popover hr {
+      border: none;
+      border-top: 1px solid #2c3240;
+      margin: 2px 0;
+    }
+    .poser-group { position: relative; }
+    .poser-status { margin-top: 6px; }
+    .kf-inspector {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin: 0 0 8px;
+      padding: 6px 10px;
+      background: #1a2030;
+      border: 1px solid #3b4759;
+      border-left: 3px solid #fbbf24;
+      border-radius: 3px;
+      font-size: 0.82rem;
+      color: #cbd5e1;
+    }
+    .kf-inspector[hidden] { display: none; }
+    .kf-inspector-title {
+      color: #fde68a;
+      font-family: ui-monospace, monospace;
+      font-weight: 600;
+    }
+    .kf-inspector input[type="number"],
+    .kf-inspector input[type="text"] {
+      background: #0e1013;
+      color: #e2e8f0;
+      border: 1px solid #3b4759;
+      border-radius: 3px;
+      padding: 2px 4px;
+    }
+    .kf-inspector input[type="number"] { width: 72px; }
+    .kf-inspector button {
+      background: #1e2633;
+      color: #e0e7ff;
+      border: 1px solid #3b4759;
+      padding: 3px 9px;
+      font-size: 0.82rem;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+    .kf-inspector button:hover { background: #2a3546; }
+    .kf-inspector button.danger {
+      border-color: #7f1d1d;
+      color: #fecaca;
+    }
+    .kf-inspector button.danger:hover { background: #4c1d1d; }
+  </style>
+</head>
+<body>
+  <button id="help-fab" class="help-fab" title="Help">?</button>
+  <h1>Mob Rig Editor</h1>
+  <p class="tool-hint">Sheet preview removed. This tool is now focused on rig/animation editing.</p>
+  <section id="view-poser">
+    <p class="hint">Left-drag = rotate (Shift snaps 5&deg;) &middot; Alt-drag = pitch &middot; middle-drag = translate &middot; Space = play &middot; <kbd>?</kbd> for everything else.</p>
+    <div class="controls poser-toolbar">
+      <div class="poser-group">
+        <h3 class="poser-group-heading">Subject</h3>
+        <div class="poser-group-row">
+          <label>Mob <select id="poser-mob-select"></select></label>
+          <label>Facing <select id="poser-facing-select"></select></label>
+          <label>Action <select id="poser-action-select">
+            <option value="idle">idle</option>
+            <option value="moving">moving</option>
+          </select></label>
+        </div>
+      </div>
+      <div class="poser-group">
+        <h3 class="poser-group-heading">Playback</h3>
+        <div class="poser-group-row">
+          <label>Speed <input type="range" id="poser-speed" min="0.1" max="1" step="0.05" value="1" /> <span id="poser-speed-label">1.00×</span></label>
+        </div>
+      </div>
+      <div class="poser-group">
+        <h3 class="poser-group-heading">Edit</h3>
+        <div class="poser-group-row">
+          <button id="poser-undo" title="Ctrl/Cmd+Z">Undo</button>
+          <button id="poser-redo" title="Ctrl/Cmd+Shift+Z or Ctrl/Cmd+Y">Redo</button>
+          <button id="poser-reset" title="Clear user deltas (does not touch the clip)">Revert edits</button>
+        </div>
+      </div>
+      <div class="poser-group">
+        <h3 class="poser-group-heading">Topology</h3>
+        <div class="poser-group-row">
+          <button id="poser-topology-add-joint" title="Toggle: click a part to add a child joint at the cursor">Add joint</button>
+          <button id="poser-topology-remove-joint" title="Toggle: click a joint to remove it (children re-parent to its parent)">Remove joint</button>
+        </div>
+      </div>
+      <div class="poser-group">
+        <h3 class="poser-group-heading">View</h3>
+        <div class="poser-group-row">
+          <button class="poser-popover-trigger" id="poser-view-menu-btn" aria-haspopup="true" aria-expanded="false">Overlays &#9662;</button>
+          <div id="poser-view-menu" class="poser-popover" role="menu" aria-hidden="true">
+            <label><input type="checkbox" id="poser-show-joints" checked /> Show joint handles</label>
+            <label><input type="checkbox" id="poser-show-bones" checked /> Show bones</label>
+            <label><input type="checkbox" id="poser-show-joint-labels" /> Show joint labels</label>
+            <label><input type="checkbox" id="poser-show-depth" /> Show part depth</label>
+            <label><input type="checkbox" id="poser-show-axis" checked /> Show axis gizmo</label>
+            <label title="Ghost silhouettes of the pose 0.1 before and after the current phase"><input type="checkbox" id="poser-show-onion" /> Onion skin</label>
+            <label><input type="checkbox" id="poser-compare" /> Side-by-side compare</label>
+          </div>
+        </div>
+      </div>
+      <div class="poser-group">
+        <h3 class="poser-group-heading">Data</h3>
+        <div class="poser-group-row">
+          <button class="poser-popover-trigger" id="poser-data-menu-btn" aria-haspopup="true" aria-expanded="false">Import / Export &#9662;</button>
+          <div id="poser-data-menu" class="poser-popover" role="menu" aria-hidden="true">
+            <button id="poser-copy-json">Pose: Copy JSON</button>
+            <button id="poser-copy-ts">Pose: Copy TS snippet</button>
+            <button id="poser-import-json">Pose: Import JSON</button>
+            <hr />
+            <button id="poser-copy-clip-json">Action Clip: Copy JSON</button>
+            <button id="poser-import-clip-json">Action Clip: Import JSON</button>
+            <hr />
+            <button id="poser-reset-clips" title="Drop saved clips and restore the bundled defaults">Reset clips to defaults</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="poser-stage">
+      <div class="poser-compare-row">
+        <div id="poser-before-panel" class="poser-panel" style="display:none">
+          <div class="label">Before (base)</div>
+          <canvas id="poser-before-canvas" width="480" height="480"></canvas>
+        </div>
+        <div class="poser-panel">
+          <h2 id="poser-canvas-heading" class="poser-canvas-heading">Mob</h2>
+          <canvas id="poser-canvas" width="480" height="480"></canvas>
+        </div>
+      </div>
+      <div id="poser-status" class="poser-status empty">No part grabbed</div>
+      <div class="poser-timeline">
+        <h3 class="poser-row-heading">Timeline</h3>
+        <div class="timeline-controls">
+          <button id="poser-timeline-play" title="Toggle playback (Space)">Play</button>
+          <label>Cursor t <input id="poser-timeline-time" type="number" min="0" max="1" step="0.001" value="0.000" /></label>
+          <label>Pose <select id="poser-timeline-kf-pick"><option value="">(none)</option></select></label>
+          <label>New pose name <input id="poser-new-pose-name" type="text" placeholder="Pose name" /></label>
+          <button id="poser-add-pose" title="Save the current composed pose to the pose library">Add pose</button>
+          <button id="poser-timeline-kf-lib-delete" disabled title="Remove the selected pose from the library. Existing timeline keyframes keep their copied pose.">Delete pose</button>
+          <button id="poser-timeline-add" title="Add a new timeline keyframe from the selected pose at the current playhead">Add keyframe from pose</button>
+          <span class="timeline-hint">Pose dropdown selects a pose &middot; Add keyframe creates a timeline instance &middot; Click marker = select &middot; drag = scrub &middot; Space play</span>
+        </div>
+        <h3 class="poser-row-heading kf-inspector-row-heading" id="poser-kf-inspector-heading" hidden>Selected keyframe</h3>
+        <div class="kf-inspector" id="poser-kf-inspector" hidden>
+          <span class="kf-inspector-title" id="poser-kf-inspector-title">Keyframe</span>
+          <label>t <input id="poser-timeline-kf-time" type="number" min="0" max="1" step="0.001" /></label>
+          <button id="poser-timeline-kf-update" title="Replace only the selected timeline keyframe from the current live rig pose">Replace pose from current rig</button>
+          <button id="poser-timeline-kf-duplicate" title="Duplicate selected keyframe at the current phase (D)">Duplicate</button>
+          <button id="poser-timeline-kf-mirror" title="Swap left ↔ right in the selected keyframe's pose (M)">Mirror L↔R</button>
+          <button id="poser-timeline-kf-delete" title="Remove selected keyframe (Del)" class="danger">Delete</button>
+        </div>
+        <canvas id="poser-timeline-canvas" width="960" height="72"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <div id="help-overlay" class="help-overlay" aria-hidden="true">
+    <div class="help-modal" role="dialog" aria-modal="true" aria-labelledby="help-title">
+      <h2 id="help-title">Mob Rig Editor Help</h2>
+
+      <h3>Poser &mdash; pose canvas</h3>
+      <ul>
+        <li><strong>Left-drag</strong> part/joint: rotate around joint (screen-Z).</li>
+        <li><strong>Alt + drag</strong>: edit joint pitch (body-X, forward/back swing).</li>
+        <li><strong>Shift</strong> during rotate/pitch: snaps to 5&deg; increments.</li>
+        <li><strong>Middle-click drag</strong>: translate that part's joint (x/y offset).</li>
+        <li><strong>Double-click</strong> joint: reset that joint's rotation / pitch / offset deltas.</li>
+        <li>Yellow canvas border appears whenever user deltas are non-zero on top of the clip.</li>
+      </ul>
+
+      <h3>Poser &mdash; timeline &amp; keyframes</h3>
+      <ul>
+        <li>The strip below the canvas is the current action's <strong>RigClip</strong> (selected via the Action dropdown above the canvas): diamond markers are timeline keyframe instances on the phase axis [0, 1], red triangle is the playhead at the current phase.</li>
+        <li>Poses live in a per-action <strong>pose library</strong>. Timeline markers are concrete keyframe instances copied from a pose.</li>
+        <li><strong>Pose dropdown</strong> (timeline row): selects the pose used by <strong>Add keyframe from pose</strong> and for loading into the editor.</li>
+        <li><strong>New pose name</strong> + <strong>Add pose</strong>: saves the current composed pose into the pose library.</li>
+        <li><strong>Add keyframe from pose</strong>: creates a new timeline keyframe from the selected pose at the current playhead.</li>
+        <li><strong>Delete pose</strong>: removes the selected pose. Existing timeline keyframes keep their copied pose.</li>
+        <li><strong>Click marker</strong>: select it and jump the playhead to its t.</li>
+        <li><strong>Click empty strip</strong>: seek the playhead to that phase.</li>
+        <li><strong>Replace pose from current rig</strong>: replaces only the selected timeline keyframe from the live rig. If its pose is shared, a new pose entry is forked automatically so other keyframes stay unchanged.</li>
+        <li><strong>Duplicate</strong>: clones the selected keyframe's pose at the current phase.</li>
+        <li><strong>Delete</strong>: removes the selected keyframe.</li>
+        <li><strong>Mirror L&harr;R</strong>: reflects the selected keyframe across the sagittal plane (swaps left/right joint values; negates body-x offsets and screen-z rotations; body-x pitch unchanged). Turns symmetric walks into a 2-keyframe job.</li>
+        <li>Selecting a marker reveals the <strong>Keyframe inspector</strong> below the timeline controls: it shows the keyframe's pose label, an editable <em>t</em> input for precise time placement, and per-keyframe action buttons (Replace pose from current rig, Duplicate, Mirror L↔R, Delete).</li>
+      </ul>
+
+      <h3>Poser &mdash; playback</h3>
+      <ul>
+        <li><strong>Play / Pause</strong> (timeline): advances the phase continuously. <em>Space</em> toggles.</li>
+        <li>Drag the timeline strip's empty area to scrub the phase manually (or click a marker to jump to its t).</li>
+        <li><strong>Playback speed</strong> controls the tick rate.</li>
+      </ul>
+
+      <h3>Keyboard Shortcuts (Poser)</h3>
+      <ul>
+        <li><strong>Ctrl/Cmd + Z</strong> &mdash; Undo (covers pose deltas <em>and</em> clip edits)</li>
+        <li><strong>Ctrl/Cmd + Shift + Z</strong> or <strong>Ctrl/Cmd + Y</strong> &mdash; Redo</li>
+        <li><strong>Space</strong> &mdash; Play / Pause</li>
+        <li><strong>Del</strong> / <strong>Backspace</strong> &mdash; Delete selected keyframe</li>
+        <li><strong>D</strong> &mdash; Duplicate selected keyframe at current phase</li>
+        <li><strong>M</strong> &mdash; Mirror selected keyframe (L&harr;R)</li>
+        <li><strong>N</strong> / <strong>P</strong> &mdash; Jump to next / previous keyframe</li>
+      </ul>
+
+      <h3>Import / Export</h3>
+      <ul>
+        <li><strong>Copy pose JSON</strong>: exports only the current user deltas (rotations / pitches / offsets / rootOffset + phase).</li>
+        <li><strong>Copy TS snippet</strong>: same pose delta as a drop-in TypeScript object.</li>
+        <li><strong>Import pose JSON</strong>: loads user deltas from a pasted JSON payload.</li>
+        <li><strong>Copy action clip JSON</strong>: exports the current action's full RigClip (all keyframes with labels).</li>
+        <li><strong>Import action clip JSON</strong>: replaces the current action's RigClip.</li>
+        <li><strong>Clear user deltas</strong>: resets rotations / pitches / offsets / rootOffset to zero (does not touch the clip).</li>
+      </ul>
+
+      <h3>Debug overlays</h3>
+      <ul>
+        <li><strong>Show joint handles</strong>: selectable joint dots.</li>
+        <li><strong>Show bones</strong>: parent-child bone lines.</li>
+        <li><strong>Show joint labels</strong>: displays joint IDs next to each dot.</li>
+        <li><strong>Show part depth</strong>: displays the projected depth value above each part.</li>
+        <li><strong>Show axis gizmo</strong>: red / green / blue axis cue at the active joint.</li>
+        <li><strong>Onion skin</strong>: ghost silhouettes of the clip at t&minus;0.1 and t+0.1 behind the live pose, for continuity checks.</li>
+        <li><strong>Side-by-side compare</strong>: shows the unmodified base clip pose next to the posed canvas.</li>
+      </ul>
+
+      <div class="help-actions">
+        <button id="help-close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/renderer/mobVisuals/rigged_mobs/rigs/_poser.ts"></script>
+  <script>
+    (function () {
+      const helpFab = document.getElementById('help-fab');
+      const helpOverlay = document.getElementById('help-overlay');
+      const helpClose = document.getElementById('help-close');
+      const openHelp = () => {
+        if (!helpOverlay) return;
+        helpOverlay.classList.add('open');
+        helpOverlay.setAttribute('aria-hidden', 'false');
+      };
+      const closeHelp = () => {
+        if (!helpOverlay) return;
+        helpOverlay.classList.remove('open');
+        helpOverlay.setAttribute('aria-hidden', 'true');
+      };
+      if (helpFab) helpFab.addEventListener('click', openHelp);
+      if (helpClose) helpClose.addEventListener('click', closeHelp);
+      if (helpOverlay) {
+        helpOverlay.addEventListener('click', (ev) => {
+          if (ev.target === helpOverlay) closeHelp();
+        });
+      }
+      window.addEventListener('keydown', (ev) => {
+        if (ev.key === 'Escape') closeHelp();
+      });
+
+    })();
+  </script>
+</body>
+</html>

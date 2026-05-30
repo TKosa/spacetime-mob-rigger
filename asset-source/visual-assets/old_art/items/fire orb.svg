@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250">
+  <style>
+    /* Base Keyframes */
+    @keyframes magic-twinkle {
+      0%, 100% { opacity: 0.2; transform: scale(0.7) rotate(0deg); }
+      50% { opacity: 1; transform: scale(1.2) rotate(15deg); }
+    }
+    @keyframes magic-swirl {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      50% { transform: rotate(3deg) scale(1.03); }
+    }
+    @keyframes unified-sway {
+      0%, 100% { transform: skewX(-4deg) rotate(-2deg); }
+      50% { transform: skewX(4deg) rotate(2deg); }
+    }
+    @keyframes subtle-flicker {
+      0%, 100% { transform: scaleY(0.95) scaleX(1.02); filter: brightness(0.95); }
+      50% { transform: scaleY(1.05) scaleX(0.98); filter: brightness(1.1); }
+    }
+    @keyframes spark-rise {
+      0% { transform: translateY(0) scale(1); opacity: 0; }
+      20% { opacity: 1; }
+      100% { transform: translateY(-25px) scale(0.3); opacity: 0; }
+    }
+
+    /* Animation Classes */
+    .asset-shadow { filter: drop-shadow(0 15px 10px rgba(0,0,0,0.4)); }
+    .anim-swirl { animation: magic-swirl 8s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+    .anim-swirl-rev { animation: magic-swirl 10s ease-in-out infinite reverse; transform-origin: center; transform-box: fill-box; }
+    .anim-fire-sway { animation: unified-sway 4s ease-in-out infinite; transform-origin: center bottom; transform-box: fill-box; }
+    .anim-fire-flicker-1 { animation: subtle-flicker 1.8s ease-in-out infinite alternate; transform-origin: center bottom; transform-box: fill-box; }
+    .anim-fire-flicker-2 { animation: subtle-flicker 2.2s ease-in-out infinite alternate-reverse; transform-origin: center bottom; transform-box: fill-box; }
+    .anim-fire-flicker-3 { animation: subtle-flicker 1.5s ease-in-out infinite alternate; transform-origin: center bottom; transform-box: fill-box; }
+    .anim-spark-a { animation: spark-rise 2.5s ease-in infinite; transform-origin: center; transform-box: fill-box; }
+    .anim-spark-b { animation: spark-rise 3s ease-in infinite 0.8s; transform-origin: center; transform-box: fill-box; }
+    .anim-spark-c { animation: spark-rise 2.2s ease-in infinite 1.5s; transform-origin: center; transform-box: fill-box; }
+    .anim-twinkle-1 { animation: magic-twinkle 3s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+    .anim-twinkle-2 { animation: magic-twinkle 4s ease-in-out infinite 1.5s; transform-origin: center; transform-box: fill-box; }
+    .anim-twinkle-3 { animation: magic-twinkle 2.5s ease-in-out infinite 0.7s; transform-origin: center; transform-box: fill-box; }
+  </style>
+  <defs>
+    <radialGradient id="fire-glass" cx="45%" cy="65%" r="65%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.9" />
+      <stop offset="30%" stop-color="#ea580c" stop-opacity="0.8" />
+      <stop offset="65%" stop-color="#991b1b" stop-opacity="0.9" />
+      <stop offset="90%" stop-color="#450a0a" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#171717" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="fire-stand-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c2d12" />
+      <stop offset="25%" stop-color="#d97706" />
+      <stop offset="50%" stop-color="#f97316" />
+      <stop offset="75%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#7c2d12" />
+    </linearGradient>
+    <linearGradient id="fire-stand-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1c1917" />
+      <stop offset="50%" stop-color="#44403c" />
+      <stop offset="100%" stop-color="#1c1917" />
+    </linearGradient>
+  </defs>
+  <g class="asset-shadow">
+    <!-- Stand Base Elements -->
+    <path d="M 50 220 C 50 200 150 200 150 220 L 140 240 C 140 250 60 250 60 240 Z" fill="url(#fire-stand-dark)" />
+    <ellipse cx="100" cy="220" rx="50" ry="10" fill="url(#fire-stand-gold)" />
+    <path d="M 65 190 C 65 180 135 180 135 190 L 125 220 C 125 230 75 230 75 220 Z" fill="url(#fire-stand-dark)" />
+    <ellipse cx="100" cy="190" rx="35" ry="8" fill="url(#fire-stand-gold)" />
+    <!-- Stand Claws holding the ball (Back) -->
+    <path d="M 75 190 C 60 160 50 140 60 120 C 65 130 70 140 85 160 Z" fill="url(#fire-stand-gold)" />
+    <path d="M 125 190 C 140 160 150 140 140 120 C 135 130 130 140 115 160 Z" fill="url(#fire-stand-gold)" />
+    <!-- The Crystal Orb -->
+    <circle cx="100" cy="100" r="65" fill="url(#fire-glass)" />
+    <!-- Subtle Ambient Flame Nebula -->
+    <path class="anim-swirl" d="M 60 130 C 40 90 90 60 100 40 C 110 60 140 70 130 100 C 120 130 90 140 60 130 Z" fill="#fb923c" opacity="0.15" />
+    <path class="anim-swirl-rev" d="M 70 140 C 50 100 100 70 110 50 C 120 70 150 80 140 110 C 130 140 100 150 70 140 Z" fill="#ef4444" opacity="0.2" />
+    <!-- Unified Swaying Center Fire -->
+    <g class="anim-fire-sway">
+      <g class="anim-fire-flicker-1">
+        <path d="M 100 120 C 115 120 115 100 108 85 C 112 95 105 90 100 65 C 95 90 88 95 92 85 C 85 100 85 120 100 120 Z" fill="#991b1b" />
+        <path d="M 100 118 C 112 118 112 102 105 90 C 108 98 102 95 100 70 C 98 95 92 98 95 90 C 88 102 88 118 100 118 Z" fill="#dc2626" />
+      </g>
+      <g class="anim-fire-flicker-2">
+        <path d="M 100 115 C 108 115 110 100 102 90 C 105 95 101 92 100 75 C 99 92 95 95 98 90 C 90 100 92 115 100 115 Z" fill="#ea580c" />
+        <path d="M 100 112 C 105 112 106 102 100 92 C 102 96 99 94 100 80 C 101 94 98 96 100 92 C 94 102 95 112 100 112 Z" fill="#f97316" />
+      </g>
+      <g class="anim-fire-flicker-3">
+        <path d="M 100 108 C 104 108 105 101 100 92 C 95 101 96 108 100 108 Z" fill="#fde047" />
+        <path d="M 100 106 C 102 106 102.5 102 100 96 C 97.5 102 98 106 100 106 Z" fill="#ffffff" />
+      </g>
+      <!-- Rising Sparks -->
+      <circle class="anim-spark-a" cx="98" cy="95" r="1.5" fill="#fde047" />
+      <circle class="anim-spark-b" cx="103" cy="90" r="1" fill="#ea580c" />
+      <circle class="anim-spark-c" cx="96" cy="100" r="1.2" fill="#f97316" />
+    </g>
+    <!-- Elegant Twinkles -->
+    <g class="anim-twinkle-1">
+      <circle cx="75" cy="85" r="1.5" fill="#fde047" opacity="0.6" />
+    </g>
+    <g class="anim-twinkle-2">
+      <circle cx="120" cy="110" r="1" fill="#ffffff" opacity="0.8" />
+    </g>
+    <g class="anim-twinkle-3">
+      <circle cx="115" cy="75" r="1.5" fill="#fb923c" opacity="0.5" />
+    </g>
+    <!-- Bright Glass Highlight (Reflection) -->
+    <path d="M 55 70 A 55 55 0 0 1 110 40 A 45 45 0 0 0 70 85 Z" fill="#ffffff" opacity="0.6" />
+    <path d="M 130 150 A 55 55 0 0 1 80 160 A 45 45 0 0 0 140 140 Z" fill="#ffffff" opacity="0.2" />
+    <!-- Stand Claw (Front overlap) -->
+    <path d="M 100 190 C 95 160 90 140 100 115 C 105 140 105 160 100 190 Z" fill="url(#fire-stand-gold)" />
+  </g>
+</svg>

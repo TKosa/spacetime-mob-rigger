@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="128" viewBox="0 0 96 128">
+  <defs>
+    <linearGradient id="stoneLight" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#b7c7d4"/>
+      <stop offset="1" stop-color="#6c7b88"/>
+    </linearGradient>
+    <linearGradient id="stoneDark" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#7f8d99"/>
+      <stop offset="1" stop-color="#4b5966"/>
+    </linearGradient>
+    <linearGradient id="waterPool" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#83ecff"/>
+      <stop offset="0.55" stop-color="#2aa4d6"/>
+      <stop offset="1" stop-color="#0d4d74"/>
+    </linearGradient>
+    <radialGradient id="waterGlow" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#dfffff" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#dfffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waterJet" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#f6ffff"/>
+      <stop offset="0.45" stop-color="#88ebff"/>
+      <stop offset="1" stop-color="#1f87c8"/>
+    </linearGradient>
+    <style>
+      @keyframes fountainPulse {
+        0% { opacity: 0.45; transform: scaleX(0.94); }
+        100% { opacity: 0.85; transform: scaleX(1.03); }
+      }
+      @keyframes splashRise {
+        0% { transform: translateY(1px) scale(0.82); opacity: 0.15; }
+        50% { transform: translateY(-2px) scale(1); opacity: 0.95; }
+        100% { transform: translateY(0px) scale(0.88); opacity: 0.35; }
+      }
+      @keyframes jetPulse {
+        0% { transform: scaleY(0.92); opacity: 0.8; }
+        50% { transform: scaleY(1.08); opacity: 1; }
+        100% { transform: scaleY(0.9); opacity: 0.82; }
+      }
+      @keyframes fallPulse {
+        0% { opacity: 0.5; stroke-dashoffset: 0; }
+        50% { opacity: 0.95; stroke-dashoffset: 6; }
+        100% { opacity: 0.55; stroke-dashoffset: 12; }
+      }
+      .ripples {
+        transform-origin: 48px 95px;
+        animation: fountainPulse 1.8s infinite alternate ease-in-out;
+      }
+      .jet {
+        transform-origin: 48px 28px;
+        animation: jetPulse 0.95s infinite ease-in-out;
+      }
+      .fall {
+        stroke-dasharray: 5 8;
+        animation: fallPulse 1.1s infinite linear;
+      }
+      .splash {
+        transform-origin: 48px 27px;
+        animation: splashRise 0.5s infinite alternate ease-in-out;
+      }
+    </style>
+  </defs>
+
+  <ellipse cx="48" cy="117" rx="37" ry="8" fill="#1b120c" opacity="0.28"/>
+
+  <path d="M 18 86 h 60 v 22 c 0 5 -12 9 -30 9 s -30 -4 -30 -9 z" fill="url(#stoneDark)"/>
+  <ellipse cx="48" cy="86" rx="30" ry="9" fill="url(#stoneLight)"/>
+  <ellipse cx="48" cy="86" rx="24" ry="6.5" fill="#32414d"/>
+  <ellipse cx="48" cy="88" rx="21" ry="5" fill="url(#waterPool)"/>
+  <ellipse cx="48" cy="88" rx="21" ry="5" fill="url(#waterGlow)" opacity="0.7"/>
+
+  <path d="M 31 95 h 10 v 5 h -10 z M 45 99 h 14 v 6 h -14 z M 61 94 h 11 v 5 h -11 z M 26 105 h 14 v 5 h -14 z M 55 108 h 12 v 5 h -12 z" fill="#556572" opacity="0.55"/>
+  <path d="M 28 111 h 10 v 4 h -10 z M 44 110 h 8 v 4 h -8 z M 63 104 h 9 v 5 h -9 z" fill="#3d4954" opacity="0.75"/>
+
+  <path d="M 41 82 h 14 v -12 h -14 z" fill="url(#stoneDark)"/>
+  <ellipse cx="48" cy="70" rx="13" ry="5" fill="url(#stoneLight)"/>
+  <path d="M 38 70 h 20 v 11 c 0 3 -5 4 -10 4 s -10 -1 -10 -4 z" fill="url(#stoneLight)"/>
+  <ellipse cx="48" cy="81" rx="10" ry="3.5" fill="url(#waterPool)"/>
+
+  <path d="M 44 66 h 8 v -18 h -8 z" fill="url(#stoneDark)"/>
+  <ellipse cx="48" cy="48" rx="11" ry="4.5" fill="url(#stoneLight)"/>
+  <path d="M 40 48 h 16 v 11 c 0 3 -4 4 -8 4 s -8 -1 -8 -4 z" fill="url(#stoneLight)"/>
+  <ellipse cx="48" cy="58" rx="7" ry="2.5" fill="url(#waterPool)"/>
+
+  <path d="M 45 31 h 6 v 14 h -6 z" fill="url(#stoneDark)"/>
+  <circle cx="48" cy="28" r="7" fill="url(#stoneLight)"/>
+  <circle cx="48" cy="28" r="2.3" fill="#eafcff"/>
+
+  <g class="jet" fill="none" stroke-linecap="round">
+    <path d="M 48 29 C 47 22 45 18 40 15 C 37 13 34 12 31 11" stroke="url(#waterJet)" stroke-width="4.2" opacity="0.9"/>
+    <path d="M 48 29 C 49 21 51 17 56 14 C 59 12 62 11 65 10" stroke="url(#waterJet)" stroke-width="4.2" opacity="0.9"/>
+    <path d="M 48 29 C 48 18 48 13 48 8" stroke="url(#waterJet)" stroke-width="5" opacity="0.95"/>
+    <circle cx="31" cy="11" r="1.4" fill="#f2ffff"/>
+    <circle cx="65" cy="10" r="1.4" fill="#f2ffff"/>
+    <circle cx="48" cy="7" r="1.6" fill="#ffffff"/>
+  </g>
+
+  <g class="splash" fill="#dffcff" opacity="0.85">
+    <circle cx="48" cy="22" r="2"/>
+    <circle cx="44" cy="25" r="1.3"/>
+    <circle cx="52" cy="24" r="1.4"/>
+    <circle cx="41" cy="19" r="1"/>
+    <circle cx="55" cy="18" r="1"/>
+  </g>
+
+  <g class="ripples" fill="none" stroke="#b6fbff" opacity="0.65">
+    <ellipse cx="48" cy="81" rx="7" ry="2.2" stroke-width="1.2"/>
+    <ellipse cx="48" cy="88" rx="14" ry="2.6" stroke-width="1.1"/>
+  </g>
+
+  <g fill="none" stroke="#9df0ff" stroke-linecap="round" class="fall">
+    <path d="M 40 16 C 37 21 35 26 36 31 C 37 38 40 43 44 48" stroke-width="2.1" opacity="0.72"/>
+    <path d="M 56 14 C 59 20 61 25 60 31 C 59 38 56 43 52 49" stroke-width="2.1" opacity="0.72"/>
+  </g>
+
+  <path d="M 20 111 q 5 -7 8 0 M 28 114 q 4 -6 6 0 M 69 113 q 5 -6 8 0" fill="none" stroke="#6f914f" stroke-width="2" stroke-linecap="round"/>
+</svg>

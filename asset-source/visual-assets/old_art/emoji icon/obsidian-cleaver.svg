@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Bilateral Axe Geometry -->
+  <defs>
+    <g id="oc-half">
+      <polygon points="50,30 80,15 90,40 75,65 50,55" fill="#1e293b" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" />
+      <polygon points="50,35 75,22 83,40 68,58 50,50" fill="#334155" />
+      <polygon points="80,15 95,40 75,65 90,40" fill="#cbd5e1" stroke="#64748b" stroke-width="1" />
+    </g>
+    <filter id="ocGlow">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="44.60024912558287" y="26.696138553465445" width="8" height="70" fill="#451a03" stroke="#290f02" stroke-width="2" />
+  <use href="#oc-half" transform="translate(4.199252623251368 -12.247820151149845)" />
+  <use href="#oc-half" transform="matrix(-1 0 0 1 94.286731 -13.569013)" />
+  <!-- Core Chassis -->
+  <polygon points="42,25 58,25 60,60 40,60" fill="#020617" stroke="#334155" stroke-width="2" transform="translate(-1.7496885930214034 -12.24782015114986)" />
+  <!-- Animated Magma Heat Vents -->
+  <polygon points="50,30 55,35 50,55 45,35" fill="#ef4444" filter="url(#ocGlow)" transform="translate(-1.7496885930214106 -12.947695588358414)">
+    <animate attributeName="opacity" values="0.4; 1; 0.4" dur="2s" repeatCount="indefinite" />
+  </polygon>
+  <polygon points="50,35 52,38 50,48 48,38" fill="#fef08a" transform="matrix(1 0 0 1 -1.763972 -13.73327)" />
+</svg>

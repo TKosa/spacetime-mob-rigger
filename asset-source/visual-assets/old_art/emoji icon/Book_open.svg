@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <path d="M16 10 V26 Q 10 24 4 26 V10 Q 10 8 16 10 Z" fill="#F8FAFC" />
+  <path d="M16 10 V26 Q 22 24 28 26 V10 Q 22 8 16 10 Z" fill="#E2E8F0" />
+  <path d="M16 10 V26" stroke="#94A3B8" stroke-width="2" />
+  <path d="M4 26 L4 28 Q 10 26 16 28 Q 22 26 28 28 L28 26" fill="#78350F" />
+  <line x1="6" y1="14" x2="14" y2="14" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="6" y1="18" x2="14" y2="18" stroke="#CBD5E1" stroke-width="1" id="3" />
+  <line x1="18" y1="14" x2="26" y2="14" stroke="#CBD5E1" stroke-width="1" />
+  <line x1="18" y1="18" x2="26" y2="18" stroke="#CBD5E1" stroke-width="1" id="1" />
+  <line x1="18" y1="22" x2="26" y2="22" stroke="#CBD5E1" stroke-width="1" id="2" />
+  <line x1="6" y1="22" x2="14" y2="22" stroke="#CBD5E1" stroke-width="1" id="4" />
+</svg>

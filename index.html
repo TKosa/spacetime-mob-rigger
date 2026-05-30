@@ -1,0 +1,1767 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="app.title"></title>
+  <link rel="stylesheet" href="/src/ui/common-window.css">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', 'Geist', 'IBM Plex Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background-color: #0e1013;
+      color: #e0e7ff;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    #game-root {
+      flex: 1;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #pixi-stage {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #pause-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(5, 6, 8, 0.7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      backdrop-filter: blur(2px);
+      transition: opacity 120ms ease-in-out;
+    }
+
+    #pause-overlay[hidden] {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .pause-dialog {
+      background: #1d222c;
+      border: 1px solid #2c3240;
+      border-radius: 12px;
+      padding: 24px 32px;
+      min-width: 240px;
+      text-align: center;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+    }
+
+    .pause-dialog h2 {
+      margin: 0 0 16px;
+      font-size: 1.3rem;
+    }
+
+    .pause-dialog button {
+      border: none;
+      border-radius: 8px;
+      padding: 10px 18px;
+      font-size: 1rem;
+      cursor: pointer;
+      background: #5ad1fa;
+      color: #05131d;
+      font-weight: 600;
+    }
+
+    .pause-dialog .button-row {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 12px;
+    }
+    #pause-settings {
+      margin-top: 12px;
+      border-top: none;
+      padding-top: 0;
+    }
+    #pause-settings .settings-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      justify-content: center;
+      margin: 0;
+    }
+    #pause-settings label {
+      color: #cbd5e1;
+      font-weight: 600;
+    }
+    #pause-settings select {
+      background: #1f2937;
+      color: #e5e7eb;
+      border: 1px solid #334155;
+      border-radius: 6px;
+      padding: 6px 10px;
+    }
+    #pause-settings .settings-hint {
+      color: #94a3b8;
+      font-size: 0.72rem;
+      text-align: center;
+      margin: 4px 0 0;
+    }
+    
+
+    #inventory-overlay[hidden] {
+      display: none;
+    }
+
+    
+
+    #codex-overlay[hidden] {
+      display: none;
+    }
+
+    #debug-overlay {
+      position: fixed;
+      z-index: 5000;
+    }
+
+    #debug-overlay[hidden] {
+      display: none;
+    }
+
+    .inventory-close {
+      margin-left: auto;
+      background: transparent;
+      border: none;
+      color: #9ca3af;
+      font-size: 1.5rem;
+      cursor: pointer;
+      line-height: 1;
+      z-index: 20;
+    }
+
+    .inventory-content {
+      padding: 16px;
+    }
+
+    .inventory-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+      gap: 8px;
+    }
+
+    .inventory-slot {
+      border: 1px solid #2f3748;
+      border-radius: 0;
+      aspect-ratio: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      background: #1e2431;
+      overflow: hidden;
+      padding: 5px;
+      box-sizing: border-box;
+      user-select: none;
+      transition: border-color 120ms ease, background 120ms ease;
+    }
+
+    .inventory-slot:hover {
+      border-color: #4b5563;
+      background: #252d3d;
+    }
+
+    .inventory-slot .emoji {
+      font-size: 2rem;
+      line-height: 1;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .inventory-slot .label {
+      font-size: 0.65rem;
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
+      text-align: center;
+      color: #9ca3af;
+    }
+
+    .inventory-slot .label.quantity {
+      color: #6b7280;
+      font-size: 0.6rem;
+    }
+
+    /* ── Equipment Tab ──────────────────────────────────────────────────── */
+    .equip-tab-root {
+      display: flex;
+      gap: 12px;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .equip-body {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 8px;
+      min-width: 200px;
+      overflow-y: auto;
+    }
+
+    .equip-row {
+      display: flex;
+      gap: 4px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .equip-slot-wrap {
+      display: contents;
+    }
+
+    .equip-body-slot {
+      width: 44px;
+      height: 44px;
+      border: 1px solid #2f3748;
+      background: #1e2431;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      cursor: pointer;
+      transition: border-color 120ms ease, background 120ms ease;
+      position: relative;
+      overflow: hidden;
+      user-select: none;
+    }
+
+    .equip-body-slot:hover {
+      border-color: #4b5563;
+      background: #252d3d;
+    }
+
+    .equip-body-slot.drag-over {
+      border-color: #60a5fa;
+      background: rgba(96, 165, 250, 0.15);
+    }
+
+    .equip-body-slot.dragging {
+      opacity: 0.5;
+    }
+
+    .equip-body-slot .emoji {
+      font-size: 22px;
+      line-height: 1;
+      display: inline-block;
+    }
+
+    .equip-slot-label {
+      font-size: 8px;
+      color: #4b5563;
+      text-align: center;
+      line-height: 1.1;
+      padding: 2px;
+      word-break: break-word;
+    }
+
+    .equip-gap {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+
+    .equip-divider {
+      width: 5px;
+      flex-shrink: 0;
+      cursor: col-resize;
+      background: #2f3748;
+      transition: background 120ms ease;
+    }
+
+    .equip-divider:hover {
+      background: #60a5fa;
+    }
+
+    .equip-inv {
+      flex: 1;
+      overflow-y: auto;
+      padding: 4px;
+      min-width: 80px;
+    }
+
+    .equip-inv .inventory-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, 70px);
+      gap: 6px;
+    }
+
+    .inventory-slot.drag-over {
+      border-color: #60a5fa;
+      background: rgba(96, 165, 250, 0.15);
+    }
+
+    .inventory-slot.dragging {
+      opacity: 0.5;
+    }
+
+    .pause-dialog button:hover,
+    .pause-dialog button:focus-visible {
+      background: #74dcff;
+    }
+
+    .dungeon-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 12px 0;
+    }
+
+    .dungeon-entry {
+      width: 100%;
+    }
+
+    #combat-hud-left {
+      position: absolute;
+      left: 16px;
+      top: 16px;
+      z-index: 120;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      width: auto;
+      max-width: calc(100vw - 32px);
+    }
+
+    /* Skill Bar Styles */
+    #skill-bar-container {
+      position: relative;
+      width: max-content;
+      max-width: calc(100vw - 32px);
+      overflow-x: auto;
+      overflow-y: hidden;
+      pointer-events: auto;
+    }
+
+    #skill-bar-slots {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: nowrap;
+      gap: 4px;
+      background: rgba(22, 26, 32, 0.9);
+      border: 1px solid #212734;
+      border-radius: 8px;
+      padding: 6px;
+    }
+
+    .skill-bar-slot {
+      width: 50px;
+      height: 50px;
+      border: 1px solid #2f3748;
+      border-radius: 6px;
+      background: #1e2431;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      position: relative;
+      transition: all 120ms ease-in-out;
+    }
+
+    .skill-bar-slot:hover {
+      background: #2d3443;
+      border-color: #3a4354;
+    }
+
+    .skill-bar-slot.drag-over {
+      border-color: #60a5fa;
+      background: rgba(96, 165, 250, 0.15);
+    }
+
+    .skill-bar-slot.filled {
+      background: #252c3a;
+    }
+
+    .skill-bar-slot .emoji {
+      font-size: 1.5rem;
+      line-height: 1;
+    }
+
+    .skill-emoji-box {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+    }
+
+    .skill-emoji-box .emoji {
+      font-size: inherit;
+      line-height: 1;
+    }
+
+    .skill-emoji-box > img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
+      border-radius: 4px;
+    }
+
+    .skill-bar-slot .slot-number {
+      position: absolute;
+      top: 2px;
+      left: 4px;
+      font-size: 0.6rem;
+      color: #6b7280;
+      font-weight: 600;
+    }
+
+    .overlay-plus {
+      position: absolute;
+      top: 0px;
+      right: 2px;
+      font-size: 1.2rem;
+      color: #22c55e; /* Green-500 */
+      font-weight: 900;
+      line-height: 1;
+      text-shadow: 0 0 3px rgba(0, 0, 0, 0.9);
+      pointer-events: none;
+    }
+
+    .skill-bar-slot .cooldown-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.65);
+      border-radius: 5px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #f87171;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .skill-tooltip {
+      position: fixed;
+      z-index: 11000;
+      max-width: 280px;
+      pointer-events: none;
+      background: linear-gradient(160deg, rgba(18, 45, 88, 0.96), rgba(14, 31, 61, 0.96));
+      border: 1px solid #6b7280;
+      border-radius: 10px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+      color: #e5e7eb;
+      padding: 10px 12px;
+    }
+
+    .skill-tooltip.skill-tooltip-node-host {
+      max-width: none;
+      background: transparent;
+      border: none;
+      box-shadow: none;
+      padding: 0;
+    }
+
+    .skill-tooltip-title {
+      font-size: 0.86rem;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #f8fafc;
+      margin-bottom: 6px;
+    }
+
+    .skill-tooltip-desc {
+      font-size: 0.78rem;
+      line-height: 1.35;
+      color: #cbd5e1;
+      margin-bottom: 8px;
+      white-space: normal;
+    }
+
+    .skill-tooltip-stats {
+      border-top: 1px solid rgba(107, 114, 128, 0.8);
+      padding-top: 7px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .skill-tooltip-stat-line {
+      font-size: 0.76rem;
+      line-height: 1.25;
+      color: #d1d5db;
+    }
+
+    /* Item Bar Styles */
+    #item-bar-container {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 50;
+    }
+
+    #item-bar-slots {
+      display: flex;
+      flex-direction: row;
+      gap: 4px;
+      background: rgba(22, 26, 32, 0.9);
+      border: 1px solid #212734;
+      border-radius: 8px;
+      padding: 6px;
+    }
+
+    .item-bar-slot {
+      width: 50px;
+      height: 50px;
+      border: 1px solid #2f3748;
+      border-radius: 6px;
+      background: #1e2431;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      position: relative;
+      transition: all 120ms ease-in-out;
+    }
+
+    .item-bar-slot:hover {
+      background: #2d3443;
+      border-color: #3a4354;
+    }
+
+    .item-bar-slot.filled {
+      background: #252c3a;
+    }
+
+    .item-bar-slot .emoji {
+      font-size: 1.5rem;
+      line-height: 1;
+    }
+
+    .item-bar-slot .slot-number {
+      position: absolute;
+      top: 2px;
+      left: 4px;
+      font-size: 0.65rem;
+      color: #6b7280;
+      font-weight: 600;
+    }
+
+    .item-bar-slot .quantity {
+      position: absolute;
+      bottom: 2px;
+      right: 4px;
+      font-size: 0.6rem;
+      color: #9ca3af;
+      font-weight: 500;
+    }
+
+    .item-bar-slot.selected {
+      border-color: #ffffff;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.75) inset;
+    }
+
+    .item-bar-slot .selection-cursor {
+      position: absolute;
+      right: 3px;
+      top: 2px;
+      font-size: 0.7rem;
+      color: #ffffff;
+      font-weight: 700;
+      line-height: 1;
+      text-shadow: 0 0 4px rgba(0, 0, 0, 0.9);
+      pointer-events: none;
+    }
+
+    /* Resource Bar */
+    #status-bar-container {
+      position: relative;
+      width: min(340px, calc(100vw - 32px));
+      pointer-events: none;
+    }
+
+    .status-bar-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: rgba(22, 26, 32, 0.9);
+      border: 1px solid #212734;
+      border-radius: 8px;
+      padding: 8px 10px;
+    }
+
+    .status-row {
+      display: grid;
+      grid-template-columns: 50px 1fr;
+      grid-template-rows: auto auto;
+      grid-template-areas:
+        'label value'
+        'track track';
+      gap: 4px 8px;
+      align-items: center;
+    }
+
+    .status-label {
+      grid-area: label;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #d1d5db;
+      letter-spacing: 0.04em;
+    }
+
+    .status-values {
+      grid-area: value;
+      justify-self: end;
+      font-size: 0.72rem;
+      color: #9ca3af;
+      font-weight: 600;
+    }
+
+    .status-track {
+      grid-area: track;
+      width: 100%;
+      height: 10px;
+      border-radius: 5px;
+      background: #111827;
+      border: 1px solid #1f2937;
+      overflow: hidden;
+    }
+
+    .status-fill {
+      height: 100%;
+      width: 0%;
+      transition: width 120ms ease-out;
+    }
+
+    .hp-fill {
+      background: linear-gradient(90deg, #991b1b 0%, #ef4444 100%);
+    }
+
+    .mana-fill {
+      background: linear-gradient(90deg, #1e3a8a 0%, #3b82f6 100%);
+    }
+
+    /* Status Effects Bar */
+    #status-effects-container {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 6px 8px;
+      background: rgba(22, 26, 32, 0.9);
+      border: 1px solid #212734;
+      border-radius: 8px;
+      pointer-events: auto;
+    }
+
+    #status-effects-container:empty {
+      display: none;
+    }
+
+    .status-effect-icon {
+      width: 32px;
+      height: 32px;
+      background: #1e2431;
+      border: 1px solid #2f3748;
+      border-radius: 6px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 1.2rem;
+      cursor: help;
+      position: relative;
+      transition: all 120ms ease-in-out;
+    }
+
+    .status-effect-icon:hover {
+      background: #2d3443;
+      border-color: #3a4354;
+      transform: translateY(-1px);
+    }
+
+    .status-effect-icon .duration-badge {
+      position: absolute;
+      bottom: -2px;
+      right: -2px;
+      background: #0f172a;
+      color: #94a3b8;
+      font-size: 0.55rem;
+      padding: 1px 3px;
+      border-radius: 3px;
+      border: 1px solid #1e293b;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    /* Character Menu Tab Bar */
+    .char-tab-bar {
+      display: flex;
+      gap: 0;
+      background: rgba(42, 49, 66, 0.25);
+      border-bottom: 1px solid #2a3142;
+      padding: 0 8px;
+      flex-shrink: 0;
+    }
+
+    .char-tab-btn {
+      background: transparent;
+      border: none;
+      border-bottom: 2px solid transparent;
+      color: #6b7280;
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      padding: 8px 14px;
+      transition: color 0.15s, border-color 0.15s, background 0.15s;
+    }
+
+    .char-tab-btn:hover {
+      color: #9ca3af;
+      background: rgba(96, 165, 250, 0.05);
+    }
+
+    .char-tab-btn.active {
+      color: #f8fafc;
+      border-bottom-color: #60a5fa;
+      background: rgba(96, 165, 250, 0.1);
+      font-weight: 700;
+    }
+
+    /* In-bar dimming for inventory items */
+    .inventory-slot.in-bar {
+      opacity: 0.4;
+      cursor: default;
+    }
+
+    /* Skill list */
+    .skill-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .codex-tab-shell {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .codex-search-input {
+      width: 100%;
+      box-sizing: border-box;
+      background: #161a20;
+      border: 1px solid #2f3748;
+      border-radius: 6px;
+      color: #e5e7eb;
+      font-size: 0.85rem;
+      padding: 8px 10px;
+      outline: none;
+    }
+
+    .codex-search-input:focus {
+      border-color: #60a5fa;
+      box-shadow: 0 0 0 1px rgba(96, 165, 250, 0.2);
+    }
+
+    .codex-search-input::placeholder {
+      color: #6b7280;
+    }
+
+    .skill-list-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 12px;
+      border: 1px solid #2f3748;
+      border-radius: 6px;
+      background: #1e2431;
+      transition: border-color 120ms ease, background 120ms ease;
+    }
+
+    .skill-list-item:hover {
+      border-color: #4b5563;
+      background: #252d3d;
+    }
+
+    .codex-pickable-row {
+      cursor: pointer;
+    }
+
+    .skill-list-item.in-bar {
+      opacity: 0.45;
+      cursor: default;
+    }
+
+    .skill-icon-box {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+      padding: 2px;
+      font-size: 1.8rem;
+      line-height: 1;
+      background: #161a20;
+      border: 1px solid #2f3748;
+      border-radius: 6px;
+      cursor: grab;
+      position: relative;
+      transition: border-color 120ms ease, background 120ms ease, opacity 120ms ease;
+    }
+
+    .skill-icon-box > img,
+    .skill-icon-box > canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
+      border-radius: 4px;
+    }
+
+    .skill-icon-box:hover {
+      border-color: #60a5fa;
+      background: #1a2236;
+    }
+
+    .skill-icon-box.dragging {
+      opacity: 0.4;
+      cursor: grabbing;
+    }
+
+    .skill-list-item.in-bar .skill-icon-box {
+      cursor: default;
+      opacity: 0.4;
+    }
+
+    .skill-list-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .skill-list-name {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #e0e7ff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .skill-in-bar-badge {
+      font-size: 0.6rem;
+      font-weight: 700;
+      color: #60a5fa;
+      background: rgba(96, 165, 250, 0.15);
+      padding: 1px 5px;
+      border-radius: 3px;
+      letter-spacing: 0.05em;
+    }
+
+    .skill-list-desc {
+      font-size: 0.75rem;
+      color: #9ca3af;
+      margin-top: 2px;
+    }
+
+    .skill-list-id {
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: #6b7280;
+    }
+
+    .skill-list-stats {
+      font-size: 0.7rem;
+      color: #6b7280;
+      margin-top: 3px;
+    }
+
+    .skill-list-inputs {
+      font-size: 0.7rem;
+      color: #6b7280;
+      margin-top: 3px;
+    }
+
+    .skill-list-tags {
+      font-size: 0.7rem;
+      color: #6b7280;
+      margin-top: 3px;
+    }
+
+    /* Empty tab placeholder */
+    .char-tab-empty {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 120px;
+      color: #6b7280;
+      font-size: 0.95rem;
+      font-style: italic;
+    }
+
+    /* Top navigation */
+    #site-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 10px 16px;
+      background: rgba(13, 20, 34, 0.8);
+      border-bottom: 1px solid rgba(120, 140, 168, 0.22);
+      box-shadow: 0 6px 20px rgba(2, 6, 14, 0.35);
+      backdrop-filter: blur(10px);
+      z-index: 20;
+      position: sticky;
+      top: 0;
+    }
+
+    #site-nav-title {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #f8fafc;
+      letter-spacing: 0.02em;
+    }
+
+    #site-nav-links {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    #site-auth-label {
+      color: #94a3b8;
+      font-size: 0.86rem;
+      max-width: 220px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    #site-nav-links a,
+    #site-auth-button {
+      color: #cfd9e7;
+      text-decoration: none;
+      border: 1px solid rgba(120, 140, 168, 0.3);
+      border-radius: 10px;
+      padding: 7px 12px;
+      font-size: 0.9rem;
+      background: rgba(18, 26, 38, 0.55);
+      cursor: pointer;
+      transition: border-color 140ms ease, color 140ms ease, background-color 140ms ease, transform 140ms ease;
+    }
+
+    #site-nav-links a:hover,
+    #site-auth-button:hover {
+      color: #f4f8ff;
+      border-color: rgba(140, 165, 196, 0.6);
+      background: rgba(24, 35, 50, 0.75);
+      transform: translateY(-1px);
+    }
+
+    #community-root {
+      --forum-space-1: 4px;
+      --forum-space-2: 8px;
+      --forum-space-3: 12px;
+      --forum-space-4: 16px;
+      --forum-space-5: 24px;
+      --forum-radius-sm: 10px;
+      --forum-radius-md: 12px;
+      --forum-surface-0: #0a111b;
+      --forum-surface-1: #111a26;
+      --forum-surface-2: #182333;
+      --forum-surface-3: #223146;
+      --forum-border-soft: rgba(132, 148, 172, 0.2);
+      --forum-border-strong: rgba(132, 148, 172, 0.35);
+      --forum-accent: #5f7b9a;
+      --forum-accent-hover: #6f8baa;
+      --forum-text-strong: #e8f0fb;
+      --forum-text-body: #cfd9e7;
+      --forum-text-muted: #8795a9;
+      --forum-text-subtle: #6f7d90;
+      flex: 1;
+      min-height: 0;
+      position: relative;
+      overflow: auto;
+      padding: var(--forum-space-4);
+      background:
+        radial-gradient(circle at top, rgba(78, 101, 132, 0.14), transparent 45%),
+        linear-gradient(180deg, #0b121c 0%, #090f18 100%);
+      display: flex;
+      flex-direction: column;
+      gap: var(--forum-space-4);
+      font-family: 'Inter', 'Geist', 'IBM Plex Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: var(--forum-text-body);
+      line-height: 1.5;
+    }
+
+    #community-root[hidden] {
+      display: none;
+    }
+
+    .forum-shell,
+    .forum-error {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+    }
+
+    .forum-shell {
+      display: grid;
+      grid-template-columns: minmax(220px, 260px) minmax(0, 1fr);
+      gap: var(--forum-space-4);
+      min-height: 0;
+      align-items: start;
+    }
+
+    .forum-compose-page {
+      grid-template-columns: minmax(0, 1fr);
+      max-width: 900px;
+    }
+
+    .forum-sidebar,
+    .forum-main {
+      border-radius: var(--forum-radius-md);
+      padding: var(--forum-space-4);
+      border: 1px solid var(--forum-border-soft);
+      box-shadow:
+        inset 0 1px 0 rgba(246, 249, 255, 0.05),
+        0 10px 28px rgba(2, 7, 16, 0.34);
+    }
+
+    .forum-sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: var(--forum-space-3);
+      position: sticky;
+      top: 72px;
+      background: linear-gradient(180deg, rgba(20, 31, 45, 0.97), rgba(16, 26, 38, 0.97));
+    }
+
+    .forum-main {
+      display: flex;
+      flex-direction: column;
+      gap: var(--forum-space-4);
+      min-height: 0;
+      background: linear-gradient(180deg, rgba(21, 31, 45, 0.98), rgba(18, 27, 39, 0.98));
+      overflow: visible;
+    }
+
+    .forum-main h2 {
+      margin: 0;
+      color: var(--forum-text-strong);
+      font-size: 1.18rem;
+      font-weight: 650;
+      letter-spacing: 0.01em;
+    }
+
+    .forum-auth {
+      display: flex;
+      justify-content: space-between;
+      gap: var(--forum-space-3);
+      align-items: center;
+      color: var(--forum-text-body);
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+    }
+
+    .forum-auth-actions {
+      display: inline-flex;
+      gap: var(--forum-space-2);
+      margin-left: auto;
+    }
+
+    .forum-auth-actions button {
+      border: 1px solid var(--forum-border-soft);
+      border-radius: var(--forum-space-2);
+      background: #1b2736;
+      color: var(--forum-text-body);
+      padding: 8px 12px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      transition: border-color 140ms ease, background-color 140ms ease;
+    }
+
+    .forum-auth-actions button:hover {
+      border-color: var(--forum-border-strong);
+      background: #223247;
+    }
+
+    .forum-thread-item {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--forum-space-2);
+    }
+
+    .forum-thread-button {
+      width: 100%;
+      text-align: left;
+      padding: var(--forum-space-4);
+      border-radius: var(--forum-radius-sm);
+      border: 1px solid var(--forum-border-soft);
+      background: linear-gradient(180deg, #1b2736, #17212f);
+      color: var(--forum-text-body);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: var(--forum-space-2);
+      transition: border-color 140ms ease, background-color 140ms ease, transform 140ms ease, box-shadow 160ms ease;
+    }
+
+    .forum-thread-button strong {
+      color: #f0f6ff;
+      font-size: 1.1rem;
+      line-height: 1.35;
+      font-weight: 650;
+      letter-spacing: 0.01em;
+    }
+
+    .forum-thread-button:hover {
+      border-color: var(--forum-border-strong);
+      background: linear-gradient(180deg, #1e2c3f, #1a2636);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(4, 10, 20, 0.3);
+    }
+
+    .forum-thread-button.is-selected {
+      border-color: rgba(130, 156, 188, 0.7);
+      background: linear-gradient(180deg, #203247, #1a2b40);
+      box-shadow: 0 10px 22px rgba(3, 10, 21, 0.36);
+    }
+
+    .forum-thread-meta-inline {
+      color: var(--forum-text-muted);
+      font-size: 0.83rem;
+      line-height: 1.45;
+    }
+
+    .forum-thread-preview {
+      margin: 0;
+      color: #9fb0c7;
+      font-size: 0.9rem;
+      line-height: 1.5;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .forum-thread-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--forum-space-2);
+      margin-top: var(--forum-space-1);
+    }
+
+    .forum-thread-badge {
+      border: 1px solid rgba(118, 142, 172, 0.32);
+      border-radius: 999px;
+      background: rgba(33, 46, 64, 0.7);
+      color: #b7c9dc;
+      padding: 2px 9px;
+      font-size: 0.74rem;
+      line-height: 1.45;
+    }
+
+    .forum-thread-tag {
+      color: #c7d3e1;
+      border-color: rgba(129, 145, 167, 0.36);
+      background: rgba(40, 50, 67, 0.78);
+    }
+
+    .forum-thread-delete-button,
+    .forum-comment-delete-button {
+      align-self: flex-start;
+      border: 1px solid rgba(199, 117, 117, 0.34);
+      background: rgba(74, 31, 31, 0.55);
+      color: #f1b1b1;
+      border-radius: var(--forum-space-2);
+      padding: 4px 8px;
+      font-size: 0.74rem;
+      line-height: 1.25;
+      cursor: pointer;
+      transition: background-color 140ms ease, border-color 140ms ease, transform 140ms ease;
+    }
+
+    .forum-thread-delete-button:hover,
+    .forum-comment-delete-button:hover {
+      border-color: rgba(216, 127, 127, 0.55);
+      background: rgba(99, 40, 40, 0.6);
+      transform: translateY(-1px);
+    }
+
+    .forum-threads-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--forum-space-3);
+      min-height: 0;
+    }
+
+    .forum-compose-form {
+      display: flex;
+      flex-direction: column;
+      gap: var(--forum-space-3);
+      margin: 0;
+      padding: 0;
+    }
+
+    .forum-main-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--forum-space-3);
+      flex-wrap: wrap;
+    }
+
+    .forum-main-header h2 {
+      margin: 0;
+      font-size: 1.2rem;
+      line-height: 1.25;
+      font-weight: 650;
+      color: var(--forum-text-strong);
+    }
+
+    #forum-thread-view-title {
+      font-size: clamp(1.5rem, 2vw + 1rem, 2rem);
+      letter-spacing: 0.005em;
+      color: #f3f7ff;
+    }
+
+    .forum-main-header p {
+      margin: 0;
+      color: var(--forum-text-muted);
+      font-size: 0.88rem;
+      width: 100%;
+    }
+
+    .forum-thread-view,
+    .forum-compose-view {
+      display: flex;
+      flex-direction: column;
+      gap: var(--forum-space-4);
+      min-height: 0;
+    }
+
+    .forum-thread-view,
+    .forum-thread-detail {
+      flex: 1;
+    }
+
+    .forum-thread-detail {
+      display: flex;
+      flex-direction: column;
+      gap: var(--forum-space-4);
+      min-height: 0;
+    }
+
+    #forum-thread-empty {
+      margin: 0;
+      padding: var(--forum-space-4);
+      border-radius: var(--forum-radius-sm);
+      border: 1px dashed rgba(130, 148, 173, 0.34);
+      background: rgba(23, 35, 50, 0.5);
+      color: var(--forum-text-muted);
+    }
+
+    #forum-thread-body {
+      min-height: 0;
+      overflow: visible;
+      display: flex;
+      flex-direction: column;
+      gap: var(--forum-space-3);
+      line-height: 1.6;
+    }
+
+    .forum-thread-meta {
+      margin: 0;
+      color: var(--forum-text-muted);
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    .forum-thread-content {
+      margin: 0;
+      color: var(--forum-text-body);
+      white-space: pre-wrap;
+      overflow-wrap: break-word;
+      line-height: 1.7;
+      font-size: 0.98rem;
+    }
+
+    .forum-thread-origin {
+      border: 1px solid rgba(126, 145, 170, 0.34);
+      border-radius: 14px;
+      background: linear-gradient(180deg, #152131, #111b29);
+      padding: var(--forum-space-5);
+      margin-right: var(--forum-space-5);
+      display: flex;
+      flex-direction: column;
+      gap: var(--forum-space-3);
+      box-shadow:
+        inset 0 1px 0 rgba(246, 249, 255, 0.04),
+        0 12px 26px rgba(4, 10, 20, 0.32);
+    }
+
+    .forum-thread-origin-label {
+      align-self: flex-start;
+      border: 1px solid rgba(129, 148, 173, 0.38);
+      border-radius: 999px;
+      padding: 3px 10px;
+      background: rgba(26, 39, 56, 0.82);
+      color: #b9c9dd;
+      font-size: 0.75rem;
+      font-weight: 650;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      line-height: 1.25;
+    }
+
+    .forum-thread-footer {
+      margin-top: var(--forum-space-4);
+      padding-top: var(--forum-space-4);
+      border-top: 1px solid rgba(132, 148, 172, 0.25);
+    }
+
+    .forum-pagination {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--forum-space-2);
+      color: var(--forum-text-muted);
+      font-size: 0.9rem;
+    }
+
+    .forum-pagination button {
+      border: 1px solid rgba(123, 141, 166, 0.42);
+      border-radius: var(--forum-space-2);
+      min-height: 34px;
+      padding: 6px 10px;
+      background: rgba(24, 38, 53, 0.95);
+      color: #d6e1ee;
+      font-size: 0.84rem;
+      font-weight: 550;
+      cursor: pointer;
+      transition: background-color 140ms ease, border-color 140ms ease, transform 140ms ease;
+    }
+
+    .forum-pagination button:hover {
+      background: rgba(33, 49, 69, 0.98);
+      border-color: rgba(140, 160, 186, 0.62);
+      transform: translateY(-1px);
+    }
+
+    .forum-pagination button:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .forum-comments-pagination {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: var(--forum-space-3);
+    }
+
+    .forum-thread-view[hidden],
+    .forum-compose-view[hidden] {
+      display: none !important;
+    }
+
+    .forum-auth-required {
+      border: 1px solid rgba(164, 84, 84, 0.45);
+      border-radius: var(--forum-radius-md);
+      background: rgba(52, 24, 28, 0.72);
+      color: #ffd0d0;
+      padding: var(--forum-space-4);
+      display: flex;
+      flex-direction: column;
+      gap: var(--forum-space-3);
+      align-items: flex-start;
+    }
+
+    .forum-auth-required[hidden] {
+      display: none !important;
+    }
+
+    .forum-auth-required p {
+      margin: 0;
+      font-weight: 600;
+    }
+
+    .forum-compose-form input,
+    .forum-compose-form select,
+    .forum-compose-form textarea,
+    .forum-compose-form button {
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .forum-compose-form input,
+    .forum-compose-form select,
+    .forum-compose-form textarea {
+      border: 1px solid var(--forum-border-soft);
+      background: rgba(11, 19, 30, 0.9);
+      color: var(--forum-text-body);
+      padding: 10px 12px;
+      border-radius: var(--forum-space-2);
+      font-size: 0.94rem;
+      line-height: 1.5;
+      resize: vertical;
+      transition: border-color 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+      box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.22);
+    }
+
+    .forum-compose-form textarea {
+      min-height: 92px;
+    }
+
+    .forum-compose-form textarea::placeholder,
+    .forum-compose-form input::placeholder {
+      color: #79889c;
+    }
+
+    .forum-compose-form input:focus-visible,
+    .forum-compose-form select:focus-visible,
+    .forum-compose-form textarea:focus-visible {
+      outline: none;
+      border-color: rgba(123, 145, 171, 0.72);
+      background: rgba(13, 22, 34, 0.95);
+      box-shadow: 0 0 0 3px rgba(95, 123, 154, 0.25);
+    }
+
+    .forum-board-description {
+      color: var(--forum-text-muted);
+      font-size: 0.88rem;
+      line-height: 1.45;
+      margin-top: calc(-1 * var(--forum-space-2));
+    }
+
+    .forum-tags-root {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--forum-space-2);
+    }
+
+    .forum-tag-choice {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid rgba(132, 148, 172, 0.4);
+      border-radius: 999px;
+      background: rgba(18, 30, 46, 0.9);
+      color: var(--forum-text-body);
+      padding: 6px 11px;
+      font-size: 0.84rem;
+      cursor: pointer;
+      transition: border-color 140ms ease, background-color 140ms ease;
+    }
+
+    .forum-tag-choice:hover {
+      border-color: rgba(143, 165, 191, 0.55);
+      background: rgba(23, 36, 53, 0.95);
+    }
+
+    .forum-tag-choice input {
+      width: auto;
+      margin: 0;
+    }
+
+    .forum-compose-form label {
+      color: var(--forum-text-muted);
+      font-size: 0.8rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .forum-primary-button,
+    .forum-secondary-button {
+      border-radius: var(--forum-space-3);
+      border: 1px solid transparent;
+      min-height: 42px;
+      padding: 10px 14px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      line-height: 1.2;
+      cursor: pointer;
+      transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease, transform 140ms ease, box-shadow 160ms ease;
+    }
+
+    .forum-primary-button:focus-visible,
+    .forum-secondary-button:focus-visible,
+    .forum-pagination button:focus-visible,
+    .forum-thread-button:focus-visible,
+    .forum-thread-delete-button:focus-visible,
+    .forum-comment-delete-button:focus-visible {
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(95, 123, 154, 0.28);
+    }
+
+    .forum-primary-button {
+      background: linear-gradient(180deg, var(--forum-accent-hover), var(--forum-accent));
+      border-color: rgba(140, 164, 190, 0.45);
+      color: #f2f7ff;
+      box-shadow: 0 6px 16px rgba(20, 35, 54, 0.32);
+    }
+
+    .forum-primary-button:hover {
+      background: linear-gradient(180deg, #7a95b3, #6783a3);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 20px rgba(15, 31, 49, 0.36);
+    }
+
+    .forum-primary-button:disabled {
+      cursor: not-allowed;
+      opacity: 0.65;
+      filter: grayscale(0.35);
+      transform: none;
+      box-shadow: none;
+    }
+
+    .forum-secondary-button {
+      background: rgba(27, 41, 58, 0.95);
+      border-color: rgba(123, 141, 166, 0.45);
+      color: #dbe6f4;
+    }
+
+    .forum-secondary-button:hover {
+      background: rgba(35, 52, 73, 0.98);
+      border-color: rgba(140, 160, 186, 0.65);
+      transform: translateY(-1px);
+    }
+
+    .forum-sidebar .forum-primary-button,
+    .forum-sidebar .forum-secondary-button {
+      width: 100%;
+      justify-content: center;
+    }
+
+    .forum-comment {
+      border: 1px solid rgba(132, 148, 172, 0.24);
+      border-radius: var(--forum-radius-sm);
+      background: linear-gradient(180deg, #1b2838, #182433);
+      padding: var(--forum-space-4);
+      display: flex;
+      flex-direction: column;
+      gap: var(--forum-space-2);
+      box-shadow:
+        inset 0 1px 0 rgba(246, 249, 255, 0.04),
+        0 7px 18px rgba(4, 10, 20, 0.24);
+      transition: transform 140ms ease, border-color 140ms ease, box-shadow 160ms ease;
+    }
+
+    .forum-comment:hover {
+      transform: translateY(-1px);
+      border-color: rgba(146, 164, 188, 0.35);
+      box-shadow:
+        inset 0 1px 0 rgba(246, 249, 255, 0.05),
+        0 10px 22px rgba(4, 10, 20, 0.3);
+    }
+
+    .forum-comment-author {
+      font-size: 0.98rem;
+      font-weight: 650;
+      color: #ecf3ff;
+      line-height: 1.3;
+    }
+
+    .forum-comment-body {
+      margin: 0;
+      white-space: pre-wrap;
+      overflow-wrap: break-word;
+      color: var(--forum-text-body);
+      line-height: 1.65;
+      font-size: 0.95rem;
+    }
+
+    .forum-comment-footer {
+      margin-top: var(--forum-space-1);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--forum-space-2);
+      color: var(--forum-text-subtle);
+      font-size: 0.82rem;
+    }
+
+    .forum-comment-time {
+      color: var(--forum-text-subtle);
+      font-size: 0.82rem;
+    }
+
+    .forum-comments {
+      display: flex;
+      flex-direction: column;
+      gap: var(--forum-space-3);
+      margin-top: var(--forum-space-5);
+    }
+
+    .forum-error {
+      color: #f3b6b6;
+      margin-top: var(--forum-space-2);
+      min-height: 1.25rem;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 1024px) {
+      .forum-shell {
+        grid-template-columns: 1fr;
+      }
+
+      .forum-sidebar {
+        position: static;
+      }
+    }
+
+    @media (max-width: 720px) {
+      #community-root {
+        padding: var(--forum-space-3);
+      }
+
+      .forum-main,
+      .forum-sidebar {
+        padding: var(--forum-space-3);
+      }
+
+      .forum-main-header {
+        align-items: flex-start;
+      }
+
+      #forum-thread-view-title {
+        font-size: 1.42rem;
+      }
+
+      .forum-thread-origin {
+        margin-right: 0;
+        padding: var(--forum-space-4);
+      }
+    }
+
+    #game-root[hidden] {
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+    <header id="site-nav">
+      <h1 id="site-nav-title">MMO</h1>
+      <nav id="site-nav-links">
+        <a href="/">Play</a>
+        <a href="/community">Community</a>
+        <a href="/mob-rig-debug.html">Mob Rigger</a>
+        <a href="/notepad.html">Notepad</a>
+        <span id="site-auth-label" hidden></span>
+        <button id="site-auth-button" type="button">Login</button>
+      </nav>
+    </header>
+  <div id="community-root" hidden></div>
+  <div id="game-root">
+    <div id="pixi-stage"></div>
+    <div id="intent-queue-root"></div>
+    <div id="combat-hud-left">
+      <div style="display: flex; align-items: flex-start; gap: 12px;">
+        <div id="status-bar-container" aria-live="polite"></div>
+        <div id="status-effects-container"></div>
+      </div>
+      <div id="skill-bar-container">
+        <div id="skill-bar-slots">
+          <!-- Up to 9 skill slots generated by JS -->
+        </div>
+      </div>
+    </div>
+    <div id="item-bar-container">
+      <div id="item-bar-slots">
+        <!-- 9 slots generated by JS -->
+      </div>
+    </div>
+    <div id="pause-overlay" hidden>
+      <div class="pause-dialog">
+        <h2 data-i18n="pause.title"></h2>
+        <p data-i18n="pause.hint"></p>
+        <div class="button-row" id="pause-main-buttons">
+          <button id="pause-unpause" type="button" data-i18n="pause.unpause"></button>
+          <button id="pause-logoff" type="button" data-i18n="pause.logoff"></button>
+        </div>
+        <div id="pause-settings">
+          <div class="settings-row">
+            <label for="settings-language" data-i18n="settings.languageLabel"></label>
+            <select id="settings-language"></select>
+          </div>
+          <div class="settings-row" id="settings-renderer-row" style="margin-top: 10px;">
+            <label for="settings-renderer" data-i18n="settings.rendererLabel"></label>
+            <select id="settings-renderer"></select>
+          </div>
+          <div class="settings-row" id="settings-cache-frames-row" style="margin-top: 10px;">
+            <label for="settings-cache-frames" data-i18n="settings.cacheFramesLabel"></label>
+            <input id="settings-cache-frames" type="checkbox" />
+          </div>
+          <p class="settings-hint" data-i18n="settings.reloadHint"></p>
+        </div>
+        <div id="dungeon-select" hidden>
+          <h3 data-i18n="pause.selectDungeon"></h3>
+          <div id="dungeon-list" class="dungeon-list"></div>
+          <button id="dungeon-back" type="button" data-i18n="pause.back"></button>
+        </div>
+      </div>
+    </div>
+    <div id="inventory-overlay" class="window-container" hidden>
+      <div class="window-header">
+        <div class="window-header-title" data-i18n="inventory.title"></div>
+        <div class="window-resize-handle">
+          <svg width="10" height="10" viewBox="0 0 10 10" style="pointer-events: none;">
+            <path d="M0 0 L10 0 L10 10 Z" fill="#9ca3af" />
+          </svg>
+        </div>
+        <button id="inventory-close" class="inventory-close" type="button" data-i18n-attr="aria-label:inventory.closeAria">&times;</button>
+      </div>
+      <div class="window-content inventory-content">
+        <div id="inventory-grid" class="inventory-grid"></div>
+      </div>
+    </div>
+    <div id="codex-overlay" class="window-container" hidden>
+      <div class="window-header">
+        <div class="window-header-title" data-i18n="codex.title"></div>
+        <div class="window-resize-handle">
+          <svg width="10" height="10" viewBox="0 0 10 10" style="pointer-events: none;">
+            <path d="M0 0 L10 0 L10 10 Z" fill="#9ca3af" />
+          </svg>
+        </div>
+        <button id="codex-close" class="inventory-close" type="button" data-i18n-attr="aria-label:codex.closeAria">&times;</button>
+      </div>
+      <div class="window-content inventory-content"></div>
+    </div>
+    <div id="debug-overlay" class="window-container" hidden>
+      <div class="window-header">
+        <div class="window-header-title" data-i18n="debug.title"></div>
+        <div class="window-resize-handle">
+          <svg width="10" height="10" viewBox="0 0 10 10" style="pointer-events: none;">
+            <path d="M0 0 L10 0 L10 10 Z" fill="#9ca3af" />
+          </svg>
+        </div>
+        <button id="debug-close" class="inventory-close" type="button" data-i18n-attr="aria-label:debug.closeAria">×</button>
+      </div>
+      <div class="window-content inventory-content"></div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

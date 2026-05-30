@@ -1,0 +1,28 @@
+{
+  "name": "mob-rigger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone mob rigger frontend",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 4394",
+    "dev:mob-rigger": "vite --host 0.0.0.0 --port 4394",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4494"
+  },
+  "dependencies": {
+    "canvas": "^3.2.2",
+    "spacetimedb": "^2.0.4",
+    "three": "^0.183.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "@types/three": "^0.183.1",
+    "@vitest/coverage-v8": "^4.0.16",
+    "jsdom": "^27.4.0",
+    "playwright": "^1.60.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0",
+    "vitest": "^4.0.16"
+  }
+}

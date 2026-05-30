@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="260" viewBox="0 0 200 300">
+  <defs>
+    <linearGradient id="lavenderGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c4b5fd" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#5b21b6" />
+    </linearGradient>
+    <linearGradient id="lavenderGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="100%" stop-color="#4c1d95" />
+    </linearGradient>
+  </defs>
+  <path d="M100 60 Q105 180 100 300" stroke="#166534" stroke-width="3" fill="none" />
+  <!-- Thin leaves -->
+  <path d="M102 220 Q130 190 140 180 Q120 215 102 230" fill="#15803d" transform="translate(-1.3552323349964723 4.6911882549260895)" />
+  <path d="M98 250 Q70 210 60 190 Q80 235 98 260" fill="#166534" transform="matrix(1 0 0 1 3.078164 0)" />
+  <!-- Detailed florets (teardrop clusters) -->
+  <g fill="url(#lavenderGrad1)">
+    <!-- Top cluster -->
+    <path d="M100 55 C106 45, 108 60, 100 65 C92 60, 94 45, 100 55" />
+    <path d="M100 65 C108 55, 110 70, 100 75 C90 70, 92 55, 100 65" />
+    <path d="M100 75 C110 65, 115 80, 100 85 C85 80, 90 65, 100 75" />
+    <!-- Expanded mid-clusters -->
+    <path d="M98 90 C110 80, 115 95, 98 100 C85 95, 88 80, 98 90" />
+    <path d="M102 100 C113 90, 117 105, 102 110 C89 105, 91 90, 102 100" />
+    <path d="M102 110 C115 100, 120 115, 102 120 C90 115, 92 100, 102 110" />
+    <path d="M98 120 C110 110, 114 125, 98 130 C86 125, 88 110, 98 120" />
+    <path d="M96 130 C108 120, 112 135, 96 140 C82 135, 85 120, 96 130" />
+    <path d="M100 140 C112 130, 116 145, 100 150 C86 145, 88 130, 100 140" />
+    <path d="M103 150 C116 140, 120 155, 103 160 C90 155, 92 140, 103 150" />
+    <path d="M99 160 C112 150, 116 165, 99 170 C85 165, 87 150, 99 160" />
+    <path d="M97 170 C110 160, 115 175, 97 180 C84 175, 86 160, 97 170" />
+    <path d="M103 180 C115 170, 119 185, 103 190 C89 185, 91 170, 103 180" />
+    <path d="M101 190 C112 180, 116 195, 101 200 C88 195, 90 180, 101 190" />
+    <path d="M98 200 C110 190, 114 205, 98 210 C86 205, 88 190, 98 200" />
+  </g>
+  <g fill="url(#lavenderGrad2)" opacity="0.85">
+    <!-- Additional rotated florets for volume -->
+    <path d="M100 65 C108 55, 111 70, 100 75 C90 70, 92 55, 100 65" transform="rotate(25 100 65)" />
+    <path d="M104 85 C112 75, 115 90, 104 95 C94 90, 96 75, 104 85" transform="rotate(15 104 85)" />
+    <path d="M96 95 C104 85, 107 100, 96 105 C86 100, 88 85, 96 95" transform="rotate(-25 96 95)" />
+    <path d="M94 105 C102 95, 105 110, 94 115 C84 110, 86 95, 94 105" transform="rotate(-15 94 105)" />
+    <path d="M104 115 C114 105, 117 120, 104 125 C92 120, 94 105, 104 115" transform="rotate(30 104 115)" />
+    <path d="M106 125 C116 115, 119 130, 106 135 C94 130, 96 115, 106 125" transform="rotate(20 106 125)" />
+    <path d="M94 135 C104 125, 107 140, 94 145 C84 140, 86 125, 94 135" transform="rotate(-30 94 135)" />
+    <path d="M92 145 C102 135, 105 150, 92 155 C82 150, 84 135, 92 145" transform="rotate(-20 92 145)" />
+    <path d="M104 155 C114 145, 117 160, 104 165 C92 160, 94 145, 104 155" transform="rotate(25 104 155)" />
+    <path d="M105 165 C115 155, 118 170, 105 175 C93 170, 95 155, 105 165" transform="rotate(15 105 165)" />
+    <path d="M94 175 C102 165, 105 180, 94 185 C84 180, 86 165, 94 175" transform="rotate(-25 94 175)" />
+    <path d="M95 185 C103 175, 106 190, 95 195 C85 190, 87 175, 95 185" transform="rotate(-10 95 185)" />
+    <path d="M102 195 C112 185, 115 200, 102 205 C90 200, 92 185, 102 195" transform="rotate(18 102 195)" />
+  </g>
+</svg>

@@ -1,0 +1,450 @@
+{
+  "schema": "mmo-generated-asset-build-manifest-v1",
+  "assets": [
+    {
+      "id": "terrain.grass",
+      "category": "terrain",
+      "source": "terrain-grass.png",
+      "output": "terrain/grass.png",
+      "width": 64,
+      "height": 64,
+      "fit": "cover"
+    },
+    {
+      "id": "terrain.sand",
+      "category": "terrain",
+      "source": "terrain-sand.png",
+      "output": "terrain/sand.png",
+      "width": 64,
+      "height": 64,
+      "fit": "cover"
+    },
+    {
+      "id": "terrain.water",
+      "category": "terrain",
+      "source": "terrain-water.png",
+      "output": "terrain/water.png",
+      "width": 64,
+      "height": 64,
+      "fit": "cover"
+    },
+    {
+      "id": "terrain.floor",
+      "category": "terrain",
+      "source": "terrain-floor.png",
+      "output": "terrain/floor.png",
+      "width": 64,
+      "height": 64,
+      "fit": "cover"
+    },
+    {
+      "id": "terrain.dirt",
+      "category": "terrain",
+      "source": "terrain-dirt.png",
+      "output": "terrain/dirt.png",
+      "width": 64,
+      "height": 64,
+      "fit": "cover"
+    },
+    {
+      "id": "terrain.road",
+      "category": "terrain",
+      "source": "terrain-road.png",
+      "output": "terrain/road.png",
+      "width": 64,
+      "height": 64,
+      "fit": "cover"
+    },
+    {
+      "id": "terrain.snow",
+      "category": "terrain",
+      "source": "terrain-snow.png",
+      "output": "terrain/snow.png",
+      "width": 64,
+      "height": 64,
+      "fit": "cover"
+    },
+    {
+      "id": "terrain.mud",
+      "category": "terrain",
+      "source": "terrain-mud.png",
+      "output": "terrain/mud.png",
+      "width": 64,
+      "height": 64,
+      "fit": "cover"
+    },
+    {
+      "id": "terrain.cobble",
+      "category": "terrain",
+      "source": "terrain-cobble.png",
+      "output": "terrain/cobble.png",
+      "width": 64,
+      "height": 64,
+      "fit": "cover"
+    },
+    {
+      "id": "terrain.dungeon_dark",
+      "category": "terrain",
+      "source": "terrain-dungeon-dark.png",
+      "output": "terrain/dungeon_dark.png",
+      "width": 64,
+      "height": 64,
+      "fit": "cover"
+    },
+    {
+      "id": "terrain.paved_road",
+      "category": "terrain",
+      "source": "terrain-paved-road.png",
+      "output": "terrain/paved_road.png",
+      "width": 64,
+      "height": 64,
+      "fit": "cover"
+    },
+    {
+      "id": "terrain.dry_rock",
+      "category": "terrain",
+      "source": "terrain-dry-rock.png",
+      "output": "terrain/dry_rock.png",
+      "width": 64,
+      "height": 64,
+      "fit": "cover"
+    },
+    {
+      "id": "terrain.swamp",
+      "category": "terrain",
+      "source": "terrain-swamp.png",
+      "output": "terrain/swamp.png",
+      "width": 64,
+      "height": 64,
+      "fit": "cover"
+    },
+    {
+      "id": "terrain.autumn_grass",
+      "category": "terrain",
+      "source": "terrain-autumn-grass.png",
+      "output": "terrain/autumn_grass.png",
+      "width": 64,
+      "height": 64,
+      "fit": "cover"
+    },
+    {
+      "id": "terrain.mossy_stone",
+      "category": "terrain",
+      "source": "terrain-mossy-stone.png",
+      "output": "terrain/mossy_stone.png",
+      "width": 64,
+      "height": 64,
+      "fit": "cover"
+    },
+    {
+      "id": "terrain.volcanic_ash",
+      "category": "terrain",
+      "source": "terrain-volcanic-ash.png",
+      "output": "terrain/volcanic_ash.png",
+      "width": 64,
+      "height": 64,
+      "fit": "cover"
+    },
+    {
+      "id": "terrain.stormy_water",
+      "category": "terrain",
+      "source": "terrain-stormy-water.png",
+      "output": "terrain/stormy_water.png",
+      "width": 64,
+      "height": 64,
+      "fit": "cover"
+    },
+    {
+      "id": "object.house",
+      "category": "object",
+      "source": "object-house.png",
+      "output": "objects/house.png",
+      "width": 256,
+      "height": 256,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.tree",
+      "category": "object",
+      "source": "object-tree.png",
+      "output": "objects/tree.png",
+      "width": 128,
+      "height": 128,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.rock",
+      "category": "object",
+      "source": "object-rock.png",
+      "output": "objects/rock.png",
+      "width": 64,
+      "height": 64,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.chest",
+      "category": "object",
+      "source": "object-chest.png",
+      "output": "objects/chest.png",
+      "width": 64,
+      "height": 64,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.campfire",
+      "category": "object",
+      "source": "object-campfire.png",
+      "output": "objects/campfire.png",
+      "width": 64,
+      "height": 64,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.signpost",
+      "category": "object",
+      "source": "object-signpost.png",
+      "output": "objects/signpost.png",
+      "width": 64,
+      "height": 64,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.statue",
+      "category": "object",
+      "source": "object-statue.png",
+      "output": "objects/statue.png",
+      "width": 154,
+      "height": 205,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.market_stall",
+      "category": "object",
+      "source": "object-market-stall.png",
+      "output": "objects/market_stall.png",
+      "width": 256,
+      "height": 256,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.blacksmith_forge",
+      "category": "object",
+      "source": "object-blacksmith-forge.png",
+      "output": "objects/blacksmith_forge.png",
+      "width": 128,
+      "height": 128,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.well",
+      "category": "object",
+      "source": "object-well.png",
+      "output": "objects/well.png",
+      "width": 128,
+      "height": 128,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.bridge",
+      "category": "object",
+      "source": "object-bridge.png",
+      "output": "objects/bridge.png",
+      "width": 128,
+      "height": 128,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.cave",
+      "category": "object",
+      "source": "object-cave.png",
+      "output": "objects/cave.png",
+      "width": 256,
+      "height": 256,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.tower",
+      "category": "object",
+      "source": "object-tower.png",
+      "output": "objects/tower.png",
+      "width": 256,
+      "height": 256,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.boulder",
+      "category": "object",
+      "source": "object-boulder.png",
+      "output": "objects/boulder.png",
+      "width": 128,
+      "height": 128,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.bush",
+      "category": "object",
+      "source": "object-bush.png",
+      "output": "objects/bush.png",
+      "width": 64,
+      "height": 64,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.flower_patch",
+      "category": "object",
+      "source": "object-flower-patch.png",
+      "output": "objects/flower_patch.png",
+      "width": 64,
+      "height": 64,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.mushroom_cluster",
+      "category": "object",
+      "source": "object-mushroom-cluster.png",
+      "output": "objects/mushroom_cluster.png",
+      "width": 64,
+      "height": 64,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.barrel",
+      "category": "object",
+      "source": "object-barrel.png",
+      "output": "objects/barrel.png",
+      "width": 64,
+      "height": 64,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.crate",
+      "category": "object",
+      "source": "object-crate.png",
+      "output": "objects/crate.png",
+      "width": 64,
+      "height": 64,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.fence",
+      "category": "object",
+      "source": "object-fence.png",
+      "output": "objects/fence.png",
+      "width": 64,
+      "height": 64,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.lamp",
+      "category": "object",
+      "source": "object-lamp.png",
+      "output": "objects/lamp.png",
+      "width": 64,
+      "height": 64,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "object.totem_pole",
+      "category": "object",
+      "source": "object-totem-pole.png",
+      "output": "objects/totem_pole.png",
+      "width": 128,
+      "height": 128,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "item.gold_coin",
+      "category": "item",
+      "source": "item-gold-coin.png",
+      "output": "items/gold_coin.png",
+      "width": 64,
+      "height": 64,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "item.copper_coin",
+      "category": "item",
+      "source": "items/copper_coin.png",
+      "output": "items/copper_coin.png",
+      "width": 64,
+      "height": 64,
+      "label": "Copper Coin",
+      "drawScale": 1,
+      "yOffsetTiles": 0,
+      "fit": "contain"
+    },
+    {
+      "id": "item.training_potion",
+      "category": "item",
+      "source": "item-training-potion.png",
+      "output": "items/training_potion.png",
+      "width": 64,
+      "height": 64,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "item.training_sword",
+      "category": "item",
+      "source": "item-training-sword.png",
+      "output": "items/training_sword.png",
+      "width": 64,
+      "height": 64,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "item.training_bomb",
+      "category": "item",
+      "source": "item-training-bomb.png",
+      "output": "items/training_bomb.png",
+      "width": 64,
+      "height": 64,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "item.protective_pendant",
+      "category": "item",
+      "source": "item-protective-pendant.png",
+      "output": "items/protective_pendant.png",
+      "width": 64,
+      "height": 64,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    },
+    {
+      "id": "item.giants_belt",
+      "category": "item",
+      "source": "item-giants-belt.png",
+      "output": "items/giants_belt.png",
+      "width": 64,
+      "height": 64,
+      "fit": "contain",
+      "transparentKey": "#ff00ff"
+    }
+  ]
+}

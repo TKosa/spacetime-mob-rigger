@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="petal" cx="0.38" cy="0.28" r="0.82">
+      <stop offset="0" stop-color="#eef8ff"/>
+      <stop offset="0.55" stop-color="#9ed1ff"/>
+      <stop offset="1" stop-color="#457ec9"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#71b755"/>
+      <stop offset="1" stop-color="#356c2d"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="32" cy="54" rx="11" ry="4" fill="#1d2519" opacity="0.18"/>
+  <g stroke="#3f8222" stroke-width="2" stroke-linecap="round" fill="none">
+    <path d="M27 52c0-8-1-15-2-22"/>
+    <path d="M37 52c0-8 1-15 2-22"/>
+  </g>
+  <g fill="url(#leaf)">
+    <ellipse cx="24" cy="43" rx="7" ry="4.5" transform="rotate(-22 24 43)"/>
+    <ellipse cx="40" cy="43" rx="7" ry="4.5" transform="rotate(22 40 43)"/>
+  </g>
+  <g>
+    <g transform="translate(25 28)">
+      <ellipse cx="0" cy="-4" rx="2.4" ry="4.6" fill="url(#petal)"/>
+      <ellipse cx="3.2" cy="-1.2" rx="2.4" ry="4.6" fill="url(#petal)" transform="rotate(72 3.2 -1.2)"/>
+      <ellipse cx="2" cy="3.1" rx="2.4" ry="4.6" fill="url(#petal)" transform="rotate(144 2 3.1)"/>
+      <ellipse cx="-2" cy="3.1" rx="2.4" ry="4.6" fill="url(#petal)" transform="rotate(216 -2 3.1)"/>
+      <ellipse cx="-3.2" cy="-1.2" rx="2.4" ry="4.6" fill="url(#petal)" transform="rotate(288 -3.2 -1.2)"/>
+      <circle r="1.7" fill="#f0d873"/>
+    </g>
+    <g transform="translate(39 28)">
+      <ellipse cx="0" cy="-4" rx="2.4" ry="4.6" fill="url(#petal)"/>
+      <ellipse cx="3.2" cy="-1.2" rx="2.4" ry="4.6" fill="url(#petal)" transform="rotate(72 3.2 -1.2)"/>
+      <ellipse cx="2" cy="3.1" rx="2.4" ry="4.6" fill="url(#petal)" transform="rotate(144 2 3.1)"/>
+      <ellipse cx="-2" cy="3.1" rx="2.4" ry="4.6" fill="url(#petal)" transform="rotate(216 -2 3.1)"/>
+      <ellipse cx="-3.2" cy="-1.2" rx="2.4" ry="4.6" fill="url(#petal)" transform="rotate(288 -3.2 -1.2)"/>
+      <circle r="1.7" fill="#f0d873"/>
+    </g>
+  </g>
+</svg>

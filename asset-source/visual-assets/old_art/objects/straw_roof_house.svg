@@ -1,0 +1,342 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#fdfcfb" />
+      <stop offset="100%" stop-color="#e2e1e4" />
+    </radialGradient>
+    <!-- Wall Gradient with Ambient Occlusion -->
+    <radialGradient id="wallGrad" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#F2ECD9" />
+      <stop offset="70%" stop-color="#E2D4B6" />
+      <stop offset="100%" stop-color="#CBB691" />
+    </radialGradient>
+    <!-- Wood Base Gradient -->
+    <linearGradient id="woodGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4B2D16" />
+      <stop offset="15%" stop-color="#613D22" />
+      <stop offset="50%" stop-color="#52321A" />
+      <stop offset="85%" stop-color="#3D2311" />
+      <stop offset="100%" stop-color="#2D180A" />
+    </linearGradient>
+    <!-- Vertical Wood Gradient -->
+    <linearGradient id="woodVertical" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3D2311" />
+      <stop offset="30%" stop-color="#5C381E" />
+      <stop offset="70%" stop-color="#4A2A14" />
+      <stop offset="100%" stop-color="#2A1608" />
+    </linearGradient>
+    <!-- Wood Bevel Highlight -->
+    <linearGradient id="woodHighlight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#805536" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#805536" stop-opacity="0" />
+    </linearGradient>
+    <!-- Stone Gradients -->
+    <linearGradient id="stone1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#939A9F" />
+      <stop offset="100%" stop-color="#6F757A" />
+    </linearGradient>
+    <linearGradient id="stone2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#858D92" />
+      <stop offset="100%" stop-color="#636A6E" />
+    </linearGradient>
+    <linearGradient id="stone3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7B8388" />
+      <stop offset="100%" stop-color="#5A6165" />
+    </linearGradient>
+    <!-- Roof Thatch Gradients -->
+    <linearGradient id="roofBaseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCE17A" />
+      <stop offset="40%" stop-color="#E5AE35" />
+      <stop offset="80%" stop-color="#BA7E18" />
+      <stop offset="100%" stop-color="#875A0E" />
+    </linearGradient>
+    <linearGradient id="roofShadowMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B87D17" />
+      <stop offset="100%" stop-color="#5E3E07" />
+    </linearGradient>
+    <linearGradient id="roofShadowDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A3105" />
+      <stop offset="100%" stop-color="#241601" />
+    </linearGradient>
+    <!-- Glass & Window Gradients -->
+    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B2836" />
+      <stop offset="50%" stop-color="#0E161F" />
+      <stop offset="100%" stop-color="#070A0F" />
+    </linearGradient>
+    <!-- Knob Gradient -->
+    <radialGradient id="knobGrad" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFF2A8" />
+      <stop offset="40%" stop-color="#D4AA22" />
+      <stop offset="100%" stop-color="#7A5D07" />
+    </radialGradient>
+    <!-- Drop Shadow Filters -->
+    <filter id="dropShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#000" flood-opacity="0.25" />
+    </filter>
+    <filter id="overhangShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#000" flood-opacity="0.35" />
+    </filter>
+    <!-- Shared Roof Shapes for 3D Layering -->
+    <path id="mainRoof" d="M 65 225 C 65 130 120 80 200 80 C 280 80 335 130 335 225 Q 325 235 315 222 Q 305 238 290 220 Q 275 235 260 225 Q 245 238 230 222 Q 215 235 200 225 Q 185 240 170 225 Q 155 236 140 222 Q 125 238 110 225 Q 95 235 80 220 Q 70 230 65 225 Z" />
+    <path id="topRoof" d="M 125 125 C 125 70 155 40 200 40 C 245 40 275 70 275 125 Q 260 135 245 122 Q 230 138 215 125 Q 200 135 185 122 Q 170 138 155 125 Q 140 135 125 125 Z" />
+  </defs>
+  <!-- Background Canvas -->
+  <!-- Global Ground Shadow -->
+  <ellipse cx="200" cy="328" rx="120" ry="12" fill="#000" opacity="0.15" filter="url(#dropShadow)" />
+  <!-- ================= FOUNDATION ================= -->
+  <g id="foundation">
+    <!-- Foundation Base Box -->
+    <rect x="95" y="300" width="210" height="26" fill="#44494D" />
+    <!-- Row 1 Stones -->
+    <path d="M 95 300 L 130 300 L 130 312 L 95 312 Z" fill="url(#stone1)" stroke="#333" stroke-width="1.5" />
+    <path d="M 130 300 L 170 300 L 170 312 L 130 312 Z" fill="url(#stone2)" stroke="#333" stroke-width="1.5" />
+    <path d="M 170 300 L 210 300 L 210 312 L 170 312 Z" fill="url(#stone3)" stroke="#333" stroke-width="1.5" />
+    <path d="M 210 300 L 250 300 L 250 312 L 210 312 Z" fill="url(#stone1)" stroke="#333" stroke-width="1.5" />
+    <path d="M 250 300 L 285 300 L 285 312 L 250 312 Z" fill="url(#stone2)" stroke="#333" stroke-width="1.5" />
+    <path d="M 285 300 L 305 300 L 305 312 L 285 312 Z" fill="url(#stone3)" stroke="#333" stroke-width="1.5" />
+    <!-- Row 2 Stones (Halved height) -->
+    <path d="M 95 312 L 115 312 L 115 319 L 95 319 Z" fill="url(#stone3)" stroke="#333" stroke-width="1.5" />
+    <path d="M 115 312 L 150 312 L 150 319 L 115 319 Z" fill="url(#stone1)" stroke="#333" stroke-width="1.5" />
+    <path d="M 150 312 L 190 312 L 190 319 L 150 319 Z" fill="url(#stone2)" stroke="#333" stroke-width="1.5" />
+    <path d="M 190 312 L 230 312 L 230 319 L 190 319 Z" fill="url(#stone3)" stroke="#333" stroke-width="1.5" />
+    <path d="M 230 312 L 270 312 L 270 319 L 230 319 Z" fill="url(#stone1)" stroke="#333" stroke-width="1.5" />
+    <path d="M 270 312 L 305 312 L 305 319 L 270 319 Z" fill="url(#stone2)" stroke="#333" stroke-width="1.5" />
+    <!-- Row 3 Stones (Halved height) -->
+    <path d="M 95 319 L 140 319 L 140 326 L 95 326 Z" fill="url(#stone2)" stroke="#333" stroke-width="1.5" />
+    <path d="M 140 319 L 180 319 L 180 326 L 140 326 Z" fill="url(#stone3)" stroke="#333" stroke-width="1.5" />
+    <path d="M 180 319 L 220 319 L 220 326 L 180 326 Z" fill="url(#stone1)" stroke="#333" stroke-width="1.5" />
+    <path d="M 220 319 L 260 319 L 260 326 L 220 326 Z" fill="url(#stone2)" stroke="#333" stroke-width="1.5" />
+    <path d="M 260 319 L 305 319 L 305 326 L 260 326 Z" fill="url(#stone3)" stroke="#333" stroke-width="1.5" />
+    <!-- Stone Top Edge Highlights for Realism -->
+    <g fill="#FFF" opacity="0.15">
+      <rect x="96" y="301" width="33" height="1.5" />
+      <rect x="131" y="301" width="38" height="1.5" />
+      <rect x="171" y="301" width="38" height="1.5" />
+      <rect x="211" y="301" width="38" height="1.5" />
+      <rect x="251" y="301" width="33" height="1.5" />
+      <rect x="286" y="301" width="18" height="1.5" />
+      <rect x="96" y="313" width="18" height="1.5" />
+      <rect x="116" y="313" width="33" height="1.5" />
+      <rect x="151" y="313" width="38" height="1.5" />
+      <rect x="191" y="313" width="38" height="1.5" />
+      <rect x="231" y="313" width="38" height="1.5" />
+      <rect x="271" y="313" width="33" height="1.5" />
+      <rect x="96" y="320" width="43" height="1.5" />
+      <rect x="141" y="320" width="38" height="1.5" />
+      <rect x="181" y="320" width="38" height="1.5" />
+      <rect x="221" y="320" width="38" height="1.5" />
+      <rect x="261" y="320" width="43" height="1.5" />
+    </g>
+  </g>
+  <!-- ================= WALLS ================= -->
+  <g id="walls">
+    <rect x="100" y="200" width="200" height="100" fill="url(#wallGrad)" />
+    <!-- Cast shadow from top wooden beam onto the wall -->
+    <rect x="100" y="215" width="200" height="8" fill="#000" opacity="0.15" />
+    <!-- Cast shadow from side beams onto the wall -->
+    <rect x="115" y="215" width="6" height="85" fill="#000" opacity="0.08" />
+    <rect x="279" y="215" width="6" height="85" fill="#000" opacity="0.08" />
+    <!-- Wall Imperfections / Cracks (Realism) -->
+    <path d="M 125 220 Q 123 230 128 235" stroke="#C4B495" stroke-width="1" fill="none" opacity="0.6" />
+    <path d="M 285 285 Q 280 275 283 268" stroke="#C4B495" stroke-width="1" fill="none" opacity="0.6" />
+  </g>
+  <!-- ================= WOOD FRAMING ================= -->
+  <g id="wood-framing">
+    <!-- Bottom Horizontal Beam -->
+    <rect x="90" y="295" width="220" height="10" rx="2" fill="url(#woodGrad)" />
+    <rect x="90" y="295" width="220" height="3" fill="url(#woodHighlight)" rx="2" />
+    <line x1="92" y1="305" x2="308" y2="305" stroke="#1A0D05" stroke-width="2" />
+    <!-- Left Vertical Beam -->
+    <rect x="100" y="215" width="15" height="80" fill="url(#woodVertical)" />
+    <rect x="100" y="215" width="3" height="80" fill="#754C2D" opacity="0.5" />
+    <line x1="115" y1="215" x2="115" y2="295" stroke="#1A0D05" stroke-width="2" />
+    <!-- Right Vertical Beam -->
+    <rect x="285" y="215" width="15" height="80" fill="url(#woodVertical)" />
+    <rect x="285" y="215" width="3" height="80" fill="#754C2D" opacity="0.5" />
+    <line x1="300" y1="215" x2="300" y2="295" stroke="#1A0D05" stroke-width="2" />
+    <!-- Top Horizontal Beam (Thickest) -->
+    <rect x="85" y="200" width="230" height="15" rx="3" fill="url(#woodGrad)" filter="url(#overhangShadow)" />
+    <rect x="85" y="200" width="230" height="4" fill="url(#woodHighlight)" rx="3" />
+    <line x1="88" y1="215" x2="312" y2="215" stroke="#1A0D05" stroke-width="2" />
+    <!-- Wood Grain Textures (Subtle curves on beams) -->
+    <g stroke="#301A0C" stroke-width="0.8" fill="none" opacity="0.6">
+      <!-- Bottom beam grain -->
+      <path d="M 100 298 Q 150 297 200 299 Q 250 301 300 298" />
+      <!-- Top beam grain -->
+      <path d="M 90 205 Q 140 204 180 207 Q 240 209 300 205" />
+      <path d="M 95 210 Q 150 211 210 208 Q 260 206 310 210" />
+      <!-- Left beam grain -->
+      <path d="M 105 220 Q 107 250 104 290" />
+      <!-- Right beam grain -->
+      <path d="M 290 220 Q 292 250 289 290" />
+    </g>
+  </g>
+  <!-- ================= WINDOWS ================= -->
+  <!-- LEFT WINDOW -->
+  <g id="window-left">
+    <!-- Window Cast Shadow -->
+    <rect x="128" y="238" width="40" height="40" fill="#000" opacity="0.2" filter="url(#dropShadow)" />
+    <!-- Outer Frame -->
+    <rect x="125" y="235" width="40" height="40" fill="url(#woodGrad)" rx="2" />
+    <!-- Inner Dark Shadow -->
+    <rect x="130" y="240" width="30" height="30" fill="#1A0D05" />
+    <!-- Glass Base -->
+    <rect x="131" y="241" width="28" height="28" fill="url(#glassGrad)" />
+    <!-- Glass Reflections -->
+    <polygon points="131,250 150,241 155,241 131,255" fill="#FFF" opacity="0.15" />
+    <polygon points="140,269 159,260 159,265 145,269" fill="#FFF" opacity="0.1" />
+    <!-- Wooden Mullions (Crossbars) -->
+    <rect x="143" y="241" width="4" height="28" fill="url(#woodVertical)" />
+    <rect x="131" y="253" width="28" height="4" fill="url(#woodGrad)" />
+    <!-- Mullion Highlights -->
+    <rect x="143" y="241" width="1" height="28" fill="#754C2D" opacity="0.6" />
+    <rect x="131" y="253" width="28" height="1" fill="#754C2D" opacity="0.6" />
+  </g>
+  <!-- RIGHT WINDOW -->
+  <g id="window-right">
+    <!-- Window Cast Shadow -->
+    <rect x="238" y="238" width="40" height="40" fill="#000" opacity="0.2" filter="url(#dropShadow)" />
+    <!-- Outer Frame -->
+    <rect x="235" y="235" width="40" height="40" fill="url(#woodGrad)" rx="2" />
+    <!-- Inner Dark Shadow -->
+    <rect x="240" y="240" width="30" height="30" fill="#1A0D05" />
+    <!-- Glass Base -->
+    <rect x="241" y="241" width="28" height="28" fill="url(#glassGrad)" />
+    <!-- Glass Reflections -->
+    <polygon points="241,250 260,241 265,241 241,255" fill="#FFF" opacity="0.15" />
+    <polygon points="250,269 269,260 269,265 255,269" fill="#FFF" opacity="0.1" />
+    <!-- Wooden Mullions (Crossbars) -->
+    <rect x="253" y="241" width="4" height="28" fill="url(#woodVertical)" />
+    <rect x="241" y="253" width="28" height="4" fill="url(#woodGrad)" />
+    <!-- Mullion Highlights -->
+    <rect x="253" y="241" width="1" height="28" fill="#754C2D" opacity="0.6" />
+    <rect x="241" y="253" width="28" height="1" fill="#754C2D" opacity="0.6" />
+  </g>
+  <!-- ================= DOOR ================= -->
+  <g id="door">
+    <!-- Door Frame Cast Shadow -->
+    <rect x="175" y="220" width="50" height="80" fill="#000" opacity="0.25" filter="url(#dropShadow)" />
+    <!-- Outer Door Frame -->
+    <path d="M 175 220 L 225 220 L 225 300 L 220 300 L 220 225 L 180 225 L 180 300 L 175 300 Z" fill="url(#woodVertical)" />
+    <!-- Frame Top Lintel (Thicker) -->
+    <rect x="172" y="215" width="56" height="10" rx="2" fill="url(#woodGrad)" filter="url(#overhangShadow)" />
+    <rect x="172" y="215" width="56" height="3" fill="url(#woodHighlight)" rx="2" />
+    <!-- Inner Door Shadow -->
+    <rect x="180" y="225" width="40" height="75" fill="#140A03" />
+    <!-- Door Planks Base -->
+    <rect x="182" y="225" width="36" height="75" fill="url(#woodVertical)" />
+    <!-- Individual Planks & Gaps -->
+    <g stroke="#1A0D05" stroke-width="1.5">
+      <line x1="191" y1="225" x2="191" y2="300" />
+      <line x1="200" y1="225" x2="200" y2="300" />
+      <line x1="209" y1="225" x2="209" y2="300" />
+    </g>
+    <!-- Plank Highlights -->
+    <g stroke="#754C2D" stroke-width="1" opacity="0.5">
+      <line x1="183" y1="225" x2="183" y2="300" />
+      <line x1="192" y1="225" x2="192" y2="300" />
+      <line x1="201" y1="225" x2="201" y2="300" />
+      <line x1="210" y1="225" x2="210" y2="300" />
+    </g>
+    <!-- Iron Hinges -->
+    <rect x="182" y="235" width="12" height="4" fill="#222" rx="1" />
+    <circle cx="192" cy="237" r="1.5" fill="#111" />
+    <circle cx="185" cy="237" r="1" fill="#555" />
+    <rect x="182" y="285" width="12" height="4" fill="#222" rx="1" />
+    <circle cx="192" cy="287" r="1.5" fill="#111" />
+    <circle cx="185" cy="287" r="1" fill="#555" />
+    <!-- Brass Doorknob -->
+    <circle cx="212" cy="265" r="4" fill="#1A0D05" />
+    <!-- Shadow Base -->
+    <circle cx="211" cy="264" r="3.5" fill="url(#knobGrad)" />
+    <circle cx="210" cy="263" r="1" fill="#FFF" opacity="0.6" />
+    <!-- Specular Highlight -->
+  </g>
+  <!-- ================= ROOF ================= -->
+  <!-- The roof uses layered identical paths shifted vertically to create immense 3D volume and thickness. -->
+  <g id="roof" transform="matrix(0.85 0 0 0.8 27.194193 17.500137)">
+    <!-- Cast Shadow on Wall -->
+    <use href="#mainRoof" transform="translate(0, 15)" fill="#000" opacity="0.2" filter="url(#dropShadow)" />
+    <!-- MAIN ROOF (LOWER TIER) -->
+    <!-- 1. Deepest Shadow Layer -->
+    <use href="#mainRoof" transform="translate(0, 10)" fill="url(#roofShadowDark)" />
+    <!-- 2. Mid Shadow Layer -->
+    <use href="#mainRoof" transform="translate(0, 5)" fill="url(#roofShadowMid)" />
+    <!-- 3. Base Color Layer -->
+    <use href="#mainRoof" fill="url(#roofBaseGrad)" />
+    <!-- Main Roof Thatch Strands (Textural Realism) -->
+    <!-- These sweeping curves follow the contour of the dome -->
+    <g fill="none" stroke-linecap="round" opacity="0.75">
+      <!-- Left side sweeping left -->
+      <path d="M 190 85 Q 130 150 70 226" stroke="#FFE9A6" stroke-width="1.5" transform="matrix(1 0 0 1 -6.112884 -19.402395)" />
+      <path d="M 185 85 Q 120 150 85 220" stroke="#9C6B13" stroke-width="2" />
+      <path d="M 175 85 Q 110 150 98 226" stroke="#FFE9A6" stroke-width="1" transform="translate(8.570425420350489 0.17140850840704047)" />
+      <path d="M 165 85 Q 100 150 115 225" stroke="#D19A24" stroke-width="1.5" />
+      <path d="M 155 85 Q 105 150 128 226" stroke="#FFE9A6" stroke-width="2" transform="translate(15.426765756630886 -2.2283106092911282)" />
+      <path d="M 155 85 Q 105 150 128 226" stroke="#FFE9A6" stroke-width="2" transform="matrix(0.8 0 0 0.8 2.893463 37.546378)" id="2" />
+      <path d="M 155 85 Q 105 150 128 226" stroke="#FFE9A6" stroke-width="2" transform="matrix(0.8 0 0 0.8 -10.102325 45.608231)" id="3" />
+      <path d="M 145 85 Q 110 150 144 225" stroke="#7A520B" stroke-width="1.5" transform="translate(23.925159059313273 4.301152543296155)" />
+      <path d="M 135 85 Q 115 150 158 226" stroke="#FFE9A6" stroke-width="1" transform="translate(36.82861563062835 3.225864407472102)" />
+      <!-- Center flowing straight -->
+      <path d="M 200 85 Q 200 150 172 225" stroke="#D19A24" stroke-width="2" />
+      <path d="M 195 85 Q 190 150 186 226" stroke="#FFE9A6" stroke-width="1.5" />
+      <path d="M 205 85 Q 210 150 202 225" stroke="#7A520B" stroke-width="1.5" />
+      <path d="M 210 85 Q 215 150 216 226" stroke="#FFE9A6" stroke-width="2" />
+      <path d="M 215 85 Q 220 150 232 225" stroke="#D19A24" stroke-width="1.5" />
+      <!-- Right side sweeping right -->
+      <path d="M 225 85 Q 240 150 248 226" stroke="#FFE9A6" stroke-width="1" />
+      <path d="M 235 85 Q 250 150 262 225" stroke="#7A520B" stroke-width="1.5" />
+      <path d="M 245 85 Q 260 150 278 226" stroke="#FFE9A6" stroke-width="2" />
+      <path d="M 255 85 Q 275 150 292 225" stroke="#D19A24" stroke-width="1.5" />
+      <path d="M 265 85 Q 290 150 308 226" stroke="#FFE9A6" stroke-width="1" />
+      <path d="M 265 85 Q 310 140 316 210" stroke="#9C6B13" stroke-width="2" transform="translate(12.075288224038502 20.26882203395601323)" />
+      <path d="M 265 85 Q 320 150 330 226" stroke="#FFE9A6" stroke-width="1.5" transform="translate(-9.147025434707643 -0.44259800490519297)" />
+      <path d="M 265 85 Q 320 150 330 226" stroke="#FFE9A6" stroke-width="1.5" transform="matrix(-1 0 0 1 -232.897811 -10.785275)" id="1" />
+      <!-- Extra filler strands for density -->
+      <path d="M 180 110 Q 140 170 106 225" stroke="#C48D1D" stroke-width="1.5" />
+      <path d="M 220 110 Q 260 170 294 225" stroke="#C48D1D" stroke-width="1.5" />
+      <path d="M 195 130 Q 185 180 166 225" stroke="#664307" stroke-width="1" />
+      <path d="M 205 130 Q 215 180 234 225" stroke="#664307" stroke-width="1" />
+    </g>
+    <!-- TOP ROOF (UPPER TIER) -->
+    <!-- 1. Drop Shadow from Top Roof onto Main Roof -->
+    <use href="#topRoof" transform="translate(0, 12)" fill="#000" opacity="0.3" filter="url(#dropShadow)" />
+    <!-- 2. Deepest Shadow Layer -->
+    <use href="#topRoof" transform="translate(0, 8)" fill="url(#roofShadowDark)" />
+    <!-- 3. Mid Shadow Layer -->
+    <use href="#topRoof" transform="translate(0, 4)" fill="url(#roofShadowMid)" />
+    <!-- 4. Base Color Layer -->
+    <use href="#topRoof" fill="url(#roofBaseGrad)" />
+    <!-- Top Roof Thatch Strands -->
+    <g fill="none" stroke-linecap="round" opacity="0.8">
+      <!-- Left curves -->
+      <path d="M 190 45 Q 160 80 130 126" stroke="#FFE9A6" stroke-width="1.5" />
+      <path d="M 185 45 Q 155 80 145 125" stroke="#A87417" stroke-width="1.5" />
+      <path d="M 180 45 Q 160 80 158 126" stroke="#FFE9A6" stroke-width="1" />
+      <path d="M 175 45 Q 165 80 172 125" stroke="#D19A24" stroke-width="2" />
+      <!-- Center -->
+      <path d="M 195 45 Q 190 80 186 126" stroke="#FFE9A6" stroke-width="1.5" />
+      <path d="M 200 45 Q 200 80 202 125" stroke="#664307" stroke-width="1.5" />
+      <path d="M 205 45 Q 210 80 216 126" stroke="#FFE9A6" stroke-width="1.5" />
+      <!-- Right curves -->
+      <path d="M 210 45 Q 230 80 230 125" stroke="#D19A24" stroke-width="2" />
+      <path d="M 215 45 Q 240 80 245 126" stroke="#FFE9A6" stroke-width="1" />
+      <path d="M 220 45 Q 245 80 258 125" stroke="#A87417" stroke-width="1.5" />
+      <path d="M 225 45 Q 255 80 270 126" stroke="#FFE9A6" stroke-width="1.5" />
+      <!-- Filler -->
+      <path d="M 190 70 Q 180 100 165 125" stroke="#C48D1D" stroke-width="1.5" />
+      <path d="M 210 70 Q 220 100 235 125" stroke="#C48D1D" stroke-width="1.5" />
+    </g>
+    <!-- Edge highlights to simulate light catching individual thick straws at the bottom -->
+    <path d="M 65 225 Q 70 230 80 220" stroke="#FFF2C2" stroke-width="1.5" fill="none" opacity="0.8" />
+    <path d="M 110 225 Q 125 238 140 222" stroke="#FFF2C2" stroke-width="1.5" fill="none" opacity="0.8" />
+    <path d="M 170 225 Q 185 240 200 225" stroke="#FFF2C2" stroke-width="1.5" fill="none" opacity="0.8" />
+    <path d="M 230 222 Q 245 238 260 225" stroke="#FFF2C2" stroke-width="1.5" fill="none" opacity="0.8" />
+    <path d="M 290 220 Q 305 238 315 222" stroke="#FFF2C2" stroke-width="1.5" fill="none" opacity="0.8" />
+    <path d="M 125 125 Q 140 135 155 125" stroke="#FFF2C2" stroke-width="1.5" fill="none" opacity="0.8" />
+    <path d="M 185 122 Q 200 135 215 125" stroke="#FFF2C2" stroke-width="1.5" fill="none" opacity="0.8" />
+    <path d="M 245 122 Q 260 135 275 125" stroke="#FFF2C2" stroke-width="1.5" fill="none" opacity="0.8" />
+  </g>
+</svg>

@@ -1,0 +1,112 @@
+{
+  "schema": "mmo-static-visual-assets-v1",
+  "assets": [
+    {
+      "id": "decal.wood_wall.source_horizontal_wall",
+      "label": "Wood Wall Horizontal",
+      "publicPath": "/visual-assets/decals/wood-walls/source-horizontal-wall.png",
+      "width": 64,
+      "height": 49,
+      "yOffsetTiles": 0,
+      "animated": false,
+      "targetWidthTiles": 1.001361,
+      "targetHeightTiles": 0.666667,
+      "anchorMode": "center",
+      "targetSizeBasis": "paintedTile"
+    },
+    {
+      "id": "decal.wood_wall.source_pillar",
+      "label": "Wood Wall Pillar",
+      "publicPath": "/visual-assets/decals/wood-walls/source-pillar.png",
+      "width": 39,
+      "height": 64,
+      "yOffsetTiles": -0.1875,
+      "animated": false,
+      "targetWidthTiles": 0.53625,
+      "targetHeightTiles": 0.88,
+      "anchorMode": "center",
+      "targetSizeBasis": "paintedTile"
+    },
+    {
+      "id": "decal.wood_wall.source_pillar_top",
+      "label": "Wood Wall Pillar Top",
+      "publicPath": "/visual-assets/decals/wood-walls/source-pillar-top.png",
+      "width": 39,
+      "height": 34,
+      "yOffsetTiles": 0,
+      "animated": false,
+      "targetWidthTiles": 0.497059,
+      "targetHeightTiles": 0.433334,
+      "anchorMode": "center",
+      "targetSizeBasis": "paintedTile"
+    },
+    {
+      "id": "decal.wood_wall.source_vertical_wall",
+      "label": "Wood Wall Vertical",
+      "publicPath": "/visual-assets/decals/wood-walls/source-vertical-wall.png",
+      "width": 36,
+      "height": 96,
+      "yOffsetTiles": 0,
+      "animated": false,
+      "targetWidthTiles": 0.5,
+      "targetHeightTiles": 1,
+      "anchorMode": "center",
+      "targetSizeBasis": "paintedTile"
+    },
+    {
+      "id": "object.tutorial_alchemy_table",
+      "label": "Tutorial Alchemy Table",
+      "publicPath": "/visual-assets/maps/overworld/props/tutorial/tutorial-alchemy-table.png",
+      "width": 128,
+      "height": 128,
+      "yOffsetTiles": 0,
+      "animated": false,
+      "targetWidthTiles": 1.6,
+      "targetHeightTiles": 1.6
+    },
+    {
+      "id": "object.tutorial_bed",
+      "label": "Tutorial Bed",
+      "publicPath": "/visual-assets/maps/overworld/props/tutorial/tutorial-bed.png",
+      "width": 128,
+      "height": 128,
+      "yOffsetTiles": 0,
+      "animated": false,
+      "targetWidthTiles": 2.4,
+      "targetHeightTiles": 2.4
+    },
+    {
+      "id": "object.tutorial_box",
+      "label": "Tutorial Box",
+      "publicPath": "/visual-assets/maps/overworld/props/tutorial/tutorial-box.png",
+      "width": 128,
+      "height": 128,
+      "yOffsetTiles": 0,
+      "animated": false,
+      "targetWidthTiles": 1.1,
+      "targetHeightTiles": 1.1
+    },
+    {
+      "id": "object.tutorial_door",
+      "label": "Tutorial Door",
+      "publicPath": "/visual-assets/maps/overworld/props/tutorial/tutorial-door.png",
+      "width": 128,
+      "height": 128,
+      "yOffsetTiles": -0.1,
+      "animated": false,
+      "targetWidthTiles": 1.2,
+      "targetHeightTiles": 1.2
+    },
+    {
+      "id": "object.tutorial_door_open",
+      "label": "Tutorial Door Open",
+      "publicPath": "/visual-assets/maps/overworld/props/tutorial/tutorial-door-open.png",
+      "width": 128,
+      "height": 128,
+      "yOffsetTiles": -0.1,
+      "animated": false,
+      "targetWidthTiles": 1.2,
+      "targetHeightTiles": 1.2
+    }
+  ]
+}

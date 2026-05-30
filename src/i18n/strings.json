@@ -1,0 +1,1218 @@
+{
+  "i18n": {
+    "languages": {
+      "en": {
+        "label": {
+          "en": "English",
+          "fr": "Anglais"
+        }
+      },
+      "fr": {
+        "label": {
+          "en": "French",
+          "fr": "Français"
+        }
+      }
+    }
+  },
+  "settings": {
+    "title": {
+      "en": "Settings",
+      "fr": "Paramètres"
+    },
+    "languageLabel": {
+      "en": "Language",
+      "fr": "Langue"
+    },
+    "rendererLabel": {
+      "en": "Renderer",
+      "fr": "Rendu"
+    },
+    "renderers": {
+      "2d": {
+        "en": "2D",
+        "fr": "2D"
+      },
+      "3d": {
+        "en": "3D",
+        "fr": "3D"
+      }
+    },
+    "reloadHint": {
+      "en": "Changes apply after reload.",
+      "fr": "Les changements s'appliquent après rechargement."
+    },
+    "cacheFramesLabel": {
+      "en": "Cache animation frames",
+      "fr": "Mettre en cache les images d'animation"
+    }
+  },
+  "app": {
+    "title": {
+      "en": "MMO Renderer Scaffold",
+      "fr": "Rendu MMO"
+    },
+    "authFailed": {
+      "en": "Authentication failed",
+      "fr": "Échec de l'authentification"
+    },
+    "logoffFailed": {
+      "en": "Failed to log off: {error}",
+      "fr": "Échec de la déconnexion : {error}"
+    }
+  },
+  "hud": {
+    "nextTickPending": {
+      "en": "Next tick pending…",
+      "fr": "Prochain tick en attente…"
+    },
+    "connecting": {
+      "en": "Connecting to SpaceTimeDB...",
+      "fr": "Connexion à SpaceTimeDB..."
+    },
+    "loadingWorld": {
+      "en": "Loading world...",
+      "fr": "Chargement du monde..."
+    },
+    "tickStatus": {
+      "en": "Tick: {tick} | Pos: ({x},{y}) | Queue: {queue}",
+      "fr": "Tick : {tick} | Pos : ({x},{y}) | File : {queue}"
+    },
+    "mapStatus": {
+      "en": "Map: {mapId} | Pos: ({x},{y})",
+      "fr": "Carte : {mapId} | Pos : ({x},{y})"
+    },
+    "errorLoadingMap": {
+      "en": "Error loading map",
+      "fr": "Erreur de chargement de la carte"
+    }
+  },
+  "controls": {
+    "directionalGroup": {
+      "en": "Directional movement",
+      "fr": "Déplacement directionnel"
+    },
+    "moveUp": {
+      "en": "Move up",
+      "fr": "Monter"
+    },
+    "moveLeft": {
+      "en": "Move left",
+      "fr": "Aller à gauche"
+    },
+    "moveRight": {
+      "en": "Move right",
+      "fr": "Aller à droite"
+    },
+    "moveDown": {
+      "en": "Move down",
+      "fr": "Descendre"
+    }
+  },
+  "pause": {
+    "title": {
+      "en": "Paused",
+      "fr": "Pause"
+    },
+    "hint": {
+      "en": "Press Esc or click to resume.",
+      "fr": "Appuie sur Échap ou clique pour reprendre."
+    },
+    "unpause": {
+      "en": "Unpause",
+      "fr": "Reprendre"
+    },
+    "dungeons": {
+      "en": "Dungeons",
+      "fr": "Donjons"
+    },
+    "logoff": {
+      "en": "Log Off",
+      "fr": "Se déconnecter"
+    },
+    "keyBindings": {
+      "en": "Key Bindings",
+      "fr": "Raccourcis clavier"
+    },
+    "selectDungeon": {
+      "en": "Select Dungeon",
+      "fr": "Choisir un donjon"
+    },
+    "back": {
+      "en": "Back",
+      "fr": "Retour"
+    },
+    "statusPaused": {
+      "en": "Paused",
+      "fr": "En pause"
+    },
+    "statusResumed": {
+      "en": "Resumed",
+      "fr": "Repris"
+    }
+  },
+  "keyBindings": {
+    "title": {
+      "en": "Key Bindings",
+      "fr": "Raccourcis clavier"
+    },
+    "apply": {
+      "en": "Apply",
+      "fr": "Appliquer"
+    },
+    "cancel": {
+      "en": "Cancel",
+      "fr": "Annuler"
+    },
+    "reset": {
+      "en": "Reset Defaults",
+      "fr": "Réinitialiser"
+    },
+    "unboundActions": {
+      "en": "Unbound Actions",
+      "fr": "Actions non assignées"
+    },
+    "dragHint": {
+      "en": "Drag actions to keys to bind them",
+      "fr": "Glissez les actions sur les touches"
+    },
+    "pressPrompt": {
+      "en": "Press a key...",
+      "fr": "Appuyez sur une touche..."
+    },
+    "keys": {
+      "space": {
+        "en": "Space",
+        "fr": "Espace"
+      },
+      "arrowUp": {
+        "en": "Up",
+        "fr": "Haut"
+      },
+      "arrowDown": {
+        "en": "Down",
+        "fr": "Bas"
+      },
+      "arrowLeft": {
+        "en": "Left",
+        "fr": "Gauche"
+      },
+      "arrowRight": {
+        "en": "Right",
+        "fr": "Droite"
+      }
+    },
+    "actions": {
+      "moveUp": {
+        "en": "Move Up",
+        "fr": "Monter"
+      },
+      "moveDown": {
+        "en": "Move Down",
+        "fr": "Descendre"
+      },
+      "moveLeftOrDownLeft": {
+        "en": "Move Left / Down-Left",
+        "fr": "Aller a gauche / bas-gauche"
+      },
+      "moveRightOrDownRight": {
+        "en": "Move Right / Down-Right",
+        "fr": "Aller a droite / bas-droite"
+      },
+      "moveUpLeft": {
+        "en": "Move Up-Left",
+        "fr": "Monter a gauche"
+      },
+      "moveUpRight": {
+        "en": "Move Up-Right",
+        "fr": "Monter a droite"
+      },
+      "interact": {
+        "en": "Interact",
+        "fr": "Interagir"
+      },
+      "clearQueue": {
+        "en": "Clear Queue",
+        "fr": "Effacer la file"
+      },
+      "useItem": {
+        "en": "Use Item",
+        "fr": "Utiliser l'objet"
+      },
+      "toggleInventory": {
+        "en": "Inventory",
+        "fr": "Inventaire"
+      },
+      "toggleSkills": {
+        "en": "Skills",
+        "fr": "Competences"
+      },
+      "toggleCodex": {
+        "en": "Codex",
+        "fr": "Codex"
+      },
+      "toggleChat": {
+        "en": "Chat",
+        "fr": "Chat"
+      },
+      "toggleMinimap": {
+        "en": "Minimap",
+        "fr": "Mini-carte"
+      },
+      "toggleEquipment": {
+        "en": "Equipment",
+        "fr": "Équipement"
+      },
+      "toggleDebug": {
+        "en": "Debug Window",
+        "fr": "Fenêtre debug"
+      },
+      "toggleSocials": {
+        "en": "Social Menu",
+        "fr": "Menu social"
+      },
+      "toggleKeyBindings": {
+        "en": "Key Bindings",
+        "fr": "Raccourcis clavier"
+      },
+      "cameraPanUp": {
+        "en": "Camera Up",
+        "fr": "Caméra haut"
+      },
+      "cameraPanDown": {
+        "en": "Camera Down",
+        "fr": "Caméra bas"
+      },
+      "cameraPanLeft": {
+        "en": "Camera Left",
+        "fr": "Caméra gauche"
+      },
+      "cameraPanRight": {
+        "en": "Camera Right",
+        "fr": "Caméra droite"
+      },
+      "cameraSnapToPlayer": {
+        "en": "Snap Camera",
+        "fr": "Recentrer caméra"
+      },
+      "toggleCharacter": {
+        "en": "Character",
+        "fr": "Personnage"
+      }
+    }
+  },
+  "inventory": {
+    "title": {
+      "en": "INVENTORY",
+      "fr": "INVENTAIRE"
+    },
+    "closeAria": {
+      "en": "Close inventory",
+      "fr": "Fermer l'inventaire"
+    },
+    "itemQuantity": {
+      "en": "×{qty}",
+      "fr": "×{qty}"
+    }
+  },
+  "codex": {
+    "title": {
+      "en": "CODEX",
+      "fr": "CODEX"
+    },
+    "closeAria": {
+      "en": "Close codex",
+      "fr": "Fermer le codex"
+    },
+    "tabs": {
+      "mobs": {
+        "en": "Mobs",
+        "fr": "Mobs"
+      },
+      "skillRegistry": {
+        "en": "Skill Registry",
+        "fr": "Registre Skills"
+      },
+      "mobRegistry": {
+        "en": "Mob Registry",
+        "fr": "Registre Mobs"
+      }
+    },
+    "empty": {
+      "en": "No codex entries yet.",
+      "fr": "Aucune entree du codex pour le moment."
+    },
+    "searchPlaceholder": {
+      "en": "Search by name",
+      "fr": "Rechercher par nom"
+    },
+    "pickerTitle": {
+      "en": "Select from Codex",
+      "fr": "Selectionner dans le codex"
+    },
+    "emptySkillRegistry": {
+      "en": "No skill definitions available.",
+      "fr": "Aucune definition de skill disponible."
+    },
+    "emptyMobRegistry": {
+      "en": "No mob definitions available.",
+      "fr": "Aucune definition de mob disponible."
+    }
+  },
+  "login": {
+    "title": {
+      "en": "Spacetime MMO",
+      "fr": "Spacetime MMO"
+    },
+    "usernamePlaceholder": {
+      "en": "Username",
+      "fr": "Nom d'utilisateur"
+    },
+    "passwordPlaceholder": {
+      "en": "Password",
+      "fr": "Mot de passe"
+    },
+    "environmentLabel": {
+      "en": "Connection target",
+      "fr": "Cible de connexion"
+    },
+    "environmentMaincloud": {
+      "en": "Maincloud",
+      "fr": "Maincloud"
+    },
+    "environmentLocal": {
+      "en": "Dev Environment",
+      "fr": "Environnement dev"
+    },
+    "loginButton": {
+      "en": "Login",
+      "fr": "Connexion"
+    },
+    "registerButton": {
+      "en": "Register",
+      "fr": "Inscription"
+    },
+    "cancelButton": {
+      "en": "Cancel (Use Config)",
+      "fr": "Annuler (utiliser la config)"
+    },
+    "usernameRequired": {
+      "en": "Username required",
+      "fr": "Nom d'utilisateur requis"
+    }
+  },
+  "minimap": {
+    "title": {
+      "en": "MINIMAP",
+      "fr": "MINICARTE"
+    },
+    "controls": {
+      "minimize": {
+        "en": "Minimize minimap",
+        "fr": "Réduire la minicarte"
+      },
+      "expand": {
+        "en": "Expand minimap",
+        "fr": "Développer la minicarte"
+      }
+    }
+  },
+  "chat": {
+    "title": {
+      "en": "CHAT",
+      "fr": "CHAT"
+    },
+    "systemName": {
+      "en": "System",
+      "fr": "Système"
+    },
+    "sender": {
+      "en": "{name}:",
+      "fr": "{name}:"
+    },
+    "controls": {
+      "minimize": {
+        "en": "Minimize chat",
+        "fr": "Réduire le chat"
+      },
+      "expand": {
+        "en": "Expand chat",
+        "fr": "Développer le chat"
+      }
+    },
+    "tabs": {
+      "all": {
+        "en": "ALL",
+        "fr": "TOUT"
+      },
+      "map": {
+        "en": "MAP",
+        "fr": "CARTE"
+      },
+      "friends": {
+        "en": "FRIENDS",
+        "fr": "AMIS"
+      },
+      "guild": {
+        "en": "GUILD",
+        "fr": "GUILDE"
+      },
+      "system": {
+        "en": "SYSTEM",
+        "fr": "SYSTÈME"
+      },
+      "whisper": {
+        "en": "WHISPER",
+        "fr": "CHUCHOTER"
+      }
+    },
+    "placeholders": {
+      "map": {
+        "en": "Chat to Map...",
+        "fr": "Chat sur la carte..."
+      },
+      "friends": {
+        "en": "Chat to Friends...",
+        "fr": "Chat avec les amis..."
+      },
+      "guild": {
+        "en": "Chat to Guild...",
+        "fr": "Chat de guilde..."
+      },
+      "whisper": {
+        "en": "Use /w <name> to whisper",
+        "fr": "Utilise /w <nom> pour chuchoter"
+      },
+      "system": {
+        "en": "System messages only",
+        "fr": "Messages système uniquement"
+      }
+    },
+    "tags": {
+      "system": {
+        "en": "[System]",
+        "fr": "[Système]"
+      },
+      "map": {
+        "en": "[Map]",
+        "fr": "[Carte]"
+      },
+      "guild": {
+        "en": "[Guild]",
+        "fr": "[Guilde]"
+      },
+      "friends": {
+        "en": "[Friends]",
+        "fr": "[Amis]"
+      },
+      "whisper": {
+        "en": "[Whisper]",
+        "fr": "[Chuchotement]"
+      }
+    },
+    "errors": {
+      "messageTooLong": {
+        "en": "[Error] Message too long ({len}/{max})",
+        "fr": "[Erreur] Message trop long ({len}/{max})"
+      },
+      "command": {
+        "en": "[Error] {error}",
+        "fr": "[Erreur] {error}"
+      },
+      "noGuild": {
+        "en": "[System] You are not in a guild.",
+        "fr": "[Système] Tu n'es pas dans une guilde."
+      },
+      "systemReadOnly": {
+        "en": "[System] This channel is read-only.",
+        "fr": "[Système] Ce canal est en lecture seule."
+      }
+    }
+  },
+  "admin": {
+    "toggleOpen": {
+      "en": "Close Admin",
+      "fr": "Fermer l'admin"
+    },
+    "toggleClosed": {
+      "en": "Admin Tools",
+      "fr": "Outils admin"
+    },
+    "headerTitle": {
+      "en": "Admin Console",
+      "fr": "Console admin"
+    },
+    "headerHint": {
+      "en": "Drag me",
+      "fr": "Glisse-moi"
+    },
+    "tabs": {
+      "npcs": {
+        "en": "NPCs",
+        "fr": "NPCs"
+      },
+      "players": {
+        "en": "Player Management",
+        "fr": "Gestion des joueurs"
+      }
+    },
+    "mapResetTitle": {
+      "en": "Map Reset",
+      "fr": "Réinitialisation de la carte"
+    },
+    "mapResetButton": {
+      "en": "Force Reseed (Wipe)",
+      "fr": "Forcer le réensemencement (effacer)"
+    },
+    "mapResetConfirm": {
+      "en": "Are you sure you want to WIPE and RESEED existing maps?",
+      "fr": "Es-tu sûr de vouloir EFFACER et RÉENSEMENCER les cartes existantes ?"
+    },
+    "npcsTitle": {
+      "en": "NPC Placement",
+      "fr": "Placement de NPCs"
+    },
+    "eraserTool": {
+      "en": "Eraser Tool",
+      "fr": "Outil gomme"
+    },
+    "clearTool": {
+      "en": "Clear Tool",
+      "fr": "Outil nettoyer"
+    },
+    "playersDesc": {
+      "en": "Scan the active map and confirm whether a player is present.",
+      "fr": "Scanne la carte active et confirme si un joueur est présent."
+    },
+    "playerPlaceholder": {
+      "en": "Player name",
+      "fr": "Nom du joueur"
+    },
+    "findPlayer": {
+      "en": "Find Player",
+      "fr": "Trouver un joueur"
+    },
+    "disconnectSession": {
+      "en": "Disconnect from Game",
+      "fr": "Déconnecter du jeu"
+    },
+    "bringPlayerHere": {
+      "en": "Bring Player Here",
+      "fr": "Amener le joueur ici"
+    },
+    "status": {
+      "scanning": {
+        "en": "Scanning…",
+        "fr": "Analyse…"
+      },
+      "disconnecting": {
+        "en": "Disconnecting from game…",
+        "fr": "Déconnexion du jeu…"
+      },
+      "teleporting": {
+        "en": "Teleporting…",
+        "fr": "Téléportation…"
+      }
+    },
+    "errors": {
+      "enterSearch": {
+        "en": "Enter a player name to search",
+        "fr": "Saisis un nom de joueur à rechercher"
+      },
+      "enterDisconnect": {
+        "en": "Enter a player name to disconnect from the game",
+        "fr": "Saisis un nom de joueur à déconnecter du jeu"
+      },
+      "enterTeleport": {
+        "en": "Enter a player name to teleport",
+        "fr": "Saisis un nom de joueur à téléporter"
+      },
+      "scanFailed": {
+        "en": "Unable to scan players right now",
+        "fr": "Impossible de scanner les joueurs pour le moment"
+      },
+      "disconnectFailed": {
+        "en": "Unable to disconnect player from the game",
+        "fr": "Impossible de déconnecter le joueur du jeu"
+      },
+      "bringFailed": {
+        "en": "Unable to move player",
+        "fr": "Impossible de déplacer le joueur"
+      }
+    },
+    "messages": {
+      "playerOnMap": {
+        "en": "Player \"{name}\" is currently on {mapId}",
+        "fr": "Le joueur \"{name}\" est actuellement sur {mapId}"
+      },
+      "playerNotOnMap": {
+        "en": "Player \"{name}\" is not on {mapId}",
+        "fr": "Le joueur \"{name}\" n'est pas sur {mapId}"
+      },
+      "scanUnavailable": {
+        "en": "Unable to scan players on the current map",
+        "fr": "Impossible de scanner les joueurs sur la carte actuelle"
+      },
+      "sessionTerminated": {
+        "en": "Player \"{name}\" was disconnected from the game",
+        "fr": "Le joueur \"{name}\" a ete deconnecte du jeu"
+      },
+      "disconnectError": {
+        "en": "Failed to disconnect player from the game",
+        "fr": "Échec de la déconnexion du joueur du jeu"
+      },
+      "playerMoved": {
+        "en": "Player \"{name}\" moved to your location",
+        "fr": "Le joueur \"{name}\" a ete deplace a ta position"
+      },
+      "moveFailed": {
+        "en": "Failed to move player",
+        "fr": "Échec du déplacement du joueur"
+      }
+    }
+  },
+  "npcs": {
+    "palette": {
+      "merchant": {
+        "en": "Merchant",
+        "fr": "Marchand"
+      },
+      "guard": {
+        "en": "Guard",
+        "fr": "Garde"
+      },
+      "villager": {
+        "en": "Villager",
+        "fr": "Villageois"
+      },
+      "wallVert": {
+        "en": "Wall (Vert)",
+        "fr": "Mur (vert.)"
+      },
+      "wallHoriz": {
+        "en": "Wall (Horiz)",
+        "fr": "Mur (horiz.)"
+      },
+      "townGate": {
+        "en": "Town Gate",
+        "fr": "Porte de ville"
+      },
+      "shrine": {
+        "en": "Shrine",
+        "fr": "Sanctuaire"
+      }
+    }
+  },
+  "textInput": {
+    "cancel": {
+      "en": "Cancel",
+      "fr": "Annuler"
+    },
+    "confirm": {
+      "en": "OK",
+      "fr": "OK"
+    }
+  },
+  "intentStatus": {
+    "transitionInProgress": {
+      "en": "Transition in progress...",
+      "fr": "Transition en cours..."
+    },
+    "queueLength": {
+      "en": "Queue length {count}",
+      "fr": "Longueur de file {count}"
+    },
+    "noPending": {
+      "en": "No pending intents",
+      "fr": "Aucun ordre en attente"
+    },
+    "cannotMove": {
+      "en": "Cannot move: {reason}",
+      "fr": "Déplacement impossible : {reason}"
+    },
+    "moved": {
+      "en": "Tick {tick}: moved to ({x}, {y})",
+      "fr": "Tick {tick} : déplacé à ({x}, {y})"
+    },
+    "arrived": {
+      "en": "Arrived on {mapId}",
+      "fr": "Arrivé sur {mapId}"
+    },
+    "enteringPortal": {
+      "en": "Entering portal to {mapId}...",
+      "fr": "Entrée dans le portail vers {mapId}..."
+    },
+    "portalCancelled": {
+      "en": "Portal transition cancelled",
+      "fr": "Transition de portail annulée"
+    },
+    "portalConfirmDefault": {
+      "en": "Are you sure you want to use this portal?",
+      "fr": "Es-tu s�r de vouloir utiliser ce portail ?"
+    },
+    "portalConfirmLeaveTown": {
+      "en": "Leaving town officially starts your run and it cannot be stopped until you return to town or die. Your items for this run are locked in and consumed. Continue?",
+      "fr": "Quitter la ville d�marre officiellement ta run et elle ne peut pas �tre arr�t�e avant ton retour en ville ou ta mort. Les objets de cette run sont verrouill�s et consomm�s. Continuer ?"
+    },
+    "portalConfirmEnterTown": {
+      "en": "Entering town officially ends your run. Continue?",
+      "fr": "Entrer en ville met officiellement fin � ta run. Continuer ?"
+    }
+  },
+  "dungeons": {
+    "list": {
+      "starterTown": {
+        "en": "Starter Town",
+        "fr": "Ville de départ"
+      },
+      "starterCrossroads": {
+        "en": "Starter Crossroads",
+        "fr": "Croisée de départ"
+      },
+      "overworldNorth": {
+        "en": "Overworld North",
+        "fr": "Monde ouvert nord"
+      }
+    }
+  },
+  "userMenu": {
+    "title": {
+      "en": "USER MENU",
+      "fr": "MENU UTILISATEUR"
+    },
+    "tabs": {
+      "socials": {
+        "en": "Socials",
+        "fr": "Social"
+      },
+      "mailbox": {
+        "en": "Mailbox",
+        "fr": "Boîte aux lettres"
+      },
+      "trades": {
+        "en": "Trades",
+        "fr": "Trades"
+      },
+      "dungeons": {
+        "en": "Travel",
+        "fr": "Voyage"
+      }
+    },
+    "mailbox": {
+      "tabs": {
+        "messages": {
+          "en": "Messages",
+          "fr": "Messages"
+        },
+        "incomingTrades": {
+          "en": "Incoming Trades",
+          "fr": "Échanges entrants"
+        },
+        "outgoingTrades": {
+          "en": "Outgoing Trades",
+          "fr": "Échanges sortants"
+        }
+      },
+      "emptyMessages": {
+        "en": "No messages.",
+        "fr": "Aucun message."
+      },
+      "emptyIncomingTrades": {
+        "en": "No incoming trades.",
+        "fr": "Aucun échange entrant."
+      },
+      "emptyOutgoingTrades": {
+        "en": "No outgoing trade requests.",
+        "fr": "Aucune demande d'échange sortante."
+      },
+      "accept": {
+        "en": "Accept",
+        "fr": "Accepter"
+      },
+      "sendTrade": {
+        "en": "Send",
+        "fr": "Envoyer"
+      },
+      "reviewTrade": {
+        "en": "Review",
+        "fr": "Examiner"
+      },
+      "reject": {
+        "en": "Reject",
+        "fr": "Refuser"
+      },
+      "reviewTitle": {
+        "en": "Trade from {name}",
+        "fr": "Échange de {name}"
+      },
+      "delete": {
+        "en": "Delete",
+        "fr": "Supprimer"
+      },
+      "cancelTrade": {
+        "en": "Cancel",
+        "fr": "Annuler"
+      },
+      "newTrade": {
+        "en": "New Trade",
+        "fr": "Nouvel échange"
+      },
+      "newTradePrompt": {
+        "en": "Enter player name",
+        "fr": "Saisis le nom du joueur"
+      },
+      "newTradeFailed": {
+        "en": "Could not start trade: {error}",
+        "fr": "Impossible de démarrer l'échange : {error}"
+      },
+      "tradeWith": {
+        "en": "Trade with {name}",
+        "fr": "Échange avec {name}"
+      },
+      "grids": {
+        "myItems": {
+          "en": "My Items",
+          "fr": "Mes objets"
+        },
+        "myOffer": {
+          "en": "My Offer",
+          "fr": "Mon offre"
+        },
+        "theirOffer": {
+          "en": "Their Offer",
+          "fr": "Son offre"
+        },
+        "theirItems": {
+          "en": "Their Items",
+          "fr": "Ses objets"
+        }
+      },
+      "tradeMessagePlaceholder": {
+        "en": "Add a message...",
+        "fr": "Ajouter un message..."
+      },
+      "amountPrompt": {
+        "en": "Move how many? (max {max}) {name}",
+        "fr": "Déplacer combien ? (max {max}) {name}"
+      },
+      "amountInvalid": {
+        "en": "Enter a valid positive amount.",
+        "fr": "Saisis une quantité positive valide."
+      },
+      "amountTooHigh": {
+        "en": "Amount exceeds available quantity (max {max}).",
+        "fr": "La quantité dépasse le disponible (max {max})."
+      },
+      "itemTooltip": {
+        "en": "{name} x{qty}",
+        "fr": "{name} x{qty}"
+      },
+      "cancelTradeComposer": {
+        "en": "Cancel",
+        "fr": "Annuler"
+      },
+      "tradeEmpty": {
+        "en": "Add at least one item to a trade offer.",
+        "fr": "Ajoute au moins un objet à l'offre d'échange."
+      },
+      "nonTradeableRequested": {
+        "en": "This trade includes non-tradeable requested items. Remove them before sending.",
+        "fr": "Cet échange inclut des objets demandés non échangeables. Retire-les avant l'envoi."
+      },
+      "sendTradeFailed": {
+        "en": "Failed to send trade request: {error}",
+        "fr": "Échec de l'envoi de la demande d'échange : {error}"
+      },
+      "acceptConfirm": {
+        "en": "Accept this trade?",
+        "fr": "Accepter cet échange ?"
+      },
+      "deleteConfirm": {
+        "en": "Delete this mailbox item?",
+        "fr": "Supprimer cet élément de boîte aux lettres ?"
+      },
+      "cancelConfirm": {
+        "en": "Cancel this outgoing trade request?",
+        "fr": "Annuler cette demande d'échange sortante ?"
+      },
+      "acceptFailed": {
+        "en": "Failed to accept trade: {error}",
+        "fr": "Échec de l'acceptation de l'échange : {error}"
+      },
+      "rejectConfirm": {
+        "en": "Reject this trade?",
+        "fr": "Refuser cet échange ?"
+      },
+      "rejectFailed": {
+        "en": "Failed to reject trade: {error}",
+        "fr": "Échec du refus de l'échange : {error}"
+      },
+      "deleteFailed": {
+        "en": "Failed to delete mail: {error}",
+        "fr": "Échec de suppression du courrier : {error}"
+      },
+      "cancelFailed": {
+        "en": "Failed to cancel trade: {error}",
+        "fr": "Échec d'annulation de l'échange : {error}"
+      },
+      "tradeSummaryFallback": {
+        "en": "Trade offer",
+        "fr": "Offre d'échange"
+      },
+      "toLine": {
+        "en": "To: {name}",
+        "fr": "À : {name}"
+      }
+    },
+    "socials": {
+      "tabs": {
+        "friends": {
+          "en": "Friends",
+          "fr": "Amis"
+        },
+        "guild": {
+          "en": "Guild",
+          "fr": "Guilde"
+        }
+      },
+      "friendsEmpty": {
+        "en": "No friends yet.",
+        "fr": "Pas encore d'amis."
+      },
+      "removeFriend": {
+        "en": "Remove",
+        "fr": "Retirer"
+      },
+      "addFriend": {
+        "en": "Add Friend",
+        "fr": "Ajouter un ami"
+      },
+      "addFriendTitle": {
+        "en": "Add Friend",
+        "fr": "Ajouter un ami"
+      },
+      "addFriendFailed": {
+        "en": "Failed to add friend: {error}",
+        "fr": "Échec de l'ajout d'ami : {error}"
+      },
+      "removeFriendConfirm": {
+        "en": "Remove {name} from friends?",
+        "fr": "Retirer {name} des amis ?"
+      }
+    },
+    "guild": {
+      "leave": {
+        "en": "Leave Guild",
+        "fr": "Quitter la guilde"
+      },
+      "notInGuild": {
+        "en": "Not in a guild.",
+        "fr": "Pas dans une guilde."
+      },
+      "join": {
+        "en": "Join Guild",
+        "fr": "Rejoindre une guilde"
+      },
+      "joinTitle": {
+        "en": "Join Guild",
+        "fr": "Rejoindre une guilde"
+      },
+      "joinFailed": {
+        "en": "Failed to join guild: {error}",
+        "fr": "Échec de l'adhésion à la guilde : {error}"
+      },
+      "create": {
+        "en": "Create Guild",
+        "fr": "Créer une guilde"
+      },
+      "createTitle": {
+        "en": "Create Guild",
+        "fr": "Créer une guilde"
+      },
+      "createFailed": {
+        "en": "Failed to create guild: {error}",
+        "fr": "Échec de la création de guilde : {error}"
+      },
+      "leaveConfirm": {
+        "en": "Are you sure you want to leave your guild?",
+        "fr": "Es-tu sûr de vouloir quitter ta guilde ?"
+      },
+      "memberFormat": {
+        "en": "{name} [{rank}]",
+        "fr": "{name} [{rank}]"
+      }
+    },
+    "dungeons": {
+      "choose": {
+        "en": "Choose a destination.",
+        "fr": "Choisis une destination."
+      },
+      "noneAvailable": {
+        "en": "No destinations available.",
+        "fr": "Aucune destination disponible."
+      },
+      "entering": {
+        "en": "Traveling to {name}...",
+        "fr": "Voyage vers {name}..."
+      },
+      "enterFailed": {
+        "en": "Failed to travel: {error}",
+        "fr": "Échec du voyage : {error}"
+      }
+    }
+  },
+  "character": {
+    "tabs": {
+      "items": {
+        "en": "Items",
+        "fr": "Objets"
+      },
+      "skills": {
+        "en": "Skills",
+        "fr": "Compétences"
+      },
+      "events": {
+        "en": "Events",
+        "fr": "Événements"
+      },
+      "equipment": {
+        "en": "Equipment",
+        "fr": "Équipement"
+      },
+      "storage": {
+        "en": "Storage",
+        "fr": "Stockage"
+      }
+    },
+    "noSkills": {
+      "en": "No skills learned yet.",
+      "fr": "Aucune compétence apprise."
+    },
+    "noItems": {
+      "en": "No items in codex yet.",
+      "fr": "Aucun objet dans le codex."
+    },
+    "noEvents": {
+      "en": "No events on this map yet.",
+      "fr": "Aucun événement sur cette carte pour le moment."
+    },
+    "dragToBar": {
+      "en": "Drag to skill bar",
+      "fr": "Glisser vers la barre de compétences"
+    },
+    "inBar": {
+      "en": "IN BAR",
+      "fr": "EN BARRE"
+    },
+    "comingSoon": {
+      "en": "Coming soon",
+      "fr": "Bientôt disponible"
+    },
+    "noEquipment": {
+      "en": "No equipment in inventory",
+      "fr": "Aucun équipement dans l'inventaire"
+    },
+    "noStorage": {
+      "en": "Storage is empty",
+      "fr": "Le stockage est vide"
+    },
+    "statDmg": {
+      "en": "DMG: {value}",
+      "fr": "DGT : {value}"
+    },
+    "statRange": {
+      "en": "Range: {value}",
+      "fr": "Portée : {value}"
+    },
+    "statDuration": {
+      "en": "Duration: {value} turns",
+      "fr": "Durée : {value} tours"
+    },
+    "statCooldown": {
+      "en": "CD: {value} ticks",
+      "fr": "Recharge : {value} ticks"
+    },
+    "skillTooltip": {
+      "en": "{name}: {desc}",
+      "fr": "{name} : {desc}"
+    }
+  },
+  "debug": {
+    "title": {
+      "en": "Debug",
+      "fr": "Debug"
+    },
+    "closeAria": {
+      "en": "Close debug window",
+      "fr": "Fermer la fenêtre debug"
+    },
+    "tabs": {
+      "events": {
+        "en": "Events",
+        "fr": "Événements"
+      },
+      "settings": {
+        "en": "Settings",
+        "fr": "Paramètres"
+      }
+    },
+    "noEvents": {
+      "en": "No events on this map yet.",
+      "fr": "Aucun événement sur cette carte pour le moment."
+    },
+    "settings": {
+      "hoverIntro": {
+        "en": "Choose which debug hover details are shown over the game canvas.",
+        "fr": "Choisissez les détails de survol debug affichés sur le canvas du jeu."
+      },
+      "showAssetInfo": {
+        "en": "Show asset hover info",
+        "fr": "Afficher les infos d'asset au survol"
+      },
+      "showAssetInfoHint": {
+        "en": "When the mouse is over a map object, show its asset label and IDs.",
+        "fr": "Quand la souris survole un objet de carte, affiche son libellé d'asset et ses IDs."
+      },
+      "showTileInfo": {
+        "en": "Show tile coordinates",
+        "fr": "Afficher les coordonnées de tuile"
+      },
+      "showTileInfoHint": {
+        "en": "When the mouse is over a tile, show its x/y coordinates.",
+        "fr": "Quand la souris survole une tuile, affiche ses coordonnées x/y."
+      },
+      "showPortalInfo": {
+        "en": "Show portal hover info",
+        "fr": "Afficher les infos de portail au survol"
+      },
+      "showPortalInfoHint": {
+        "en": "When the mouse is over a portal tile, show destination map and tile.",
+        "fr": "Quand la souris survole une tuile portail, affiche la carte et la tuile de destination."
+      },
+      "showEntityInfo": {
+        "en": "Show entity hover info",
+        "fr": "Afficher les infos d'entité au survol"
+      },
+      "showEntityInfoHint": {
+        "en": "When the mouse is over an entity, show its name/type and entity ID.",
+        "fr": "Quand la souris survole une entité, affiche son nom/type et son ID."
+      },
+      "showActorHoverHitboxes": {
+        "en": "Show actor hover hitboxes",
+        "fr": "Afficher les hitbox de survol des acteurs"
+      },
+      "showActorHoverHitboxesHint": {
+        "en": "Draw the actor hover-detection boxes used for cursor tooltip targeting.",
+        "fr": "Dessine les boîtes de détection de survol des acteurs utilisées pour le ciblage du tooltip curseur."
+      },
+      "devMode": {
+        "en": "Development mode",
+        "fr": "Mode développement"
+      },
+      "devModeHint": {
+        "en": "Disable browser image caching for visual assets so regenerated atlases and icons refresh immediately.",
+        "fr": "Désactive le cache navigateur des images d'assets visuels pour actualiser immédiatement les atlas et icônes régénérés."
+      }
+    }
+  }
+}

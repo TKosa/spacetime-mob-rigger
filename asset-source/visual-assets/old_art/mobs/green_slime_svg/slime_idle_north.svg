@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" aria-label="Green slime idle north">
+  <g id="slime-shadow-group">
+    <ellipse id="slime-shadow" cx="160" cy="204" rx="32" ry="10" fill="#4b7d3f" opacity="0.36"/>
+  </g>
+  <g id="slime-rig">
+    <ellipse cx="160" cy="164" rx="40" ry="34" fill="#7ccf63"/>
+    <ellipse cx="160" cy="184" rx="32" ry="10" fill="#4b7d3f"/>
+    <g id="view-down" display="none">
+      <ellipse cx="160" cy="169" rx="16" ry="12" fill="#ffffff" opacity="0.6"/>
+      <circle cx="148" cy="159" r="4" fill="#0f172a"/>
+      <circle cx="172" cy="159" r="4" fill="#0f172a"/>
+      <ellipse cx="160" cy="172" rx="5" ry="2" fill="#365629"/>
+      <ellipse cx="145" cy="146" rx="12" ry="6" fill="#ffffff" opacity="0.7" transform="rotate(-17.18 145 146)"/>
+    </g>
+    <g id="view-up">
+      <ellipse cx="160" cy="159" rx="14" ry="10" fill="#ffffff" opacity="0.4"/>
+      <ellipse cx="150" cy="174" rx="8" ry="6" fill="#4b7d3f"/>
+      <ellipse cx="170" cy="144" rx="10" ry="5" fill="#ffffff" opacity="0.7" transform="rotate(17.18 170 144)"/>
+    </g>
+    <g id="view-side" display="none">
+      <ellipse cx="142" cy="174" rx="8" ry="6" fill="#7ccf63"/>
+      <ellipse cx="168" cy="166" rx="14" ry="12" fill="#ffffff" opacity="0.6"/>
+      <circle cx="164" cy="158" r="3" fill="#0f172a"/>
+      <circle cx="176" cy="158" r="4" fill="#0f172a"/>
+      <ellipse cx="172" cy="170" rx="3" ry="2" fill="#365629"/>
+      <ellipse cx="155" cy="144" rx="10" ry="4" fill="#ffffff" opacity="0.7" transform="rotate(-11.45 155 144)"/>
+    </g>
+  </g>
+</svg>

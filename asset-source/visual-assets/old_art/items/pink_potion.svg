@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -15 100 120" class="w-[90%] h-[90%] drop-shadow-[0_20px_20px_rgba(0,0,0,0.8)] transition-transform duration-700 ease-out group-hover:scale-110">
+  <defs>
+    <filter id="elixirGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <linearGradient id="exGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="50%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#713f12" />
+    </linearGradient>
+    <radialGradient id="exLiquid" cx="50%" cy="60%" r="60%">
+      <stop offset="0%" stop-color="#d946ef" />
+      <stop offset="60%" stop-color="#9333ea" />
+      <stop offset="100%" stop-color="#4c1d95" />
+    </radialGradient>
+  </defs>
+  <!-- Outer Glass Shell -->
+  <path d="M 50,30 Q 95,55 50,98 Q 5,55 50,30 Z" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.5)" stroke-width="2" />
+  <path d="M 50,30 Q 5,55 50,98 Z" fill="rgba(255,255,255,0.15)" />
+  <!-- Shrunken Liquid Core -->
+  <path d="M 50,36 Q 86,57 50,94 Q 14,57 50,36 Z" fill="url(#exLiquid)" />
+  <path d="M 50,36 Q 14,57 50,94 Z" fill="rgba(0,0,0,0.15)" />
+  <!-- Rotating Magical Inner Core -->
+  <g opacity="0.8">
+    <animateTransform attributeName="transform" type="rotate" from="0 50 65" to="360 50 65" dur="8s" repeatCount="indefinite" />
+    <path d="M 30,65 Q 50,35 70,65 Q 50,95 30,65 Z" fill="none" stroke="#f0abfc" stroke-width="2" filter="url(#elixirGlow)" />
+    <path d="M 50,45 Q 75,65 50,85 Q 25,65 50,45 Z" fill="none" stroke="#e879f9" stroke-width="1.5" filter="url(#elixirGlow)" />
+    <circle cx="35" cy="55" r="2" fill="#ffffff" filter="url(#elixirGlow)" />
+    <circle cx="65" cy="75" r="3" fill="#ffffff" filter="url(#elixirGlow)" />
+  </g>
+  <!-- Heavy Gold Casing & Filigree -->
+  <path d="M 40,90 Q 50,102 60,90 L 50,98 Z" fill="url(#exGold)" />
+  <path d="M 50,98 Q 5,55 50,30" fill="none" stroke="url(#exGold)" stroke-width="3" />
+  <path d="M 50,98 Q 95,55 50,30" fill="none" stroke="url(#exGold)" stroke-width="3" />
+  <ellipse cx="50" cy="65" rx="34" ry="10" fill="none" stroke="url(#exGold)" stroke-width="2.5" />
+  <ellipse cx="50" cy="65" rx="10" ry="34" fill="none" stroke="url(#exGold)" stroke-width="2.5" />
+  <!-- Massive Ornate Neck & Stopper Base -->
+  <polygon points="42,15 58,15 62,30 38,30" fill="url(#exGold)" />
+  <polygon points="35,10 65,10 60,15 40,15" fill="#0f172a" />
+  <line x1="38" y1="20" x2="62" y2="20" stroke="#713f12" stroke-width="2" />
+  <line x1="40" y1="25" x2="60" y2="25" stroke="#713f12" stroke-width="2" />
+  <!-- Glowing Crystal Lid -->
+  <polygon points="50,-10 62,10 38,10" fill="#d946ef" filter="url(#elixirGlow)" />
+  <polygon points="50,-10 50,10 38,10" fill="rgba(255,255,255,0.5)" />
+  <!-- Huge Embedded Jewels -->
+  <circle cx="50" cy="75" r="4" fill="#fbcfe8" filter="url(#elixirGlow)" />
+  <circle cx="17" cy="62" r="3" fill="#fbcfe8" filter="url(#elixirGlow)" />
+  <circle cx="83" cy="62" r="3" fill="#fbcfe8" filter="url(#elixirGlow)" />
+  <!-- Outer Glass Glare -->
+  <path d="M 20,55 Q 15,70 30,85" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="3" stroke-linecap="round" />
+</svg>

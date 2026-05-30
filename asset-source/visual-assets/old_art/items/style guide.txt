@@ -1,0 +1,55 @@
+Act as an expert SVG illustrator. Create a high-quality fantasy RPG asset (e.g., weapon, item, artifact) using pure, inline SVG code. You must strictly adhere to the "Split-Volumetric" style guide detailed below.
+
+1. Canvas & Composition:
+
+Use a fixed viewBox="0 0 100 100".
+
+The object should occupy the majority of the space (roughly 80x80 area, centered).
+
+The perspective is primarily straight-on (orthographic), but depth is implied entirely through shading, layering, and overlapping geometry.
+
+2. The "Split Lighting" Engine (CRITICAL):
+
+The defining characteristic of this style is a stark, 50/50 lighting split that creates a dramatic faux-3D volumetric effect.
+
+Implementation: Define a <clipPath> that outlines the exact outer boundary of the base object.
+
+Group the main body of the object inside a <g clip-path="...">.
+
+At the very top of this clipped group (drawn last so it overlays everything below it), you MUST include these two rectangles:
+
+Left side (Highlight): <rect x="0" y="0" width="50" height="100" fill="rgba(255,255,255,0.15)" /> (Opacity can range from 0.1 to 0.25).
+
+Right side (Shadow): <rect x="50" y="0" width="50" height="100" fill="rgba(0,0,0,0.3)" /> (Opacity can range from 0.25 to 0.45).
+
+3. Materials & Gradients:
+
+Never use flat colors for large base shapes. Always use <linearGradient> or <radialGradient> defined in the <defs>.
+
+Metals (Gold/Silver/Iron): Use high-contrast multi-stop linear gradients to simulate reflectivity (e.g., Gold = Light Yellow -> Dark Orange -> Brown; Silver = White -> Slate Gray -> Dark Slate).
+
+Organic Materials (Wood/Leather): Use softer, darker gradients (e.g., Dark Brown -> Near Black).
+
+Gems/Crystals: Use radial gradients with bright centers and highly saturated, dark edges.
+
+Facets: To make gems or crystals look cut, overlay semi-transparent white polygons (rgba(255,255,255,0.4)) on the lit side and semi-transparent black polygons (rgba(0,0,0,0.4)) on the shadowed side.
+
+4. Edge Treatments & Depth:
+
+Rim Lighting: Apply a global rim highlight to the outermost edge of the object. Do this by duplicating the main outline path, placing it outside the clipped group, and giving it fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.5".
+
+Inner Separation: Use thin, dark strokes (e.g., stroke="#0f172a" stroke-width="1") to separate overlapping elements (like the clasps on a book, or bands on a staff).
+
+5. Details & Accents (The Z-Index hierarchy):
+
+Elements that protrude past the main body (like floating magic particles, external clasps, or jutting spikes) should be placed outside the main <g clip-path="..."> so they aren't affected by the harsh 50/50 split lighting.
+
+Give protruding elements their own miniature specular highlights (e.g., tiny circles with fill="rgba(255,255,255,0.7)" to simulate glare on jewels).
+
+6. Strict Exclusions:
+
+NO text.
+
+NO external images or <image> tags.
+
+NO complex SVG <filter> effects (like feGaussianBlur or feDropShadow) to generate glows. All shading must be done using standard path opacity, overlapping shapes, and gradients to ensure maximum performance and a crisp, vector-clean aesthetic. External drop-shadows will be handled by the parent HTML container.

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="260" viewBox="0 0 200 300">
+  <defs>
+    <radialGradient id="sunCenter" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#451a03" />
+      <stop offset="60%" stop-color="#290f02" />
+      <stop offset="100%" stop-color="#170801" />
+    </radialGradient>
+    <linearGradient id="sunPetalBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+    <linearGradient id="sunPetalFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="60%" stop-color="#eab308" />
+      <stop offset="100%" stop-color="#ca8a04" />
+    </linearGradient>
+  </defs>
+  <path d="M100 150 L100 300" stroke="#14532d" stroke-width="7" />
+  <path d="M100 230 Q140 230 160 200 Q140 250 100 250" fill="#166534" transform="matrix(1 0 0 1 3.162209 20.96852)" />
+  <path d="M100 260 Q60 260 40 230 Q60 280 100 280" fill="#14532d" />
+  <!-- Petal Layers -->
+  <g>
+    <!-- Layer 1 (Darker/Back) -->
+    <g fill="url(#sunPetalBack)">
+      <path d="M100 150 Q115 100 100 55 Q85 100 100 150" transform="rotate(15 100 150)" />
+      <path d="M100 150 Q115 100 100 55 Q85 100 100 150" transform="rotate(45 100 150)" />
+      <path d="M100 150 Q115 100 100 55 Q85 100 100 150" transform="rotate(75 100 150)" />
+      <path d="M100 150 Q115 100 100 55 Q85 100 100 150" transform="rotate(105 100 150)" />
+      <path d="M100 150 Q115 100 100 55 Q85 100 100 150" transform="rotate(135 100 150)" />
+      <path d="M100 150 Q115 100 100 55 Q85 100 100 150" transform="rotate(165 100 150)" />
+      <path d="M100 150 Q115 100 100 55 Q85 100 100 150" transform="rotate(195 100 150)" />
+      <path d="M100 150 Q115 100 100 55 Q85 100 100 150" transform="rotate(225 100 150)" />
+      <path d="M100 150 Q115 100 100 55 Q85 100 100 150" transform="rotate(255 100 150)" />
+      <path d="M100 150 Q115 100 100 55 Q85 100 100 150" transform="rotate(285 100 150)" />
+      <path d="M100 150 Q115 100 100 55 Q85 100 100 150" transform="rotate(315 100 150)" />
+      <path d="M100 150 Q115 100 100 55 Q85 100 100 150" transform="rotate(345 100 150)" />
+    </g>
+    <!-- Layer 2 (Lighter/Front) -->
+    <g fill="url(#sunPetalFront)">
+      <path d="M100 150 Q112 100 100 60 Q88 100 100 150" transform="rotate(0 100 150)" />
+      <path d="M100 150 Q112 100 100 60 Q88 100 100 150" transform="rotate(30 100 150)" />
+      <path d="M100 150 Q112 100 100 60 Q88 100 100 150" transform="rotate(60 100 150)" />
+      <path d="M100 150 Q112 100 100 60 Q88 100 100 150" transform="rotate(90 100 150)" />
+      <path d="M100 150 Q112 100 100 60 Q88 100 100 150" transform="rotate(120 100 150)" />
+      <path d="M100 150 Q112 100 100 60 Q88 100 100 150" transform="rotate(150 100 150)" />
+      <path d="M100 150 Q112 100 100 60 Q88 100 100 150" transform="rotate(180 100 150)" />
+      <path d="M100 150 Q112 100 100 60 Q88 100 100 150" transform="rotate(210 100 150)" />
+      <path d="M100 150 Q112 100 100 60 Q88 100 100 150" transform="rotate(240 100 150)" />
+      <path d="M100 150 Q112 100 100 60 Q88 100 100 150" transform="rotate(270 100 150)" />
+      <path d="M100 150 Q112 100 100 60 Q88 100 100 150" transform="rotate(300 100 150)" />
+      <path d="M100 150 Q112 100 100 60 Q88 100 100 150" transform="rotate(330 100 150)" />
+    </g>
+  </g>
+  <!-- Detailed Seed Center -->
+  <circle cx="100" cy="150" r="38" fill="url(#sunCenter)" stroke="#78350f" stroke-width="2" />
+  <circle cx="100" cy="150" r="32" stroke="#451a03" stroke-width="1" stroke-dasharray="2 4" fill="none" opacity="0.6" />
+  <circle cx="100" cy="150" r="24" stroke="#290f02" stroke-width="1" stroke-dasharray="2 3" fill="none" opacity="0.8" />
+  <circle cx="100" cy="150" r="14" stroke="#78350f" stroke-width="1" stroke-dasharray="1 2" fill="none" opacity="0.5" />
+</svg>

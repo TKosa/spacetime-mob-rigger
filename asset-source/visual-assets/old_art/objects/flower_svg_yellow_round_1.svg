@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="petal" cx="0.36" cy="0.28" r="0.82">
+      <stop offset="0" stop-color="#ffd9a0"/>
+      <stop offset="0.55" stop-color="#f4b861"/>
+      <stop offset="1" stop-color="#c06d22"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="32" cy="56" rx="13" ry="4" fill="#1f251a" opacity="0.18"/>
+  <path d="M31 31c0 8-1 16-2 24h6c-1-8-1-16-1-24Z" fill="#447f24"/>
+  <g fill="#4b912b">
+    <ellipse cx="24" cy="44" rx="9" ry="5" transform="rotate(-18 24 44)"/>
+    <ellipse cx="40" cy="44" rx="9" ry="5" transform="rotate(18 40 44)"/>
+  </g>
+  <g transform="translate(32 25)">
+    <ellipse rx="9" ry="13" fill="url(#petal)"/>
+    <ellipse rx="9" ry="13" fill="url(#petal)" transform="rotate(72)"/>
+    <ellipse rx="9" ry="13" fill="url(#petal)" transform="rotate(144)"/>
+    <ellipse rx="9" ry="13" fill="url(#petal)" transform="rotate(216)"/>
+    <ellipse rx="9" ry="13" fill="url(#petal)" transform="rotate(288)"/>
+    <circle r="5" fill="#6e281c"/>
+    <circle r="2.1" fill="#8d3624"/>
+  </g>
+</svg>

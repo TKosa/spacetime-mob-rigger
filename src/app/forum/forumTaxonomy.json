@@ -1,0 +1,58 @@
+[
+  {
+    "id": "general",
+    "label": "General",
+    "description": "Casual discussion, coordination, and social posts.",
+    "tags": [
+      { "id": "social", "label": "Social" },
+      { "id": "question", "label": "Question" },
+      { "id": "group-finder", "label": "Group finder" },
+      { "id": "trade", "label": "Trade" }
+    ]
+  },
+  {
+    "id": "bug-reports",
+    "label": "Bug Reports",
+    "description": "Broken behavior, crashes, visual bugs, login issues, and forum bugs.",
+    "tags": [
+      { "id": "broken-behavior", "label": "Broken behavior" },
+      { "id": "crash", "label": "Crash" },
+      { "id": "visual-bug", "label": "Visual bug" },
+      { "id": "login-issue", "label": "Login issue" },
+      { "id": "forum-bug", "label": "Forum bug" }
+    ]
+  },
+  {
+    "id": "suggestions",
+    "label": "Suggestions",
+    "description": "Improvements, feature requests, balance ideas, and UX feedback.",
+    "tags": [
+      { "id": "improvement", "label": "Improvement" },
+      { "id": "feature-request", "label": "Feature request" },
+      { "id": "balance", "label": "Balance" },
+      { "id": "ux-feedback", "label": "UX feedback" }
+    ]
+  },
+  {
+    "id": "player-reports",
+    "label": "Player Reports",
+    "description": "Cheating, harassment, exploits, and suspicious behavior.",
+    "tags": [
+      { "id": "cheating", "label": "Cheating" },
+      { "id": "harassment", "label": "Harassment" },
+      { "id": "exploit", "label": "Exploit" },
+      { "id": "suspicious-behavior", "label": "Suspicious behavior" }
+    ]
+  },
+  {
+    "id": "announcements",
+    "label": "Announcements",
+    "description": "Official updates, maintenance notices, and events.",
+    "superAdminOnly": true,
+    "tags": [
+      { "id": "official-update", "label": "Official update" },
+      { "id": "maintenance", "label": "Maintenance" },
+      { "id": "event", "label": "Event" }
+    ]
+  }
+]

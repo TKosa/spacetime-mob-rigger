@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="100%" height="100%" fill="#ffffff" />
+  <ellipse cx="400" cy="300" rx="250" ry="28" fill="#d9d9d9" />
+  <path d="M180 250 L230 180 Q255 145 310 145 L470 145 Q535 145 580 190 L650 250 Q675 250 690 265 Q705 280 705 300 L705 315 L125 315 L125 290 Q125 270 140 260 Q155 250 180 250 Z" fill="#d62828" transform="matrix(1 0 0 1 -0.372248 0.9933)" />
+  <path d="M130 315 L705 315 L690 335 L155 335 Z" fill="#222" />
+  <path d="M255 180 Q275 160 315 160 L408 160 L408 240 L205 240 Z" fill="#8ecae6" transform="matrix(1 0 0 1 3.657113 -0.913203)" />
+  <path d="M416 160 L465 160 Q525 160 560 195 L605 240 L416 240 Z" fill="#8ecae6" transform="translate(-1.8116159065341435 0)" />
+  <rect x="407" y="156" width="6" height="88" fill="#222" />
+  <line x1="410" y1="170" x2="410" y2="315" stroke="#9b1d1d" stroke-width="4" />
+  <rect x="429.95048965200186" y="248.4492160151739" width="34" height="8" rx="4" fill="#111" />
+  <path d="M665 260 Q690 265 690 285 L650 285 Q648 270 665 260 Z" fill="#ffd166" />
+  <rect x="145" y="260" width="18" height="32" rx="4" fill="#ff595e" />
+  <path d="M190 280 L620 280" stroke="#f26b6b" stroke-width="6" stroke-linecap="round" />
+  <path d="M197 315 A58 58 0 0 1 313 315" fill="none" stroke="#d62828" stroke-width="16" stroke-linecap="round" />
+  <path d="M517 315 A58 58 0 0 1 633 315" fill="none" stroke="#d62828" stroke-width="16" stroke-linecap="round" />
+  <circle cx="255" cy="315" r="58" fill="#1a1a1a" />
+  <circle cx="255" cy="315" r="34" fill="#9aa0a6" />
+  <circle cx="255" cy="315" r="14" fill="#dfe3e6" />
+  <circle cx="575" cy="315" r="58" fill="#1a1a1a" />
+  <circle cx="575" cy="315" r="34" fill="#9aa0a6" />
+  <circle cx="575" cy="315" r="14" fill="#dfe3e6" />
+  <rect x="653" y="290" width="22" height="14" rx="6" fill="#111" />
+  <path d="M255 180 Q285 150 340 150 L465 150 Q525 150 565 192" stroke="#f26b6b" stroke-width="6" fill="none" stroke-linecap="round" transform="matrix(1 0 0 1 -1.585632 -0.360728)" />
+</svg>

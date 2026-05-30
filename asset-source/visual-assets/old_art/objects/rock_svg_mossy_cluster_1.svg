@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="mossRock" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#9ca9a3"/>
+      <stop offset="0.6" stop-color="#697a72"/>
+      <stop offset="1" stop-color="#3d4d46"/>
+    </linearGradient>
+    <linearGradient id="mossCover" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#76b856"/>
+      <stop offset="0.5" stop-color="#559138"/>
+      <stop offset="1" stop-color="#315c1d"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="32" cy="52" rx="22" ry="6" fill="#161c19" opacity="0.35"/>
+
+  <!-- Main large rock -->
+  <path d="M 25 20 c 15 -5 25 5 30 15 c 5 10 0 20 -15 20 c -20 0 -30 -10 -25 -25 c 2 -5 5 -8 10 -10 z" fill="url(#mossRock)"/>
+  <!-- Medium rock right M 45 35 c 10 -5 15 5 10 15 c -5 10 -15 5 -10 -15 z -->
+  <path d="M 45 32 c 8 -5 12 2 10 12 c -2 10 -15 8 -10 -12 z" fill="url(#mossRock)"/>
+  <!-- Small rock front left -->
+  <path d="M 15 38 c 5 -5 10 -2 12 5 c 2 8 -5 10 -10 8 c -5 -2 -5 -8 -2 -13 z" fill="url(#mossRock)"/>
+
+  <!-- Rock edge planes -->
+  <path d="M 25 20 l 10 15 l 10 -10 l 6 5 l -10 -10 z" fill="#b9c4be" opacity="0.5"/>
+  <path d="M 22 25 l -10 15 l 8 5 l 15 -10 z" fill="#b9c4be" opacity="0.2"/>
+  
+  <path d="M 48 32 l 5 5 l -5 5 l -5 -2 z" fill="#b9c4be" opacity="0.4"/>
+  <path d="M 18 38 l 5 4 l -2 3 M 18 38 v 4" stroke="#485951" stroke-width="1.5" fill="none"/>
+
+  <!-- Cracks / Detail lines -->
+  <path d="M 30 35 l 5 10 l -5 8 M 45 42 l 4 8" fill="none" stroke="#25332c" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- Moss Covering -->
+  <path d="M 20 22 c 8 -5 20 -2 25 5 c 5 7 0 10 -5 10 c -5 0 -5 -5 -10 -5 c -5 0 -8 5 -12 2 c -5 -5 -4 -10 2 -12 z" fill="url(#mossCover)"/>
+  <path d="M 46 32 c 5 -2 8 0 7 6 c -2 5 -5 2 -7 -2 z" fill="url(#mossCover)"/>
+  <path d="M 16 38 c 4 -2 8 2 6 6 c -3 3 -5 0 -6 -6 z" fill="url(#mossCover)"/>
+
+  <!-- Moss dripping -->
+  <path d="M 28 32 q 2 6 4 0 M 35 27 q 2 8 4 0 M 42 30 q 1 4 2 0" fill="none" stroke="#559138" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Grass Tufts -->
+  <path d="M 12 52 q 3 -5 6 0 M 30 55 q -2 -4 -5 0 M 50 52 q -3 -6 -7 0" fill="none" stroke="#4c8230" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <!-- Stone Gradients -->
+    <linearGradient id="forge-stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#707982"/>
+      <stop offset="1" stop-color="#464c52"/>
+    </linearGradient>
+    <linearGradient id="forge-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b4045"/>
+      <stop offset="1" stop-color="#24272b"/>
+    </linearGradient>
+    
+    <!-- Fire & Ember Gradients -->
+    <radialGradient id="forge-fire" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.3" stop-color="#ffeb3b"/>
+      <stop offset="0.7" stop-color="#ff6a00"/>
+      <stop offset="1" stop-color="#8f1000"/>
+    </radialGradient>
+    
+    <!-- Anvil Metal -->
+    <linearGradient id="anvil-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b0bec5"/>
+      <stop offset="1" stop-color="#78909c"/>
+    </linearGradient>
+    <linearGradient id="anvil-side" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#546e7a"/>
+      <stop offset="1" stop-color="#263238"/>
+    </linearGradient>
+
+    <!-- Wood -->
+    <linearGradient id="stump-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6d4c41"/>
+      <stop offset="1" stop-color="#3e2723"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes pulse-fire {
+      0%, 100% { opacity: 0.8; transform: scale(0.95); }
+      50% { opacity: 1; transform: scale(1.05); }
+    }
+    .fire { animation: pulse-fire 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center bottom; }
+  </style>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="24" cy="40" rx="16" ry="6" fill="#000000" opacity="0.25"/>
+
+  <!-- Main Stone Forge Body -->
+  <g filter="url(#shadow)">
+    <!-- Base blocks -->
+    <path d="M 6 18 h 26 v 22 c 0 2 -12 4 -26 0 z" fill="url(#forge-dark)"/>
+    <path d="M 6 18 h 26 v 4 c -12 2 -26 0 -26 0 z" fill="url(#forge-stone)"/>
+    
+    <path d="M 4 20 h 26 v 22 c 0 2 -12 4 -26 0 z" fill="url(#forge-dark)"/>
+    <path d="M 4 20 h 26 v 4 c -12 2 -26 0 -26 0 z" fill="url(#forge-stone)"/>
+
+    <!-- Chimney Stack -->
+    <path d="M 9 6 h 16 v 14 h -16 z" fill="url(#forge-dark)"/>
+    <path d="M 8 7 h 16 v 3 h -16 z" fill="url(#forge-stone)"/>
+    <path d="M 12 2 h 10 v 4 h -10 z" fill="url(#forge-stone)"/>
+    <path d="M 10 3 h 14 v 2 h -14 z" fill="#8f9aa6"/>
+  </g>
+
+  <!-- Hand-painted stone highlights on the forge body -->
+  <g fill="#9ea5ab" opacity="0.3">
+    <rect x="10" y="24" width="4" height="2"/>
+    <rect x="20" y="27" width="5" height="3"/>
+    <rect x="7" y="32" width="6" height="2"/>
+    <rect x="22" y="35" width="4" height="3"/>
+    <rect x="11" y="9" width="3" height="2"/>
+    <rect x="19" y="14" width="4" height="2"/>
+  </g>
+
+  <!-- Forge Opening (The hearth) -->
+  <path d="M 10 26 q 7 -6 14 0 v 10 c -7 2 -14 0 -14 -10 z" fill="#140a08" stroke="#37414a" stroke-width="1.5"/>
+
+  <!-- Glowing pulsing fire inside the hearth -->
+  <circle cx="17" cy="33" r="5" fill="url(#forge-fire)" filter="url(#glow)" class="fire"/>
+  <path d="M 15 36 q 2 -4 4 0" fill="none" stroke="#fff" stroke-width="1.5" class="fire"/>
+  <circle cx="14" cy="30" r="1.5" fill="#ffeb3b" filter="url(#glow)" opacity="0.8" class="fire"/>
+  <circle cx="21" cy="31" r="1" fill="#ffeb3b" filter="url(#glow)" opacity="0.8" class="fire"/>
+
+  <!-- Wooden Stump Block -->
+  <g filter="url(#shadow)">
+    <path d="M 32 30 h 10 v 9 c 0 2 -5 3 -10 1 z" fill="url(#stump-wood)"/>
+    <!-- Top of stump -->
+    <ellipse cx="37" cy="30" rx="5" ry="2" fill="#8d6e63"/>
+    <ellipse cx="37" cy="30" rx="3" ry="1" fill="none" stroke="#3e2723" stroke-width="0.8" opacity="0.6"/>
+  </g>
+
+  <!-- Solid Steel Anvil -->
+  <g filter="url(#shadow)">
+    <!-- Base -->
+    <path d="M 33 28 L 36 24 L 38 24 L 41 28 Z" fill="url(#anvil-side)"/>
+    <path d="M 33 28 h 8 v 1.5 h -8 z" fill="#263238"/>
+    <!-- Main Body Neck -->
+    <path d="M 35 23 h 4 v 4 h -4 z" fill="url(#anvil-side)"/>
+    <!-- Top Horn & Face -->
+    <path d="M 28 22 q 3 -1 6 0 v 3 q -3 1 -6 0 z" fill="url(#anvil-side)"/> <!-- Horn -->
+    <path d="M 34 20 h 9 v 4 h -9 z" fill="url(#anvil-side)"/> <!-- Face Side -->
+    <!-- Polished Bevel/Top surface -->
+    <path d="M 28 22 q 3 -2 6 -2 h 9 L 44 21 h -8 q -3 1 -8 1" fill="url(#anvil-top)"/>
+    <!-- Bright Specular Edge Highlight -->
+    <path d="M 28 22 q 3 -1 6 0 h 9" fill="none" stroke="#eceff1" stroke-width="0.8"/>
+  </g>
+
+  <!-- Cooling Trough (Water Barrel) -->
+  <ellipse cx="7" cy="38" rx="4" ry="1.5" fill="#464c52"/>
+  <path d="M 3 38 h 8 v 5 c 0 1 -4 2 -8 0 z" fill="#24272b"/>
+  <!-- Water inside the trough -->
+  <ellipse cx="7" cy="38" rx="3.5" ry="1.2" fill="#00b0ff" opacity="0.8"/>
+  <ellipse cx="6" cy="37.8" rx="1" ry="0.5" fill="#fff" opacity="0.6"/> <!-- Specular water reflection -->
+</svg>

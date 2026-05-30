@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="260" viewBox="0 0 200 300">
+  <defs>
+    <linearGradient id="staffWood" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#451a03" />
+      <stop offset="30%" stop-color="#78350f" />
+      <stop offset="70%" stop-color="#78350f" />
+      <stop offset="100%" stop-color="#290f02" />
+    </linearGradient>
+    <linearGradient id="crystalMain" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#e0f2fe" />
+    </linearGradient>
+    <linearGradient id="crystalDark" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#0369a1" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+    <linearGradient id="goldSetting" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="50%" stop-color="#ca8a04" />
+      <stop offset="100%" stop-color="#713f12" />
+    </linearGradient>
+  </defs>
+  <!-- Staff Haft -->
+  <path d="M 90 120 Q 110 200 95 300 L 115 300 Q 130 200 110 120 Z" fill="url(#staffWood)" />
+  <!-- Twisted Wood Details -->
+  <path d="M 92 140 Q 120 160 105 190 Q 95 210 110 230 Q 120 250 100 280" stroke="#290f02" stroke-width="4" fill="none" opacity="0.6" transform="matrix(1 0 0 1 3.233372 -0.121715)" />
+  <path d="M 95 142 Q 122 162 107 192 Q 97 212 112 232 Q 122 252 102 282" stroke="#92400e" stroke-width="1.5" fill="none" opacity="0.4" transform="matrix(0.974472 0 0 1 4.012015 0)" />
+  <!-- Gold Setting / Claws -->
+  <path d="M 85 120 C 70 90, 80 80, 85 60 C 90 90, 100 110, 100 120 Z" fill="url(#goldSetting)" />
+  <path d="M 115 120 C 130 90, 120 80, 115 60 C 110 90, 100 110, 100 120 Z" fill="url(#goldSetting)" />
+  <path d="M 95 130 C 85 100, 95 90, 100 70 C 105 90, 115 100, 105 130 Z" fill="url(#goldSetting)" />
+  <ellipse cx="100" cy="120" rx="18" ry="8" fill="url(#goldSetting)" />
+  <ellipse cx="100" cy="118" rx="16" ry="6" fill="#fef08a" opacity="0.5" />
+  <!-- Floating Crystal Facets -->
+  <!-- Back Facets -->
+  <polygon points="100,10 120,40 100,80" fill="url(#crystalDark)" transform="translate(0 20.156844655574293)" />
+  <polygon points="100,10 80,40 100,80" fill="url(#crystalDark)" opacity="0.8" transform="translate(0 20.156844655574293)" />
+  <!-- Front Facets -->
+  <polygon points="100,20 115,50 100,90 85,50" fill="url(#crystalMain)" transform="translate(0 20.156844655574293)" />
+  <polygon points="100,20 115,50 100,55" fill="#bae6fd" opacity="0.7" transform="translate(0 20.156844655574293)" />
+  <polygon points="100,20 85,50 100,55" fill="#ffffff" opacity="0.9" transform="translate(0 20.156844655574293)" />
+  <polygon points="85,50 100,90 100,55" fill="#0284c7" opacity="0.6" transform="translate(0.33466027712827895 15.986463002696837)" />
+  <polygon points="115,50 100,90 100,55" fill="#0369a1" opacity="0.4" transform="translate(0.33466027712830737 15.291399393883943)" />
+  <!-- Small orbiting crystals -->
+  <polygon points="70,70 75,80 70,90 65,80" fill="url(#crystalMain)" />
+  <polygon points="130,40 135,50 130,60 125,50" fill="url(#crystalMain)" transform="matrix(1 0 0 1 -2.79451 19.310241)" />
+</svg>

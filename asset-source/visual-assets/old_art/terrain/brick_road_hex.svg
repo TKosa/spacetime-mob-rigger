@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="32" viewBox="0 0 48 32">
+  <rect width="48" height="32" fill="#9e8468"/>
+  <!-- Bricks -->
+    <polygon points="8.6,-14.8 15.4,-14.8 18.8,-8.0 15.4,-1.2 8.6,-1.2 5.2,-8.0" fill="#c4935a" stroke="#c4935a" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="32.6,-14.8 39.4,-14.8 42.8,-8.0 39.4,-1.2 32.6,-1.2 29.2,-8.0" fill="#d4a46a" stroke="#d4a46a" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="-3.4,-6.8 3.4,-6.8 6.8,0.0 3.4,6.8 -3.4,6.8 -6.8,0.0" fill="#c89f6b" stroke="#c89f6b" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="-3.4,9.2 3.4,9.2 6.8,16.0 3.4,22.8 -3.4,22.8 -6.8,16.0" fill="#d0a060" stroke="#d0a060" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="8.6,1.2 15.4,1.2 18.8,8.0 15.4,14.8 8.6,14.8 5.2,8.0" fill="#d0a060" stroke="#d0a060" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="8.6,17.2 15.4,17.2 18.8,24.0 15.4,30.8 8.6,30.8 5.2,24.0" fill="#c4935a" stroke="#c4935a" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="20.6,-6.8 27.4,-6.8 30.8,0.0 27.4,6.8 20.6,6.8 17.2,0.0" fill="#c4935a" stroke="#c4935a" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="20.6,9.2 27.4,9.2 30.8,16.0 27.4,22.8 20.6,22.8 17.2,16.0" fill="#ba8a55" stroke="#ba8a55" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="32.6,1.2 39.4,1.2 42.8,8.0 39.4,14.8 32.6,14.8 29.2,8.0" fill="#c89f6b" stroke="#c89f6b" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="32.6,17.2 39.4,17.2 42.8,24.0 39.4,30.8 32.6,30.8 29.2,24.0" fill="#d4a46a" stroke="#d4a46a" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="-3.4,25.2 3.4,25.2 6.8,32.0 3.4,38.8 -3.4,38.8 -6.8,32.0" fill="#c89f6b" stroke="#c89f6b" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="8.6,33.2 15.4,33.2 18.8,40.0 15.4,46.8 8.6,46.8 5.2,40.0" fill="#d0a060" stroke="#d0a060" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="20.6,25.2 27.4,25.2 30.8,32.0 27.4,38.8 20.6,38.8 17.2,32.0" fill="#c4935a" stroke="#c4935a" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="32.6,33.2 39.4,33.2 42.8,40.0 39.4,46.8 32.6,46.8 29.2,40.0" fill="#c89f6b" stroke="#c89f6b" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="44.6,-6.8 51.4,-6.8 54.8,0.0 51.4,6.8 44.6,6.8 41.2,0.0" fill="#c89f6b" stroke="#c89f6b" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="44.6,9.2 51.4,9.2 54.8,16.0 51.4,22.8 44.6,22.8 41.2,16.0" fill="#d0a060" stroke="#d0a060" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="44.6,25.2 51.4,25.2 54.8,32.0 51.4,38.8 44.6,38.8 41.2,32.0" fill="#c89f6b" stroke="#c89f6b" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Highlights -->
+  <g stroke="#e2c08a" stroke-width="1.0" stroke-linecap="round" opacity="0.4">
+    <line x1="6.4" y1="-8.0" x2="9.2" y2="-13.6"/>
+    <line x1="9.2" y1="-13.6" x2="14.8" y2="-13.6"/>
+    <line x1="30.4" y1="-8.0" x2="33.2" y2="-13.6"/>
+    <line x1="33.2" y1="-13.6" x2="38.8" y2="-13.6"/>
+    <line x1="-5.6" y1="0.0" x2="-2.8" y2="-5.6"/>
+    <line x1="-2.8" y1="-5.6" x2="2.8" y2="-5.6"/>
+    <line x1="-5.6" y1="16.0" x2="-2.8" y2="10.4"/>
+    <line x1="-2.8" y1="10.4" x2="2.8" y2="10.4"/>
+    <line x1="6.4" y1="8.0" x2="9.2" y2="2.4"/>
+    <line x1="9.2" y1="2.4" x2="14.8" y2="2.4"/>
+    <line x1="6.4" y1="24.0" x2="9.2" y2="18.4"/>
+    <line x1="9.2" y1="18.4" x2="14.8" y2="18.4"/>
+    <line x1="18.4" y1="0.0" x2="21.2" y2="-5.6"/>
+    <line x1="21.2" y1="-5.6" x2="26.8" y2="-5.6"/>
+    <line x1="18.4" y1="16.0" x2="21.2" y2="10.4"/>
+    <line x1="21.2" y1="10.4" x2="26.8" y2="10.4"/>
+    <line x1="30.4" y1="8.0" x2="33.2" y2="2.4"/>
+    <line x1="33.2" y1="2.4" x2="38.8" y2="2.4"/>
+    <line x1="30.4" y1="24.0" x2="33.2" y2="18.4"/>
+    <line x1="33.2" y1="18.4" x2="38.8" y2="18.4"/>
+    <line x1="-5.6" y1="32.0" x2="-2.8" y2="26.4"/>
+    <line x1="-2.8" y1="26.4" x2="2.8" y2="26.4"/>
+    <line x1="6.4" y1="40.0" x2="9.2" y2="34.4"/>
+    <line x1="9.2" y1="34.4" x2="14.8" y2="34.4"/>
+    <line x1="18.4" y1="32.0" x2="21.2" y2="26.4"/>
+    <line x1="21.2" y1="26.4" x2="26.8" y2="26.4"/>
+    <line x1="30.4" y1="40.0" x2="33.2" y2="34.4"/>
+    <line x1="33.2" y1="34.4" x2="38.8" y2="34.4"/>
+    <line x1="42.4" y1="0.0" x2="45.2" y2="-5.6"/>
+    <line x1="45.2" y1="-5.6" x2="50.8" y2="-5.6"/>
+    <line x1="42.4" y1="16.0" x2="45.2" y2="10.4"/>
+    <line x1="45.2" y1="10.4" x2="50.8" y2="10.4"/>
+    <line x1="42.4" y1="32.0" x2="45.2" y2="26.4"/>
+    <line x1="45.2" y1="26.4" x2="50.8" y2="26.4"/>
+  </g>
+  <!-- Shadows -->
+  <g stroke="#7a6040" stroke-width="1.0" stroke-linecap="round" opacity="0.5">
+    <line x1="9.2" y1="-2.4" x2="14.8" y2="-2.4"/>
+    <line x1="14.8" y1="-2.4" x2="17.6" y2="-8.0"/>
+    <line x1="33.2" y1="-2.4" x2="38.8" y2="-2.4"/>
+    <line x1="38.8" y1="-2.4" x2="41.6" y2="-8.0"/>
+    <line x1="-2.8" y1="5.6" x2="2.8" y2="5.6"/>
+    <line x1="2.8" y1="5.6" x2="5.6" y2="0.0"/>
+    <line x1="-2.8" y1="21.6" x2="2.8" y2="21.6"/>
+    <line x1="2.8" y1="21.6" x2="5.6" y2="16.0"/>
+    <line x1="9.2" y1="13.6" x2="14.8" y2="13.6"/>
+    <line x1="14.8" y1="13.6" x2="17.6" y2="8.0"/>
+    <line x1="9.2" y1="29.6" x2="14.8" y2="29.6"/>
+    <line x1="14.8" y1="29.6" x2="17.6" y2="24.0"/>
+    <line x1="21.2" y1="5.6" x2="26.8" y2="5.6"/>
+    <line x1="26.8" y1="5.6" x2="29.6" y2="0.0"/>
+    <line x1="21.2" y1="21.6" x2="26.8" y2="21.6"/>
+    <line x1="26.8" y1="21.6" x2="29.6" y2="16.0"/>
+    <line x1="33.2" y1="13.6" x2="38.8" y2="13.6"/>
+    <line x1="38.8" y1="13.6" x2="41.6" y2="8.0"/>
+    <line x1="33.2" y1="29.6" x2="38.8" y2="29.6"/>
+    <line x1="38.8" y1="29.6" x2="41.6" y2="24.0"/>
+    <line x1="-2.8" y1="37.6" x2="2.8" y2="37.6"/>
+    <line x1="2.8" y1="37.6" x2="5.6" y2="32.0"/>
+    <line x1="9.2" y1="45.6" x2="14.8" y2="45.6"/>
+    <line x1="14.8" y1="45.6" x2="17.6" y2="40.0"/>
+    <line x1="21.2" y1="37.6" x2="26.8" y2="37.6"/>
+    <line x1="26.8" y1="37.6" x2="29.6" y2="32.0"/>
+    <line x1="33.2" y1="45.6" x2="38.8" y2="45.6"/>
+    <line x1="38.8" y1="45.6" x2="41.6" y2="40.0"/>
+    <line x1="45.2" y1="5.6" x2="50.8" y2="5.6"/>
+    <line x1="50.8" y1="5.6" x2="53.6" y2="0.0"/>
+    <line x1="45.2" y1="21.6" x2="50.8" y2="21.6"/>
+    <line x1="50.8" y1="21.6" x2="53.6" y2="16.0"/>
+    <line x1="45.2" y1="37.6" x2="50.8" y2="37.6"/>
+    <line x1="50.8" y1="37.6" x2="53.6" y2="32.0"/>
+  </g>
+  <!-- Wear spots -->
+  <g opacity="0.18">
+    <circle cx="-0.6" cy="18.5" r="0.6" fill="#8a6538"/>
+    <circle cx="1.2" cy="17.8" r="1.2" fill="#a07040"/>
+    <circle cx="14.8" cy="5.5" r="0.9" fill="#a07040"/>
+    <circle cx="13.3" cy="5.5" r="1.1" fill="#a07040"/>
+    <circle cx="21.3" cy="0.5" r="0.8" fill="#a07040"/>
+    <circle cx="21.5" cy="-2.8" r="1.0" fill="#a07040"/>
+    <circle cx="21.8" cy="15.6" r="1.0" fill="#8a6538"/>
+    <circle cx="25.1" cy="16.1" r="0.6" fill="#a07040"/>
+    <circle cx="14.8" cy="37.5" r="0.9" fill="#a07040"/>
+    <circle cx="13.3" cy="37.5" r="1.1" fill="#a07040"/>
+    <circle cx="21.3" cy="32.5" r="0.8" fill="#a07040"/>
+    <circle cx="21.5" cy="29.2" r="1.0" fill="#a07040"/>
+    <circle cx="47.4" cy="18.5" r="0.6" fill="#8a6538"/>
+    <circle cx="49.2" cy="17.8" r="1.2" fill="#a07040"/>
+  </g>
+</svg>

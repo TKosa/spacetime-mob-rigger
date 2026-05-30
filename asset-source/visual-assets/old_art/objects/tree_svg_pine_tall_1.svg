@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="treeSvgPineTall1Needles" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#86cd7c"/>
+      <stop offset="0.45" stop-color="#3d7b43"/>
+      <stop offset="1" stop-color="#17351f"/>
+    </linearGradient>
+    <linearGradient id="treeSvgPineTall1NeedlesShadow" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#285633"/>
+      <stop offset="1" stop-color="#102418"/>
+    </linearGradient>
+    <linearGradient id="treeSvgPineTall1Trunk" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#5a3923"/>
+      <stop offset="0.5" stop-color="#81563a"/>
+      <stop offset="1" stop-color="#341e11"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="32" cy="59" rx="10" ry="3" fill="#122016" opacity="0.2"/>
+
+  <path fill="url(#treeSvgPineTall1Trunk)" d="M29 39 27 58c0.3 1.3 9.7 1.3 10 0L35 39z"/>
+  <path d="M30 40.5 28.8 56M34.2 40.5 35.3 56" stroke="#2b180d" stroke-width="1.2" stroke-linecap="round" opacity="0.55" fill="none"/>
+
+  <g fill="url(#treeSvgPineTall1Needles)">
+    <path d="M32 3 22 18h6L19 29h8L16 42h12L15 56h34L36 42h12L37 29h8L36 18h6z"/>
+  </g>
+
+  <g fill="#a5ea96" opacity="0.45">
+    <path d="M32 8 24.5 18h4.5l-6.5 8.5h5.5L23 35h5.5L23 44h7z"/>
+  </g>
+
+  <g fill="url(#treeSvgPineTall1NeedlesShadow)" opacity="0.7">
+    <path d="M36 18h4.5L36 12.5z"/>
+    <path d="M37.5 29H43L37.5 22z"/>
+    <path d="M39 42h6L39 34l-2.5 8z"/>
+    <path d="M40 56h5.5L40 47l-3 9z"/>
+  </g>
+
+  <path d="M32 4 25 16h3.5L23 24.5h4L21 33h5L20 42h6l-3 8" fill="none" stroke="#d3ffbf" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+</svg>

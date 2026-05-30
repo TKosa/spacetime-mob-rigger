@@ -1,0 +1,11 @@
+export { AuthModule } from './AuthModule';
+export { PlayerModule } from './PlayerModule';
+export { MapModule } from './MapModule';
+export { IntentModule } from './IntentModule';
+export { InventoryModule } from './InventoryModule';
+export { SocialModule, type ChatMessage } from './SocialModule';
+export { GameTickModule } from './GameTickModule';
+export { AdminModule } from './AdminModule';
+export { CatalogModule } from './CatalogModule';
+export { BarricadeModule, type BarricadeRoomSnapshot } from './BarricadeModule';
+export { ForumModule } from './ForumModule';

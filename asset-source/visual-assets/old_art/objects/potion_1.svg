@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="260" viewBox="0 0 200 300">
+  <defs>
+    <radialGradient id="potionGlow" cx="50%" cy="60%" r="50%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="liquidGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#881337" />
+      <stop offset="40%" stop-color="#e11d48" />
+      <stop offset="100%" stop-color="#fb7185" />
+    </linearGradient>
+    <linearGradient id="glassReflection" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.8" />
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="corkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350f" />
+      <stop offset="50%" stop-color="#b45309" />
+      <stop offset="100%" stop-color="#451a03" />
+    </linearGradient>
+  </defs>
+  <!-- Flask Back Glass -->
+  <path d="M 85 80 L 85 110 C 60 130, 40 170, 40 210 C 40 250, 70 270, 100 270 C 130 270, 160 250, 160 210 C 160 170, 140 130, 115 110 L 115 80 Z" fill="#1e293b" opacity="0.5" transform="translate(1.0039806263113462 -4.170381063139416)" />
+  <!-- Liquid -->
+  <path d="M 52 165 C 60 160, 80 170, 100 165 C 120 160, 140 160, 148 165 C 155 185, 155 205, 150 230 C 135 260, 90 265, 55 240 C 42 220, 42 190, 52 165 Z" fill="url(#liquidGrad)" transform="translate(1.0039806263113462 5.908039839447554)" />
+  <!-- Bubbles -->
+  <g fill="#fda4af" opacity="0.6">
+    <circle cx="100" cy="240" r="6" />
+    <circle cx="80" cy="220" r="4" />
+    <circle cx="120" cy="210" r="5" />
+    <circle cx="110" cy="180" r="3" />
+    <circle cx="70" cy="190" r="3.5" />
+    <circle cx="90" cy="195" r="2" />
+  </g>
+  <!-- Flask Front Glass & Specular Highlight -->
+  <path d="M 85 80 L 85 110 C 60 130, 40 170, 40 210 C 40 250, 70 270, 100 270 C 130 270, 160 250, 160 210 C 160 170, 140 130, 115 110 L 115 80 Z" fill="url(#glassReflection)" transform="matrix(1 0 0 1 0.062978 -19.700825)" />
+  <path d="M 50 170 C 45 190, 45 210, 55 230" stroke="#ffffff" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.7" />
+  <path d="M 90 85 L 90 105" stroke="#ffffff" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.6" />
+  <!-- Neck Trim / Leather tie -->
+  <rect x="80" y="105" width="40" height="10" rx="3" fill="#451a03" />
+  <rect x="80" y="110" width="40" height="2" fill="#78350f" />
+  <!-- Bottle Lip -->
+  <path d="M 78 70 L 122 70 L 125 80 L 75 80 Z" fill="#94a3b8" />
+  <path d="M 80 72 L 120 72" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.5" />
+  <!-- Cork -->
+  <path d="M 85 45 L 115 45 L 112 70 L 88 70 Z" fill="url(#corkGrad)" />
+  <!-- Cork Texture -->
+  <path d="M 88 50 L 100 50 M 90 55 L 110 55 M 88 60 L 95 60 M 105 65 L 110 65" stroke="#451a03" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.6" />
+</svg>

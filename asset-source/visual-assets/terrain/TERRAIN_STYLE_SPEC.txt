@@ -1,0 +1,35 @@
+Terrain Art Style Spec (MMO)
+
+Goal
+- Hand-painted stylized top-down terrain tiles for a 2D fantasy MMO.
+- Readable at gameplay zoom, seamless when repeated, no hard visual noise.
+
+Core Look
+- Soft, painterly shapes with clear large forms and restrained detail.
+- Slight storybook/fantasy tone; natural, grounded, not photoreal.
+- Cohesive palette across grass, sand, water, brick/cobble variants.
+
+Rendering + Texture Rules
+- Tileable / seamless edges in all directions.
+- Mid-contrast values; avoid crushed blacks and blown highlights.
+- Gentle color variation inside each tile type to prevent flatness.
+- Keep micro-detail low so patterns do not shimmer at camera distance.
+- No directional lighting that breaks tiling continuity.
+
+Per-Terrain Guidance
+- Grass: soft organic variation, muted green range, subtle blade clusters.
+- Soft grass: same family as grass, lighter and smoother transitions.
+- Sand: warm, fine-grain variation, sparse mottling, minimal harsh specks.
+- Water: calm readable flow texture, layered blue-greens, no noisy foam fields.
+- Brick/stone paths: hand-laid irregularity, visible joints, softened edges.
+
+Gameplay Readability Constraints
+- Distinguish terrain types primarily by hue + value pattern, not high noise.
+- Keep silhouettes of placed objects readable above terrain.
+- Avoid visual motifs that resemble interactable props.
+
+Prompt Seed (for new generations)
+- "Stylized hand-painted top-down seamless terrain texture for a fantasy MMO, painterly but clean, soft organic variation, medium contrast, readable from distance, low micro-noise, cohesive natural palette, game-ready tileable texture, no hard directional shadows, no text or symbols."
+
+Negative Prompt Hints
+- "photorealistic, extreme contrast, heavy sharpening, noisy grain, repeating obvious motifs, hard cast shadows, UI/icons, text, watermark"

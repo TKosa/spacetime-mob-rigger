@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <!-- Base Marble Gradient -->
+    <linearGradient id="marble" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#e0f7fa"/>
+      <stop offset="100%" stop-color="#b2ebf2"/>
+    </linearGradient>
+
+    <!-- Magic Glow Filters -->
+    <filter id="magic-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="shard-shadow">
+      <feDropShadow dx="0" dy="3" stdDeviation="1" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Animations -->
+  <style>
+    @keyframes pulse {
+      0%, 100% { opacity: 0.5; stroke-width: 2.5px; }
+      50% { opacity: 1; stroke-width: 4px; }
+    }
+    @keyframes float1 {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-2px); }
+    }
+    @keyframes float2 {
+      0%, 100% { transform: translateY(-1px); }
+      50% { transform: translateY(1px); }
+    }
+    .energy { animation: pulse 3s ease-in-out infinite; }
+    .shard1 { animation: float1 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .shard2 { animation: float2 3.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  </style>
+
+  <!-- Glowing Magic Energy Streams forming the base -->
+  <!-- Back line -->
+  <path d="M 0 16 Q 24 24 48 16" fill="none" stroke="#00e5ff" class="energy" filter="url(#magic-glow)"/>
+  <!-- Front line -->
+  <path d="M 0 32 Q 24 24 48 32" fill="none" stroke="#00bcd4" class="energy" filter="url(#magic-glow)"/>
+  <!-- Core central beam -->
+  <line x1="0" y1="24" x2="48" y2="24" stroke="#e0f7fa" stroke-width="1.5" filter="url(#magic-glow)"/>
+
+  <!-- Floating Crystal/Marble Shards -->
+  <g stroke="#84ffff" stroke-width="0.8" filter="url(#shard-shadow)">
+    <!-- Shard 1 -->
+    <polygon points="1,14 11,14 9,33 -1,33" fill="url(#marble)" class="shard1"/>
+    <!-- Shard 2 -->
+    <polygon points="13,16 23,16 21,31 11,31" fill="url(#marble)" class="shard2"/>
+    <!-- Shard 3 -->
+    <polygon points="25,16 35,16 33,31 23,31" fill="url(#marble)" class="shard1"/>
+    <!-- Shard 4 -->
+    <polygon points="37,14 47,14 45,33 35,33" fill="url(#marble)" class="shard2"/>
+  </g>
+
+  <!-- Magical runic dots floating near the center -->
+  <g fill="#ffffff" filter="url(#magic-glow)" class="energy">
+    <circle cx="24" cy="24" r="2.5"/>
+    <circle cx="16" cy="21" r="1.5"/>
+    <circle cx="32" cy="27" r="1"/>
+    <circle cx="8" cy="24" r="1"/>
+    <circle cx="40" cy="24" r="1.5"/>
+  </g>
+</svg>

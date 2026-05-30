@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="260" viewBox="0 0 200 300">
+  <defs>
+    <linearGradient id="leatherCover" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#312e81" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="pagesGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fef3c7" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+    <linearGradient id="tomeGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="100%" stop-color="#854d0e" />
+    </linearGradient>
+  </defs>
+  <!-- Pages Block (Right side depth) -->
+  <path d="M 150 45 L 175 60 L 165 260 L 140 245 Z" fill="url(#pagesGrad)" transform="matrix(1 0 0 1 -7.770274 -0.799061)" />
+  <!-- Page lines -->
+  <!-- Bookmark Ribbon -->
+  <path d="M 160 220 L 170 280 L 160 290 L 150 280 Z" fill="#be123c" transform="matrix(1 0 0 1 -13.997857 -7.783011)" />
+  <!-- Main Cover -->
+  <path d="M 35 35 L 155 45 L 145 255 L 25 245 Z" fill="url(#leatherCover)" />
+  <path d="M 35 35 L 155 45 L 145 255 L 25 245 Z" fill="#ffffff" opacity="0.05" transform="matrix(1 0 0 1 -11.113168 4.041644)" />
+  <!-- Spine Hinge -->
+  <path d="M 25 35 L 45 37 L 35 247 L 15 245 Z" fill="#1e1b4b" />
+  <path d="M 35 36 L 25 246" stroke="#0f172a" stroke-width="2" fill="none" />
+  <!-- Spine Ribs -->
+  <rect x="23" y="70" width="18" height="6" transform="rotate(5 32 73)" fill="url(#tomeGold)" />
+  <rect x="21" y="130" width="18" height="6" transform="rotate(5 30 133)" fill="url(#tomeGold)" />
+  <rect x="19" y="190" width="18" height="6" transform="rotate(5 28 193)" fill="url(#tomeGold)" />
+  <!-- Cover Corner Guards -->
+  <path d="M 135 44 L 155 45 L 153 65 Z" fill="url(#tomeGold)" />
+  <circle cx="147" cy="52" r="1.5" fill="#422006" />
+  <path d="M 125 253 L 145 255 L 147 235 Z" fill="url(#tomeGold)" />
+  <circle cx="137" cy="247" r="1.5" fill="#422006" />
+  <path d="M 35 35 L 55 37 L 53 57 Z" fill="url(#tomeGold)" transform="matrix(-1.105218 -0.156335 -0.140058 0.990143 91.689433 8.296719)" />
+  <path d="M 25 245 L 45 247 L 47 227 Z" fill="url(#tomeGold)" transform="matrix(-0.89539 -0.183318 -0.200575 0.979678 105.612522 10.203324)" />
+  <!-- Cover Emblem -->
+  <g transform="translate(90, 145) rotate(5)">
+    <circle cx="0" cy="0" r="35" stroke="url(#tomeGold)" stroke-width="3" fill="none" />
+    <circle cx="0" cy="0" r="28" stroke="url(#tomeGold)" stroke-width="1" fill="none" opacity="0.6" />
+    <path d="M 0 -20 L 20 15 L -20 15 Z" stroke="url(#tomeGold)" stroke-width="2" fill="none" />
+    <path d="M 0 20 L 20 -15 L -20 -15 Z" stroke="url(#tomeGold)" stroke-width="2" fill="none" />
+    <circle cx="0" cy="0" r="5" fill="#fbbf24" />
+  </g>
+  <circle cx="33.55016605351092" cy="43.659236694245116" r="1.5" fill="#422006" id="1" />
+  <circle cx="22.8410371854058" cy="239.31961063093783" r="1.5" fill="#422006" id="2" />
+</svg>

@@ -1,0 +1,35 @@
+Rendering Requirements
+
+1. Architecture Goals
+- Core game logic interacts with visuals via a renderer interface (`Game.renderer`) that exposes hooks for scene updates, input capture, UI overlays, and camera control.
+- Swapping renderers must be a dependency injection change with no modifications to combat, map, or networking code.
+- Rendering modules live alongside but separate from gameplay logic so that 2D and 3D implementations can coexist during transition.
+
+2. 2D Renderer (MVP)
+- All tiles, items, and entities render as pixel-art sprites sized for a square grid; consistent tile resolution ensures clean movement feedback.
+- Supports tile highlighting, entity selection outlines, status indicators, and minimal attack/effect animations to validate combat logic.
+- Implements orthographic camera with simple zoom/pan, uses TypeScript-first tooling (Canvas2D or WebGL via PixiJS) with minimal dependencies.
+- Prioritizes performance on low-end hardware; graceful degradation (reduced particle FX) is acceptable since focus is verifying gameplay and backend systems.
+- Scene graph contract: renderer receives immutable tick deltas (tiles changed, entities moved) plus UI overlays, then diffs its internal display tree to keep reconciles deterministic.
+- Texture budget: 32 px base tiles, hero sprites limited to 4 directional frames initially; animation upgrades happen once combat beta is stable.
+- Toolchain: ESLint + Vite build targets ship TypeScript sources, enabling shared eslint rules with the rest of the client package.
+
+3. 3D Renderer (Future Upgrade)
+- Target implementation built on Three.js (WebGL) using low-poly, flat-colored terrain and props plus billboarded entities to preserve readability.
+- Must accept the same scene description as the 2D renderer (tiles, entity states, effects) so no gameplay translation layer is required.
+- Adds lighting, camera tilt, and terrain height variation while keeping UI overlays and input mapping compatible with the existing interface.
+- Migration plan allows running both renderers in parallel during QA: configuration flag selects `my2DRenderer` or `my3DRenderer` without rebuilding the client.
+
+Renderer Tooling Decision
+- MVP renderer: PixiJS 7 with TypeScript bindings. Rationale: mature batching + texture atlases, easy shader hooks for highlights, and thriving ecosystem without heavy ECS.
+- Asset pipeline: sprite sheets exported via Aseprite → TexturePacker JSON consumed by Pixi loader. Tiles standardized at 32 px, scale factor configurable for high-DPI.
+- Input/UI: leverage Pixi interaction manager but keep DOM overlays for chat/inventory to avoid re-implementing complex widgets.
+- Transition plan: maintain renderer interface contract so a future Three.js module can share scene descriptions. Use shared utility package for tile→world transforms and selection logic.
+- Decision matrix
+  - Custom Canvas2D: +small bundle, +full control, −CPU bound for particle FX, −no batching → rejected for lack of shader hooks and limited longevity.
+  - PixiJS 7: +battle-tested, +WebGPU roadmap, +excellent devtools; trade-off is dependency weight but acceptable for MMO client baseline.
+  - Three.js-first: +future visuals, but −long bootstrap time for UI and lacks pixel snapping: postpone until server + combat loops are proven.
+- Implementation notes
+  - Renderer package published as `@mmo/renderers/pixi` with peer dep on Pixi to keep optional.
+  - Shared math helpers in `@mmo/scene-core` convert map templates into render-ready layers so any renderer (2D/3D) interprets the same DTOs.
+  - Feature flags: config `rendererMode` picks between Pixi MVP and stubbed Three.js preview; QA can hot-swap without recompiling.

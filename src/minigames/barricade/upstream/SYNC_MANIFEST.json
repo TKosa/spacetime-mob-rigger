@@ -1,0 +1,35 @@
+{
+  "syncedAt": "2026-05-12T03:32:51.631Z",
+  "sourceRoot": "barricade",
+  "targetRoot": "frontend/src/minigames/barricade/upstream",
+  "files": [
+    {
+      "file": "Barricade.html",
+      "sha256": "2a2e8c7a28cb57bc31cbe65370077b328c9f8bd3cb85037d88c0d5741d28eb84"
+    },
+    {
+      "file": "Barricade.js",
+      "sha256": "1922590f01c0048abf82e7ea5f532ff32ca28f282064bf698655c4804cf0989f"
+    },
+    {
+      "file": "Game.js",
+      "sha256": "25a712d1911bbed0d3155bf9504eab86eed8a13dee05611e56f15d3ad158483e"
+    },
+    {
+      "file": "barricade.css",
+      "sha256": "7015782d74fd3350fe8961ca3c82754914a11d957e787d758b59193c9ff8b006"
+    },
+    {
+      "file": "chat.css",
+      "sha256": "adc1ac087443419e3678bc909695ee7cd9997faf70b1c2f3b6eb08c67a783a0b"
+    },
+    {
+      "file": "EventHub.js",
+      "sha256": "b7b999e88c836978ae136c1a6a15a732ed962dc96de81ba2f67474836437893b"
+    },
+    {
+      "file": "PeerManager.js",
+      "sha256": "ddb987b52b75eb1b7f38092e757a24f3820ee3d1e8f4f71cb1948d077cb4ff94"
+    }
+  ]
+}

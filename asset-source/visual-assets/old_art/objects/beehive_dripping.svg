@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <!-- Hive Gradients (Rich amber/gold tones) -->
+    <linearGradient id="honey-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9a5a0f"/>
+      <stop offset="25%" stop-color="#dc8719"/>
+      <stop offset="75%" stop-color="#eba120"/>
+      <stop offset="100%" stop-color="#7a4205"/>
+    </linearGradient>
+    <linearGradient id="honey-mid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ba7318"/>
+      <stop offset="20%" stop-color="#e69d20"/>
+      <stop offset="80%" stop-color="#f8ba33"/>
+      <stop offset="100%" stop-color="#935711"/>
+    </linearGradient>
+    <linearGradient id="honey-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d48c1f"/>
+      <stop offset="20%" stop-color="#f8ba33"/>
+      <stop offset="85%" stop-color="#ffd666"/>
+      <stop offset="100%" stop-color="#ab6b1c"/>
+    </linearGradient>
+
+    <!-- Honey Drip Gradient -->
+    <linearGradient id="drip-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffbf00"/>
+      <stop offset="100%" stop-color="#ffec80"/>
+    </linearGradient>
+    
+    <!-- Entrance Gradient -->
+    <radialGradient id="hole-grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="70%" stop-color="#1f0f03"/>
+      <stop offset="100%" stop-color="#4a2503"/>
+    </radialGradient>
+
+    <!-- Glowing effect -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Soft ambient occlusion/shadow for hive -->
+    <filter id="hive-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#3a1c00" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <style>
+    /* CSS Animations for organic movement and life */
+    @keyframes bee_flight_1 {
+      0%, 100% { transform: translate(0px, 0px); }
+      33% { transform: translate(-1.5px, -3px); }
+      66% { transform: translate(1px, -1px); }
+    }
+    @keyframes bee_flight_2 {
+      0%, 100% { transform: translate(0px, 0px); }
+      33% { transform: translate(2px, -1.5px); }
+      66% { transform: translate(-1px, 2px); }
+    }
+    @keyframes bee_flight_3 {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(1px, -3px); }
+    }
+    @keyframes wings {
+      0%, 100% { transform: scaleY(1); opacity: 0.9; }
+      50% { transform: scaleY(0.7); opacity: 0.7; }
+    }
+    @keyframes drip {
+      0% { transform: scale(0.8); opacity: 0; }
+      10% { transform: scale(1.2); opacity: 1; }
+      30% { transform: scale(1) translateY(0); opacity: 1; }
+      80% { transform: scale(1) translateY(6.5px); opacity: 0.8; }
+      100% { transform: scale(0.5) translateY(8px); opacity: 0; }
+    }
+    .b1 { animation: bee_flight_1 3s ease-in-out infinite; }
+    .b2 { animation: bee_flight_2 2.5s ease-in-out infinite; }
+    .b3 { animation: bee_flight_3 4s ease-in-out infinite; }
+    .wing { animation: wings 0.05s linear infinite; transform-box: fill-box; transform-origin: bottom center; }
+    .drop { animation: drip 3s cubic-bezier(0.5, 0, 1, 0.5) infinite; transform-origin: 24px 39px; }
+  </style>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="24" cy="44" rx="14" ry="3.5" fill="#000000" opacity="0.25"/>
+
+
+
+  <!-- Main Hive Body (Stacked rings with gradient and shadow for 3D realism) -->
+  <g stroke="#5c2c00" stroke-width="1.2" stroke-linejoin="round" filter="url(#hive-shadow)">
+    <!-- Ring 1 (Bottom base) -->
+    <path d="M 15 38 C 15 42, 33 42, 33 38 C 33 34, 15 34, 15 38 Z" fill="url(#honey-dark)"/>
+    <!-- Ring 2 -->
+    <path d="M 11 34 C 11 39, 37 39, 37 34 C 37 29, 11 29, 11 34 Z" fill="url(#honey-mid)"/>
+    <!-- Ring 3 (Widest) -->
+    <path d="M 9 29 C 9 34.5, 39 34.5, 39 29 C 39 23.5, 9 23.5, 9 29 Z" fill="url(#honey-mid)"/>
+    <!-- Ring 4 -->
+    <path d="M 11.5 24 C 11.5 29.5, 36.5 29.5, 36.5 24 C 36.5 18.5, 11.5 18.5, 11.5 24 Z" fill="url(#honey-light)"/>
+    <!-- Ring 5 -->
+    <path d="M 14.5 19 C 14.5 24, 33.5 24, 33.5 19 C 33.5 14, 14.5 14, 14.5 19 Z" fill="url(#honey-light)"/>
+    <!-- Ring 6 (Top cone, connects to branch) -->
+    <path d="M 18.5 15 C 18.5 18, 29.5 18, 29.5 15 C 29.5 11, 26 10, 24 10 C 22 10, 18.5 11, 18.5 15 Z" fill="url(#honey-light)"/>
+  </g>
+
+  <!-- Rim Highlights for each ring -->
+  <g fill="none" stroke-width="2" stroke-linecap="round" opacity="0.85">
+    <path d="M 14 38.5 Q 24 42.5 34 38.5" stroke="#ffce54"/>
+    <path d="M 10 34.5 Q 24 39.5 38 34.5" stroke="#ffe066"/>
+    <path d="M 8 29.5 Q 24 35 40 29.5" stroke="#ffebb3"/>
+    <path d="M 11 24 Q 24 29 37 24" stroke="#fff099"/>
+    <path d="M 14 19 Q 24 23 34 19" stroke="#fff099"/>
+    <path d="M 18 15 Q 24 18.5 30 15" stroke="#fff099"/>
+  </g>
+
+  <!-- Entrance Hole Details -->
+  <!-- Inner depth -->
+  <ellipse cx="24" cy="30" rx="4.5" ry="5.5" fill="url(#hole-grad)"/>
+  <!-- Glowing Honey threshold -->
+  <path d="M 20 30 A 4.5 5.5 0 0 0 28 30" fill="none" stroke="#ffc02b" stroke-width="1.5" stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M 22 30 A 2 2.5 0 0 0 26 30" fill="none" stroke="#fff4cf" stroke-width="0.8" stroke-linecap="round"/>
+
+  <!-- Honey Drips from entrance & sides -->
+  <g fill="url(#drip-grad)" filter="url(#glow)">
+    <path d="M 32 30 C 32 32.5, 31 34, 33 34 C 35 34, 34 32.5, 34 30 Z"/>
+    <path d="M 23 35 C 23 37.5, 22 39, 24 39 C 26 39, 25 37.5, 25 35 Z"/>
+    <!-- Animated falling drop -->
+    <circle cx="24" cy="39" r="1.5" class="drop"/>
+  </g>
+
+  <!-- Bees Layer -->
+  <!-- Bee 1 - Hovering at the bottom left -->
+  <g class="b1">
+    <g transform="translate(9, 33.5) rotate(-5)">
+      <!-- Bioluminescent aura -->
+      <ellipse cx="0" cy="0" rx="5" ry="4" fill="#ffcc00" filter="url(#glow)" opacity="0.3"/>
+      <!-- Animated Wings -->
+      <g class="wing">
+        <ellipse cx="0.5" cy="-3" rx="1.5" ry="2" fill="#ffffff" opacity="0.9" transform="rotate(15 0.5 -3)"/>
+        <ellipse cx="-0.5" cy="-2.5" rx="1" ry="1.5" fill="#e0f7fa" opacity="0.7" transform="rotate(-15 -0.5 -2.5)"/>
+      </g>
+      <!-- Body & Stripes -->
+      <rect x="-2.5" y="-1.5" width="5" height="3" rx="1.5" fill="#ffd500"/>
+      <rect x="-1" y="-1.5" width="1" height="3" fill="#3a1c00"/>
+      <rect x="0.5" y="-1.5" width="1" height="3" fill="#3a1c00"/>
+      <!-- Eye -->
+      <circle cx="-1.5" cy="-0.5" r="0.4" fill="#2c1a01"/>
+      <!-- Stinger -->
+      <path d="M 2.5 0 L 3.5 0 L 2.5 0.5 Z" fill="#3a1c00"/>
+    </g>
+  </g>
+
+  <!-- Bee 2 - Hovering at the middle right, facing right -->
+  <g class="b2">
+    <g transform="translate(39, 24) scale(-1, 1) rotate(-10)">
+      <ellipse cx="0" cy="0" rx="5" ry="4" fill="#ffcc00" filter="url(#glow)" opacity="0.3"/>
+      <g class="wing">
+        <ellipse cx="0.5" cy="-3" rx="1.5" ry="2" fill="#ffffff" opacity="0.9" transform="rotate(15 0.5 -3)"/>
+        <ellipse cx="-0.5" cy="-2.5" rx="1" ry="1.5" fill="#e0f7fa" opacity="0.7" transform="rotate(-15 -0.5 -2.5)"/>
+      </g>
+      <rect x="-2.5" y="-1.5" width="5" height="3" rx="1.5" fill="#ffd500"/>
+      <rect x="-1" y="-1.5" width="1" height="3" fill="#3a1c00"/>
+      <rect x="0.5" y="-1.5" width="1" height="3" fill="#3a1c00"/>
+      <circle cx="-1.5" cy="-0.5" r="0.4" fill="#2c1a01"/>
+      <path d="M 2.5 0 L 3.5 0 L 2.5 0.5 Z" fill="#3a1c00"/>
+    </g>
+  </g>
+
+  <!-- Bee 3 - Hovering at the top right, flying upwards -->
+  <g class="b3">
+    <g transform="translate(33, 11) rotate(35)">
+      <ellipse cx="0" cy="0" rx="5" ry="4" fill="#ffcc00" filter="url(#glow)" opacity="0.3"/>
+      <g class="wing">
+        <ellipse cx="0.5" cy="-3" rx="1.5" ry="2" fill="#ffffff" opacity="0.9" transform="rotate(15 0.5 -3)"/>
+      </g>
+      <rect x="-2.5" y="-1.5" width="5" height="3" rx="1.5" fill="#ffd500"/>
+      <rect x="-0.8" y="-1.5" width="1" height="3" fill="#3a1c00"/>
+      <rect x="0.8" y="-1.5" width="1" height="3" fill="#3a1c00"/>
+      <circle cx="-1.5" cy="-0.5" r="0.4" fill="#2c1a01"/>
+      <path d="M 2.5 0 L 3.5 0 L 2.5 0.5 Z" fill="#3a1c00"/>
+    </g>
+  </g>
+</svg>

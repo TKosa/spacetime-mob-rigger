@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" class="w-full h-full asset-shadow">
+  <defs>
+    <linearGradient id="amulet-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="50%" stop-color="#eab308" />
+      <stop offset="100%" stop-color="#854d0e" />
+    </linearGradient>
+  </defs>
+  <!-- Chains -->
+  <path d="M 100 65 Q 50 60 20 0" fill="none" stroke="url(#amulet-gold)" stroke-width="4" stroke-linecap="round" />
+  <path d="M 100 65 Q 150 60 180 0" fill="none" stroke="url(#amulet-gold)" stroke-width="4" stroke-linecap="round" />
+  <!-- Pendant Base -->
+  <circle cx="100" cy="61.204776840165366" r="10" fill="url(#amulet-gold)" />
+  <path d="M 100 60 L 145 125 L 100 190 L 55 125 Z" fill="url(#amulet-gold)" />
+  <path d="M 100 70 L 135 125 L 100 180 L 65 125 Z" fill="#a16207" />
+  <path d="M 100 75 L 130 125 L 100 175 L 70 125 Z" fill="#1e1b4b" />
+  <!-- Emerald Gem (Layered Facets) -->
+  <path d="M 100 85 L 125 125 L 100 165 L 75 125 Z" fill="#10b981" />
+  <path d="M 100 85 L 125 125 L 100 125 Z" fill="#34d399" opacity="0.9" />
+  <path d="M 100 85 L 75 125 L 100 125 Z" fill="#10b981" opacity="0.9" />
+  <path d="M 75 125 L 100 165 L 100 125 Z" fill="#059669" opacity="0.9" />
+  <path d="M 125 125 L 100 165 L 100 125 Z" fill="#047857" opacity="0.9" />
+  <!-- Bottom Drop -->
+</svg>

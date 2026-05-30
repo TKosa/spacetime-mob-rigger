@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="260" viewBox="0 0 200 300">
+  <defs>
+    <linearGradient id="tulipGrad" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" />
+      <stop offset="50%" stop-color="#be123c" />
+      <stop offset="100%" stop-color="#881337" />
+    </linearGradient>
+    <linearGradient id="tulipFrontGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185" />
+      <stop offset="70%" stop-color="#e11d48" />
+      <stop offset="100%" stop-color="#9f1239" />
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="60%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#064e3b" />
+    </linearGradient>
+  </defs>
+  <path d="M100 150 Q105 220 100 300" stroke="#064e3b" stroke-width="5" fill="none" />
+  <!-- Broad leaves -->
+  <path d="M100 280 Q170 240 150 150 Q110 200 100 280" fill="url(#leafGrad)" />
+  <path d="M100 290 Q40 260 50 170 Q90 220 100 290" fill="#047857" opacity="0.9" />
+  <!-- Tulip Cup -->
+  <g>
+    <!-- Back petals -->
+    <path d="M100 145 Q55 145 60 85 Q100 55 100 95 Q100 55 140 85 Q145 145 100 145" fill="#701a35" />
+    <!-- Side petals -->
+    <path d="M100 155 Q65 155 55 100 Q80 70 100 115" fill="url(#tulipGrad)" />
+    <path d="M100 155 Q135 155 145 100 Q120 70 100 115" fill="url(#tulipGrad)" />
+    <!-- Front center petal -->
+    <path d="M100 160 Q75 160 75 105 Q100 70 100 100 Q100 70 125 105 Q125 160 100 160" fill="url(#tulipFrontGrad)" />
+    <!-- Highlight -->
+    <path d="M88 140 Q90 120 95 90" stroke="#fda4af" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.4" />
+  </g>
+</svg>

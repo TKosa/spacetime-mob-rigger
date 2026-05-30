@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <!-- Bark Gradient -->
+    <linearGradient id="logBark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#694632"/>
+      <stop offset="0.5" stop-color="#42291c"/>
+      <stop offset="1" stop-color="#21120a"/>
+    </linearGradient>
+    <!-- Wood Cut Gradient for the front face -->
+    <linearGradient id="logWood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e3c298"/>
+      <stop offset="0.6" stop-color="#c49b66"/>
+      <stop offset="1" stop-color="#8c6230"/>
+    </linearGradient>
+
+    <!-- Single Log component, facing strictly forward with bark receding to the RIGHT -->
+    <g id="singleLog">
+      <!-- Local drop shadow underneath each log -->
+      <ellipse cx="6" cy="5" rx="10" ry="3.5" fill="#140c06" opacity="0.4"/>
+      
+      <!-- Bark Body (Recedes strictly to the RIGHT by 12 units on the X axis) -->
+      <path d="M 0 -7 L 12 -7 A 3 7 0 0 1 12 7 L 0 7 Z" fill="url(#logBark)"/>
+      
+      <!-- Bark texture lines (split marks) horizontally going right -->
+      <path d="M 3 -4 L 10 -4 M 1 2 L 10 2 M 4 0 L 11 0" stroke="#2b170c" stroke-width="1.5" stroke-linecap="round"/>
+      
+      <!-- Front Wood Cut Face (Perfect circle facing us squarely) -->
+      <circle cx="0" cy="0" r="7" fill="url(#logWood)"/>
+      
+      <!-- Inner wood rings -->
+      <circle cx="0" cy="0" r="4.5" stroke="#a37446" stroke-width="1.2" fill="none"/>
+      <circle cx="0" cy="0" r="2" stroke="#8a5c32" stroke-width="1" fill="none"/>
+      <circle cx="0" cy="0" r="1" fill="#5c3b1e"/>
+      
+      <!-- Chop marks / Splits -->
+      <path d="M 0 -1 L 0 -4 M -1 1 L -3 2 M 1 1 L 3 2" stroke="#a37446" stroke-width="1" stroke-linecap="round"/>
+      
+      <!-- Tiny chipped edge to look rustic -->
+      <path d="M -6 -3.5 C -4 -2 -4 2 -6 3.5 C -8 3 -8 -3 -6 -3.5 Z" fill="#d1ab7d" opacity="0.8"/>
+    </g>
+  </defs>
+
+  <!-- Giant Ground Shadow for the whole stack base -->
+  <ellipse cx="32" cy="53" rx="26" ry="6" fill="#1b120c" opacity="0.5"/>
+
+  <!-- Reversed draw order (Top-down, then Left-to-Right) ensuring front faces ALWAYS overlap on top! -->
+
+  <!-- Row 3 (Top 1 Log) -->
+  <use href="#singleLog" x="30" y="26" />
+
+  <!-- Row 2 (Middle 2 Logs) -->
+  <use href="#singleLog" x="23" y="38" />
+  <use href="#singleLog" x="37" y="38" />
+
+  <!-- Row 1 (Bottom 3 Logs) -->
+  <use href="#singleLog" x="16" y="50" />
+  <use href="#singleLog" x="30" y="50" />
+  <use href="#singleLog" x="44" y="50" />
+
+</svg>

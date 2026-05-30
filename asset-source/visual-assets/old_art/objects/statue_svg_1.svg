@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Stone Statue</title>
+  <desc id="desc">A weathered stone statue on a pedestal.</desc>
+  <defs>
+    <linearGradient id="pedestal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="55%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="128" cy="226" rx="62" ry="14" fill="#0f172a" opacity="0.2"/>
+  <rect x="72" y="178" width="112" height="34" rx="8" fill="url(#pedestal)"/>
+  <rect x="86" y="162" width="84" height="22" rx="6" fill="#475569"/>
+  <path d="M128 44c19 0 33 15 33 34v18c0 8 3 16 9 22l12 12c5 5 7 12 5 19l-10 32c-2 7-8 11-15 11H94c-7 0-13-4-15-11l-10-32c-2-7 0-14 5-19l12-12c6-6 9-14 9-22V78c0-19 14-34 33-34Z" fill="url(#stone)"/>
+  <circle cx="128" cy="74" r="24" fill="url(#stone)"/>
+  <path d="M113 72c4-6 10-9 15-9s11 3 15 9" fill="none" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="118" cy="76" r="3.5" fill="#334155"/>
+  <circle cx="138" cy="76" r="3.5" fill="#334155"/>
+  <path d="M98 120h60" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+  <path d="M101 137h54" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+  <path d="M90 112l-14 40M166 112l14 40" stroke="#64748b" stroke-width="10" stroke-linecap="round"/>
+  <path d="M108 192l-7 24M148 192l7 24" stroke="#64748b" stroke-width="12" stroke-linecap="round"/>
+  <path d="M100 56c8-8 18-12 28-12 13 0 25 7 34 18" fill="none" stroke="#f8fafc" stroke-width="4" opacity="0.35"/>
+</svg>

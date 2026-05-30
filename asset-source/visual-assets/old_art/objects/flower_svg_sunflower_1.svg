@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="petal" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffd95c"/>
+      <stop offset="1" stop-color="#d99c18"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="32" cy="56" rx="11" ry="4" fill="#1f251b" opacity="0.18"/>
+  <path d="M31 27c0 9-1 18-2 28h6c-1-10-1-19-1-28Z" fill="#467f24"/>
+  <g fill="#4f942d">
+    <ellipse cx="24" cy="42" rx="8" ry="5" transform="rotate(-26 24 42)"/>
+    <ellipse cx="40" cy="44" rx="8" ry="5" transform="rotate(18 40 44)"/>
+  </g>
+  <g transform="translate(32 24)">
+    <ellipse cx="0" cy="-8.5" rx="2.7" ry="10.5" fill="url(#petal)"/>
+    <ellipse cx="6" cy="-6" rx="2.7" ry="10.5" fill="url(#petal)" transform="rotate(45 6 -6)"/>
+    <ellipse cx="8.5" cy="0" rx="2.7" ry="10.5" fill="url(#petal)" transform="rotate(90 8.5 0)"/>
+    <ellipse cx="6" cy="6" rx="2.7" ry="10.5" fill="url(#petal)" transform="rotate(135 6 6)"/>
+    <ellipse cx="0" cy="8.5" rx="2.7" ry="10.5" fill="url(#petal)" transform="rotate(180 0 8.5)"/>
+    <ellipse cx="-6" cy="6" rx="2.7" ry="10.5" fill="url(#petal)" transform="rotate(225 -6 6)"/>
+    <ellipse cx="-8.5" cy="0" rx="2.7" ry="10.5" fill="url(#petal)" transform="rotate(270 -8.5 0)"/>
+    <ellipse cx="-6" cy="-6" rx="2.7" ry="10.5" fill="url(#petal)" transform="rotate(315 -6 -6)"/>
+    <circle r="6.2" fill="#5e3520"/>
+    <circle r="3.2" fill="#7a4326"/>
+  </g>
+</svg>

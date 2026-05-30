@@ -1,0 +1,15 @@
+
+
+- "Single fantasy game object sprite"
+- "Clean hand-painted 2D style, readable silhouette, selective dark rim outlines, soft upper-left lighting, subtle material detail, no cast shadow."
+- "Entire object fully visible and centered."
+- "Empty background."
+
+ 
+
+Style: clean high-end 2D fantasy game asset, hand-painted/cartoon-mobile-game style, polished and readable, soft painterly shading, subtle rim lighting, slightly dark outline accents, smooth gradients, warm wood tones with green and orange-red painted accents. Keep the design highly symmetrical and front-facing.
+
+Important: preserve the same big shapes, proportions, and arrangement as the original, but simplify the fine carved details, surface cracks, tiny grooves, and small texture noise. Make it look cleaner, broader, and easier to read, with fewer tiny ornament lines.
+
+Composition: full object visible, centered, 25 degree pitch forward,  isolated on a plain black or transparent background, no extra objects, no environment, no text.
+

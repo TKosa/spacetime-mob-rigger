@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="tentCanvas" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff1d6"/>
+      <stop offset="0.6" stop-color="#e3cca1"/>
+      <stop offset="1" stop-color="#b89e6e"/>
+    </linearGradient>
+    <linearGradient id="tentInterior" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#211812"/>
+      <stop offset="1" stop-color="#3b2014"/>
+    </linearGradient>
+    <linearGradient id="tentPole" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#694632"/>
+      <stop offset="1" stop-color="#42291c"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Ground Shadow -->
+  <ellipse cx="64" cy="116" rx="55" ry="10" fill="#1b120c" opacity="0.3"/>
+  
+  <!-- Interior Dark Drop -->
+  <path d="M 35 112 l 29 -70 l 29 70 z" fill="url(#tentInterior)"/>
+  
+  <!-- Lantern Glow inside -->
+  <circle cx="64" cy="90" r="16" fill="#f5aa42" opacity="0.3"/>
+  <circle cx="64" cy="90" r="8" fill="#ffeda1" opacity="0.6"/>
+  <!-- Lantern Object -->
+  <path d="M 61 90 h 6 v 5 h -6 z M 62 86 h 4 v 4 h -4 z" fill="#2a1b12"/>
+  <circle cx="64" cy="92" r="2" fill="#fff"/>
+  
+  <!-- Main Canvas Left -->
+  <path d="M 16 114 l 46 -80 c 0 0 10 30 1 80 z" fill="url(#tentCanvas)"/>
+  <!-- Main Canvas Left Flap shadow -->
+  <path d="M 16 114 l 46 -80 c 0 0 -2 50 1 80 z" fill="#c4aa7e" opacity="0.6"/>
+  
+  <!-- Main Canvas Right -->
+  <path d="M 112 114 l -46 -80 c 0 0 -10 30 -1 80 z" fill="url(#tentCanvas)"/>
+  <!-- Main Canvas Right Flap shadow -->
+  <path d="M 112 114 l -46 -80 c 0 0 2 50 -1 80 z" fill="#a88d60" opacity="0.6"/>
+  
+  <!-- Center Main Support Pole -->
+  <path d="M 62 25 h 4 v 90 h -4 z" fill="url(#tentPole)"/>
+  
+  <!-- Front Awning Pole Left -->
+  <path d="M 22 115 l -4 -43 l 4 -2 l 4 45 z" fill="url(#tentPole)"/>
+  <path d="M 106 115 l 4 -43 l -4 -2 l -4 45 z" fill="url(#tentPole)"/>
+  
+  <!-- Canvas Awning Trim / Overhang Left & Right -->
+  <path d="M 62 34 c -14 10 -40 38 -40 38 c 5 -30 35 -38 35 -38" fill="#d6be92"/>
+  <path d="M 66 34 c 14 10 40 38 40 38 c -5 -30 -35 -38 -35 -38" fill="#c7af83"/>
+  
+  <!-- Rope Lines -->
+  <path d="M 18 72 l -12 40 M 110 72 l 12 40 M 64 34 l -40 80 M 64 34 l 40 80" fill="none" stroke="#ba9e7b" stroke-width="1.5" opacity="0.7"/>
+  
+  <!-- Wooden Stakes -->
+  <path d="M 4 110 l 4 8 l 2 -1 l -4 -8 z M 122 110 l -4 8 l -2 -1 l 4 -8 z" fill="#523522"/>
+  
+  <!-- Patches/Stitching on Canvas -->
+  <path d="M 85 85 h 10 v 12 h -10 z" fill="#d1b88e" opacity="0.8"/>
+  <path d="M 85 85 h 10 v 12 h -10 z" fill="none" stroke="#6b512c" stroke-width="1" stroke-dasharray="2,2"/>
+  <path d="M 40 60 h 8 v 8 h -8 z" fill="#cca666" opacity="0.8"/>
+  <path d="M 40 60 h 8 v 8 h -8 z" fill="none" stroke="#6b512c" stroke-width="1" stroke-dasharray="2,2"/>
+  
+  <!-- Ground Tufts -->
+  <path d="M 30 115 q 3 -5 6 0 M 90 115 q -3 -5 -6 0 M 12 110 q -2 -4 -4 0 M 116 110 q 2 -4 4 0" fill="none" stroke="#688e46" stroke-width="2" stroke-linecap="round"/>
+</svg>
